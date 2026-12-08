@@ -81,8 +81,14 @@ em,i{font-style:italic}
 .pd-kahraman-girdap{flex:1 1 560px;min-width:0;display:flex;justify-content:center}
 .pd-baslik{font-weight:300;font-size:clamp(64px,9vw,140px);line-height:.9;letter-spacing:-.03em}
 .pd-baslik .pd-ikinci{display:inline-block;padding-left:.9em;font-style:italic}
+/* Başlık punto dile göre (Alkım, 2026-12-08): ölçü Türkçenin kısa sözcüklerine göre kuruldu;
+   EN ve ES'de satır sütunu doldursun ve taşmasın diye punto düşer. */
+html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
+html[lang="es"] .pd-baslik{font-size:clamp(44px,5.7vw,82px)}
 .pd-alt{max-width:30ch;font-size:20px;line-height:1.5;color:var(--metin-2)}
 .pd-kapilar{display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin-top:8px}
+/* ES: uygulama şimdilik İngilizce (Alkım, 2026-12-08); düğmenin altında tek satır. Esnek kapsayıcıda kendi satırına geçer. */
+.pd-dil-not{flex-basis:100%;width:100%;margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--soluk)}
 .pd-dikey{position:absolute;right:8px;top:40px;writing-mode:vertical-rl;font-size:11px;letter-spacing:.55em;color:var(--soluk-2)}
 
 /* ---- 01 / 02 / 03 ---- */
@@ -192,6 +198,8 @@ em,i{font-style:italic}
   .pd-kahraman-yazi{display:flex;min-height:calc(100svh - 92px);justify-content:flex-end;gap:18px;padding:0 var(--yan) 8px;
     background:linear-gradient(to bottom,rgba(12,11,16,0) 0,var(--zemin) 64px);background-position:0 calc(100% - 290px);background-repeat:no-repeat;background-size:100% 290px}
   .pd-baslik{font-size:clamp(52px,16vw,64px)}
+  html[lang="en"] .pd-baslik{font-size:clamp(44px,14vw,60px)}
+  html[lang="es"] .pd-baslik{font-size:clamp(34px,11vw,48px)}
   .pd-baslik .pd-ikinci{padding-left:.8em}
   .pd-alt{font-size:17px}
   .pd-kapilar{flex-direction:column;align-items:stretch;gap:10px;margin-top:4px}

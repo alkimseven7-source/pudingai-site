@@ -26,112 +26,119 @@
 <meta name="twitter:image" content="https://pudingai.com/assets/paylasim-es.png">
 <meta name="twitter:image:alt" content="Puding AI — la incertidumbre es poder">
 <meta property="og:locale" content="es_ES">
-<meta name="theme-color" content="#F6F4F7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151217" media="(prefers-color-scheme: dark)">
-<script>/* tema: çizimden önce */(function(){var t=null,h=document.documentElement,m=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");try{t=localStorage.getItem("puding_tema");if(t==="gunduz"||t==="gece"){t=t==="gece"?"koyu":"acik";localStorage.setItem("puding_tema",t)}}catch(e){}var k=t==="koyu"||(t!=="acik"&&!!(m&&m.matches));h.setAttribute("data-theme",k?"koyu":"acik");if(t==="koyu"||t==="acik")document.querySelectorAll('meta[name="theme-color"]').forEach(function(x){x.content=k?"#151217":"#F6F4F7"})})();</script>
-<style>html{background:#F6F4F7}html[data-theme=koyu]{background:#151217}</style>
+<!-- girdap tasarımı (Alkım, 2026-12-08): tek renk düzeni, koyu. Tema seçimi bu sayfada yok. -->
+<meta name="theme-color" content="#0C0B10">
+<style>html{background:#0C0B10}</style>
 <link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/gorsel/puding-favicon-32.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<link rel="preload" href="/assets/fonts/nunito-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=25">
+<link rel="preload" href="/assets/fonts/jost-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/girdap.css?v=1">
 </head>
 <body>
-<div style="background: var(--zemin); color: var(--metin); font-family: Nunito, sans-serif; min-height: 100vh">
 
 <!-- ÜST BAR -->
-<header style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-<a href="/es/" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--metin)">
-<img src="/assets/puding-logo-128.png" alt="Puding AI, inicio" width="33" height="40" style="width: 33px; height: 40px; display: block">
-<div style="display: flex; flex-direction: column; gap: 2px">
-<span style="font-family: Nunito, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.01em">Puding AI</span>
-<span style="font-family: Nunito, sans-serif; font-size: 12px; color: var(--soluk)">la incertidumbre es <em style="font-family: Nunito, sans-serif; font-size: 14px">poder</em></span>
-</div>
-</a>
-<nav class="pd-nav" aria-label="Menú principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-family: Nunito, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.18em">
-<a href="/es/que-es/" style="text-decoration: none">QUÉ ES</a>
-<a href="/sozluk/" style="text-decoration: none">GLOSARIO</a>
-<a class="pd-ig" href="https://www.instagram.com/pudingai_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
-<a class="pd-giris" href="#pd-girdi" data-yakinda style="text-decoration: none; border: 1.5px solid var(--murekkep); border-radius: 999px; padding: 12px 22px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">ENTRAR</a>
-<a class="pd-indir" href="#pd-girdi" data-yakinda aria-label="Instala Puding en tu teléfono">INSTALAR</a>
-<!-- tema --><span class="pd-tema"><button type="button" class="pd-tema-dugme" aria-label="Cambiar tema" aria-pressed="false"><svg viewBox="-24 -24 640 768" width="27" height="32" aria-hidden="true"><path d="M553 342C548 356 539 368 531 380C523 392 513 401 507 412C501 423 496 433 493 445C490 457 490 471 488 485C486 499 485 515 481 531C477 547 473 566 466 582C459 598 450 616 438 630C426 644 412 656 397 665C382 674 364 682 346 686C328 690 310 692 292 692C274 692 255 688 238 683C221 678 204 670 189 659C174 648 161 634 150 620C139 606 132 588 125 572C118 556 114 539 110 524C106 509 104 494 100 481C96 468 90 458 83 448C76 438 64 430 55 419C46 408 36 396 32 383C28 370 28 356 28 342C28 328 34 315 35 301C36 287 34 274 33 258C32 242 26 224 27 207C28 190 32 172 39 158C46 144 59 131 72 122C85 113 104 111 119 104C134 97 146 91 159 81C172 71 182 55 196 46C210 37 226 30 242 28C258 26 276 29 292 33C308 37 322 50 338 53C354 56 370 51 387 50C404 49 424 45 441 49C458 53 476 60 488 72C500 84 508 104 513 121C518 138 514 161 518 177C522 193 530 205 536 218C542 231 552 242 557 256C562 270 564 285 563 299C562 313 558 328 553 342Z" style="fill:var(--tema-dolgu);stroke:var(--tema-cizgi)" stroke-width="40" stroke-linejoin="round"/><path d="M137 292Q206 196 275 292M318 292Q389 196 460 292M249 342C232 470 300 500 372 492" fill="none" style="stroke:var(--tema-yuz)" stroke-width="36" stroke-linecap="round"/></svg></button><button type="button" class="pd-tema-oto" hidden>auto</button></span><!-- /tema -->
+<header class="pd-ust">
+<a class="pd-marka" href="/"><img src="/assets/puding-logo-128.png" alt="Puding AI, inicio" width="22" height="26"><span>Puding AI</span></a>
+<nav class="pd-nav" aria-label="Menú principal">
+<a href="/es/que-es/">QUÉ ES</a>
+<a href="/sozluk/" hreflang="tr" lang="tr">GLOSARIO</a>
 <span class="pd-dil" role="group" aria-label="Idioma"><a href="/?dil=tr" data-dil="tr" hreflang="tr" lang="tr">TR</a><a href="/en/" data-dil="en" hreflang="en" lang="en">EN</a><a href="/es/" data-dil="es" hreflang="es" lang="es" aria-current="true">ES</a></span>
 </nav>
 </header>
 
-<!-- I. MERAK — açılış -->
-<section class="pd-acilis" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<span style="font-family: Nunito, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.32em; color: var(--soluk)">UNA INTELIGENCIA ARTIFICIAL</span>
-<h1 class="pd-acilis-baslik" style="margin: 0; font-weight: 500; line-height: 0.98; letter-spacing: -0.01em">La incertidumbre es <em style="font-weight: 400">poder.</em></h1>
-<p class="pd-acilis-alt" style="margin: 0; font-weight: 400; line-height: 1.4; color: var(--metin-3)"><span>Una inteligencia artificial que</span> <span>te acompaña en la incertidumbre.</span></p>
-<script src="/assets/acilis.js?v=2"></script>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; margin-top: 8px">
-<a href="#pd-girdi" data-bar style="text-decoration: none; background: var(--murekkep); color: var(--murekkep-metin); font-family: Nunito, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.08em; padding: 18px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Empieza a hablar</a>
-<a href="#kuram" style="font-family: Nunito, sans-serif; font-size: 14px; font-weight: 500; color: var(--metin-3)">Lee primero ↓</a>
+<!-- KAHRAMAN -->
+<section class="pd-kahraman">
+<div class="pd-kahraman-yazi">
+<span class="pd-etiket">UNA INTELIGENCIA ARTIFICIAL</span>
+<h1 class="pd-baslik">La incertidumbre<br><span class="pd-ikinci">es poder<span class="pd-nokta">.</span></span></h1>
+<p class="pd-alt">Una inteligencia artificial que te acompaña en la incertidumbre.</p>
+<div class="pd-kapilar">
+<a class="pd-kapi" rel="noopener" href="/odam?dil=en">Empieza a hablar<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="pd-ikincil" href="/es/que-es/">Qué es Puding AI →</a>
 </div>
+<p class="pd-dil-not">La aplicación está en inglés por ahora.</p>
 </div>
+<div class="pd-kahraman-girdap"><!-- girdap:ana --><div class="pd-girdap" role="img" aria-label="Dönen bir girdap: merkezde boş, ışıyan bir çekirdek; çevresinde pembe ve gri noktalardan sarmal kollar, aralarda yıldızlar"><div class="pd-g-kat pd-g2"><svg viewBox="-400 -400 800 800" aria-hidden="true" focusable="false"><circle cx="-67.0" cy="266.0" r="2.09" fill="#6E6878" opacity="0.42"/><circle cx="-125.2" cy="245.5" r="1.47" fill="#6E6878" opacity="0.41"/><circle cx="-136.0" cy="263.3" r="2.55" fill="#6E6878" opacity="0.37"/><circle cx="-198.7" cy="205.1" r="1.91" fill="#6E6878" opacity="0.39"/><circle cx="-229.3" cy="176.2" r="1.2" fill="#B8B2C0" opacity="0.38"/><circle cx="-256.2" cy="154.0" r="1.1" fill="#B8B2C0" opacity="0.36"/><circle cx="-294.8" cy="114.0" r="3.2" fill="#EE5A9A" opacity="0.33"/><circle cx="-337.7" cy="66.5" r="1.25" fill="#6E6878" opacity="0.27"/><circle cx="-313.7" cy="-8.9" r="1.57" fill="#6E6878" opacity="0.33"/><circle cx="-335.1" cy="-35.1" r="1.3" fill="#6E6878" opacity="0.28"/><circle cx="-339.2" cy="-142.6" r="2.34" fill="#B8B2C0" opacity="0.22"/><circle cx="-339.2" cy="-152.5" r="2.57" fill="#6E6878" opacity="0.22"/><circle cx="-288.5" cy="-218.2" r="2.22" fill="#6E6878" opacity="0.23"/><circle cx="-113.6" cy="-267.8" r="1.63" fill="#6E6878" opacity="0.38"/><circle cx="-37.4" cy="-302.9" r="1.89" fill="#B8B2C0" opacity="0.35"/><circle cx="21.3" cy="-303.8" r="1.41" fill="#6E6878" opacity="0.35"/><circle cx="54.0" cy="-289.3" r="1.96" fill="#6E6878" opacity="0.37"/><circle cx="142.9" cy="-302.1" r="1.76" fill="#B8B2C0" opacity="0.29"/><circle cx="162.7" cy="-266.2" r="1.3" fill="#B8B2C0" opacity="0.34"/><circle cx="218.6" cy="-242.1" r="2.56" fill="#B8B2C0" opacity="0.31"/><circle cx="224.7" cy="-246.2" r="2.22" fill="#B8B2C0" opacity="0.29"/><circle cx="333.1" cy="-184.2" r="1.28" fill="#6E6878" opacity="0.22"/><circle cx="376.0" cy="-122.2" r="1.83" fill="#6E6878" opacity="0.22"/><circle cx="282.5" cy="38.2" r="2.23" fill="#6E6878" opacity="0.39"/><circle cx="305.6" cy="30.1" r="1.58" fill="#6E6878" opacity="0.35"/><circle cx="273.7" cy="93.2" r="2.4" fill="#B8B2C0" opacity="0.38"/><circle cx="256.7" cy="145.2" r="1.98" fill="#6E6878" opacity="0.37"/><circle cx="266.8" cy="185.7" r="1.72" fill="#6E6878" opacity="0.31"/><circle cx="241.8" cy="230.0" r="2.35" fill="#B8B2C0" opacity="0.29"/><circle cx="148.2" cy="300.0" r="2.23" fill="#B8B2C0" opacity="0.29"/><circle cx="155.7" cy="324.5" r="1.35" fill="#6E6878" opacity="0.23"/><circle cx="61.5" cy="347.7" r="1.25" fill="#B8B2C0" opacity="0.25"/><circle cx="17.1" cy="364.3" r="3.2" fill="#EE5A9A" opacity="0.22"/><circle cx="-37.2" cy="389.0" r="1.57" fill="#6E6878" opacity="0.22"/></svg></div><div class="pd-g-kat pd-g1"><svg viewBox="-400 -400 800 800" aria-hidden="true" focusable="false"><circle cx="-4.6" cy="-150.9" r="2.27" fill="#6E6878" opacity="0.68"/><circle cx="48.6" cy="-145.3" r="1.68" fill="#B8B2C0" opacity="0.67"/><circle cx="97.5" cy="-137.6" r="1.66" fill="#6E6878" opacity="0.64"/><circle cx="130.6" cy="-117.6" r="3.2" fill="#EE5A9A" opacity="0.63"/><circle cx="132.7" cy="-121.6" r="2.45" fill="#6E6878" opacity="0.62"/><circle cx="161.4" cy="-79.0" r="1.7" fill="#6E6878" opacity="0.62"/><circle cx="160.1" cy="-72.0" r="1.27" fill="#6E6878" opacity="0.63"/><circle cx="195.0" cy="-39.1" r="2.08" fill="#B8B2C0" opacity="0.58"/><circle cx="203.6" cy="18.7" r="1.56" fill="#B8B2C0" opacity="0.57"/><circle cx="194.5" cy="31.5" r="1.43" fill="#6E6878" opacity="0.58"/><circle cx="176.0" cy="69.5" r="2.08" fill="#B8B2C0" opacity="0.6"/><circle cx="174.4" cy="104.4" r="2.5" fill="#B8B2C0" opacity="0.57"/><circle cx="156.7" cy="138.4" r="2.27" fill="#6E6878" opacity="0.56"/><circle cx="154.3" cy="173.2" r="1.49" fill="#6E6878" opacity="0.51"/><circle cx="111.3" cy="186.6" r="3.2" fill="#EE5A9A" opacity="0.54"/><circle cx="96.6" cy="221.2" r="2.21" fill="#6E6878" opacity="0.49"/><circle cx="84.7" cy="217.5" r="2.11" fill="#6E6878" opacity="0.5"/><circle cx="15.8" cy="255.4" r="2.37" fill="#B8B2C0" opacity="0.46"/><circle cx="-6.0" cy="263.1" r="1.9" fill="#B8B2C0" opacity="0.44"/><circle cx="82.9" cy="145.7" r="1.29" fill="#6E6878" opacity="0.64"/><circle cx="50.5" cy="167.2" r="2.41" fill="#6E6878" opacity="0.63"/><circle cx="20.8" cy="155.1" r="1.18" fill="#6E6878" opacity="0.67"/><circle cx="-10.2" cy="172.6" r="1.98" fill="#B8B2C0" opacity="0.63"/><circle cx="-16.8" cy="174.5" r="2.03" fill="#B8B2C0" opacity="0.63"/><circle cx="-47.7" cy="191.1" r="1.81" fill="#6E6878" opacity="0.58"/><circle cx="-106.1" cy="173.8" r="2.05" fill="#B8B2C0" opacity="0.57"/><circle cx="-134.5" cy="135.6" r="1.94" fill="#B8B2C0" opacity="0.59"/><circle cx="-135.4" cy="145.4" r="2.25" fill="#B8B2C0" opacity="0.58"/><circle cx="-179.3" cy="94.5" r="3.2" fill="#EE5A9A" opacity="0.57"/><circle cx="-204.6" cy="95.8" r="1.71" fill="#6E6878" opacity="0.52"/><circle cx="-192.3" cy="66.1" r="2.21" fill="#B8B2C0" opacity="0.57"/><circle cx="-243.8" cy="10.3" r="1.57" fill="#B8B2C0" opacity="0.48"/><circle cx="-232.2" cy="-10.1" r="1.48" fill="#B8B2C0" opacity="0.51"/><circle cx="-231.2" cy="-65.4" r="1.99" fill="#B8B2C0" opacity="0.49"/><circle cx="-227.7" cy="-134.3" r="2.65" fill="#6E6878" opacity="0.44"/><circle cx="-229.1" cy="-121.2" r="1.15" fill="#B8B2C0" opacity="0.45"/><circle cx="-198.4" cy="-182.9" r="2.62" fill="#B8B2C0" opacity="0.43"/><circle cx="-158.4" cy="-217.3" r="2.66" fill="#B8B2C0" opacity="0.43"/><circle cx="-110.7" cy="-245.3" r="3.2" fill="#EE5A9A" opacity="0.43"/><circle cx="-142.8" cy="59.5" r="1.49" fill="#B8B2C0" opacity="0.67"/><circle cx="-142.3" cy="49.4" r="1.58" fill="#6E6878" opacity="0.68"/><circle cx="-171.1" cy="7.0" r="1.14" fill="#6E6878" opacity="0.64"/><circle cx="-174.1" cy="-22.9" r="2.33" fill="#6E6878" opacity="0.63"/><circle cx="-150.8" cy="-62.5" r="2.21" fill="#B8B2C0" opacity="0.65"/><circle cx="-166.1" cy="-86.7" r="2.06" fill="#6E6878" opacity="0.6"/><circle cx="-132.3" cy="-116.6" r="2.4" fill="#B8B2C0" opacity="0.62"/><circle cx="-120.5" cy="-154.5" r="1.95" fill="#6E6878" opacity="0.58"/><circle cx="-79.2" cy="-170.9" r="3.2" fill="#EE5A9A" opacity="0.6"/><circle cx="-62.6" cy="-175.2" r="1.31" fill="#B8B2C0" opacity="0.6"/><circle cx="-47.7" cy="-195.3" r="1.19" fill="#6E6878" opacity="0.57"/><circle cx="-13.9" cy="-194.8" r="2.35" fill="#6E6878" opacity="0.58"/><circle cx="47.3" cy="-205.0" r="2.01" fill="#B8B2C0" opacity="0.55"/><circle cx="62.6" cy="-193.6" r="2.62" fill="#B8B2C0" opacity="0.57"/><circle cx="116.0" cy="-187.9" r="2.11" fill="#6E6878" opacity="0.53"/><circle cx="140.8" cy="-165.4" r="1.17" fill="#B8B2C0" opacity="0.54"/><circle cx="148.5" cy="-175.1" r="1.66" fill="#B8B2C0" opacity="0.51"/><circle cx="183.3" cy="-155.3" r="1.6" fill="#6E6878" opacity="0.49"/><circle cx="208.4" cy="-112.6" r="1.39" fill="#B8B2C0" opacity="0.5"/><circle cx="258.3" cy="-68.5" r="3.2" fill="#EE5A9A" opacity="0.43"/><circle cx="268.0" cy="-14.0" r="2.54" fill="#B8B2C0" opacity="0.43"/></svg></div><div class="pd-g-kat pd-g0"><svg viewBox="-400 -400 800 800" aria-hidden="true" focusable="false"><circle cx="56.8" cy="-4.2" r="3.2" fill="#EE5A9A" opacity="0.88"/><circle cx="68.1" cy="10.3" r="2.69" fill="#6E6878" opacity="0.85"/><circle cx="67.0" cy="15.0" r="1.77" fill="#6E6878" opacity="0.85"/><circle cx="61.1" cy="40.7" r="1.77" fill="#B8B2C0" opacity="0.84"/><circle cx="55.9" cy="43.7" r="1.44" fill="#B8B2C0" opacity="0.85"/><circle cx="50.0" cy="48.0" r="1.99" fill="#B8B2C0" opacity="0.85"/><circle cx="41.4" cy="55.9" r="1.13" fill="#6E6878" opacity="0.85"/><circle cx="27.1" cy="69.2" r="1.15" fill="#B8B2C0" opacity="0.84"/><circle cx="22.8" cy="78.7" r="1.54" fill="#6E6878" opacity="0.83"/><circle cx="14.0" cy="84.6" r="2.28" fill="#B8B2C0" opacity="0.82"/><circle cx="-7.6" cy="79.1" r="1.36" fill="#B8B2C0" opacity="0.83"/><circle cx="-26.7" cy="76.4" r="3.2" fill="#EE5A9A" opacity="0.83"/><circle cx="-28.5" cy="79.4" r="1.27" fill="#B8B2C0" opacity="0.82"/><circle cx="-53.8" cy="71.9" r="1.13" fill="#B8B2C0" opacity="0.81"/><circle cx="-68.6" cy="62.2" r="2.49" fill="#B8B2C0" opacity="0.8"/><circle cx="-82.2" cy="64.0" r="2.24" fill="#B8B2C0" opacity="0.78"/><circle cx="-96.8" cy="46.5" r="1.93" fill="#6E6878" opacity="0.77"/><circle cx="-86.7" cy="32.8" r="2.38" fill="#B8B2C0" opacity="0.8"/><circle cx="-114.4" cy="14.1" r="2.42" fill="#6E6878" opacity="0.75"/><circle cx="-110.8" cy="-6.4" r="1.25" fill="#B8B2C0" opacity="0.76"/><circle cx="-110.3" cy="-27.4" r="1.69" fill="#B8B2C0" opacity="0.76"/><circle cx="-106.9" cy="-26.0" r="2.38" fill="#6E6878" opacity="0.77"/><circle cx="-107.4" cy="-57.0" r="3.2" fill="#EE5A9A" opacity="0.74"/><circle cx="-105.2" cy="-77.2" r="1.74" fill="#B8B2C0" opacity="0.72"/><circle cx="-79.2" cy="-103.1" r="1.28" fill="#6E6878" opacity="0.72"/><circle cx="-79.1" cy="-110.9" r="1.17" fill="#B8B2C0" opacity="0.71"/><circle cx="-62.6" cy="-121.2" r="2.66" fill="#6E6878" opacity="0.71"/><circle cx="-25.2" cy="-132.5" r="1.55" fill="#6E6878" opacity="0.71"/><circle cx="-17.7" cy="-137.3" r="1.54" fill="#B8B2C0" opacity="0.71"/><circle cx="28.3" cy="-137.7" r="1.83" fill="#B8B2C0" opacity="0.7"/><circle cx="-32.6" cy="57.9" r="2.32" fill="#6E6878" opacity="0.86"/><circle cx="-40.9" cy="45.5" r="1.57" fill="#6E6878" opacity="0.87"/><circle cx="-49.4" cy="47.6" r="1.18" fill="#6E6878" opacity="0.85"/><circle cx="-62.1" cy="37.0" r="2.06" fill="#B8B2C0" opacity="0.85"/><circle cx="-63.4" cy="26.8" r="1.23" fill="#6E6878" opacity="0.85"/><circle cx="-68.3" cy="8.8" r="1.97" fill="#B8B2C0" opacity="0.85"/><circle cx="-79.1" cy="2.3" r="1.14" fill="#6E6878" opacity="0.83"/><circle cx="-75.5" cy="-9.5" r="2.1" fill="#6E6878" opacity="0.84"/><circle cx="-71.8" cy="-20.1" r="3.2" fill="#EE5A9A" opacity="0.84"/><circle cx="-69.3" cy="-38.2" r="1.48" fill="#B8B2C0" opacity="0.83"/><circle cx="-65.3" cy="-52.7" r="2.61" fill="#6E6878" opacity="0.82"/><circle cx="-70.5" cy="-57.8" r="2.35" fill="#B8B2C0" opacity="0.81"/><circle cx="-51.9" cy="-80.9" r="1.11" fill="#6E6878" opacity="0.8"/><circle cx="-35.4" cy="-77.7" r="1.29" fill="#6E6878" opacity="0.82"/><circle cx="-35.4" cy="-84.6" r="2.7" fill="#6E6878" opacity="0.8"/><circle cx="-8.3" cy="-91.3" r="1.7" fill="#B8B2C0" opacity="0.81"/><circle cx="3.6" cy="-91.1" r="1.78" fill="#6E6878" opacity="0.81"/><circle cx="24.1" cy="-109.8" r="2.45" fill="#B8B2C0" opacity="0.76"/><circle cx="41.9" cy="-86.2" r="2.22" fill="#B8B2C0" opacity="0.8"/><circle cx="46.4" cy="-92.0" r="3.2" fill="#EE5A9A" opacity="0.78"/><circle cx="65.8" cy="-83.1" r="1.92" fill="#B8B2C0" opacity="0.77"/><circle cx="74.0" cy="-77.8" r="2.51" fill="#B8B2C0" opacity="0.77"/><circle cx="94.1" cy="-55.4" r="1.61" fill="#B8B2C0" opacity="0.77"/><circle cx="112.2" cy="-32.9" r="2.45" fill="#6E6878" opacity="0.75"/><circle cx="118.0" cy="-37.0" r="2.48" fill="#B8B2C0" opacity="0.74"/><circle cx="124.8" cy="-12.4" r="2.64" fill="#6E6878" opacity="0.73"/><circle cx="125.7" cy="12.6" r="1.47" fill="#6E6878" opacity="0.73"/><circle cx="134.3" cy="36.1" r="1.84" fill="#6E6878" opacity="0.7"/><circle cx="132.9" cy="47.0" r="2.0" fill="#6E6878" opacity="0.7"/><circle cx="118.2" cy="87.0" r="1.75" fill="#6E6878" opacity="0.69"/><circle cx="97.5" cy="110.3" r="3.2" fill="#EE5A9A" opacity="0.69"/><circle cx="77.7" cy="122.0" r="1.24" fill="#B8B2C0" opacity="0.69"/><circle cx="-26.3" cy="-59.6" r="2.33" fill="#6E6878" opacity="0.86"/><circle cx="-25.4" cy="-60.6" r="2.54" fill="#6E6878" opacity="0.86"/><circle cx="-19.1" cy="-67.7" r="2.42" fill="#6E6878" opacity="0.85"/><circle cx="-6.0" cy="-64.9" r="1.84" fill="#B8B2C0" opacity="0.86"/><circle cx="13.6" cy="-65.7" r="2.5" fill="#B8B2C0" opacity="0.86"/><circle cx="22.5" cy="-73.4" r="3.2" fill="#EE5A9A" opacity="0.84"/><circle cx="31.8" cy="-65.1" r="1.44" fill="#6E6878" opacity="0.85"/><circle cx="40.6" cy="-66.8" r="2.07" fill="#B8B2C0" opacity="0.83"/><circle cx="52.7" cy="-53.4" r="1.99" fill="#B8B2C0" opacity="0.84"/><circle cx="67.3" cy="-43.4" r="2.0" fill="#B8B2C0" opacity="0.83"/><circle cx="76.4" cy="-32.9" r="2.2" fill="#6E6878" opacity="0.82"/><circle cx="89.8" cy="-16.3" r="2.54" fill="#B8B2C0" opacity="0.81"/><circle cx="83.6" cy="-12.8" r="2.12" fill="#6E6878" opacity="0.82"/><circle cx="94.5" cy="-2.3" r="1.57" fill="#B8B2C0" opacity="0.8"/><circle cx="97.8" cy="13.7" r="1.19" fill="#6E6878" opacity="0.79"/><circle cx="84.5" cy="37.1" r="1.39" fill="#6E6878" opacity="0.8"/><circle cx="78.0" cy="48.2" r="3.2" fill="#EE5A9A" opacity="0.8"/><circle cx="70.8" cy="74.4" r="2.64" fill="#B8B2C0" opacity="0.78"/><circle cx="68.0" cy="86.4" r="1.81" fill="#B8B2C0" opacity="0.77"/><circle cx="63.3" cy="90.3" r="2.39" fill="#6E6878" opacity="0.77"/><circle cx="42.9" cy="98.7" r="2.64" fill="#6E6878" opacity="0.77"/><circle cx="14.8" cy="108.1" r="1.1" fill="#6E6878" opacity="0.77"/><circle cx="-0.4" cy="107.4" r="2.41" fill="#B8B2C0" opacity="0.77"/><circle cx="-13.9" cy="121.4" r="2.61" fill="#B8B2C0" opacity="0.74"/><circle cx="-43.8" cy="118.3" r="1.74" fill="#B8B2C0" opacity="0.73"/><circle cx="-52.0" cy="119.5" r="2.68" fill="#6E6878" opacity="0.72"/><circle cx="-80.5" cy="108.6" r="1.69" fill="#6E6878" opacity="0.71"/><circle cx="-94.4" cy="86.6" r="3.2" fill="#EE5A9A" opacity="0.73"/><circle cx="-116.6" cy="90.8" r="1.94" fill="#B8B2C0" opacity="0.69"/><circle cx="-143.7" cy="30.9" r="1.8" fill="#6E6878" opacity="0.69"/></svg></div><div class="pd-g-kat pd-g-cekirdek"><svg viewBox="-400 -400 800 800" aria-hidden="true" focusable="false"><defs><radialGradient id="pdCore" cx="0" cy="0" r="70" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0C0B10"/><stop offset=".55" stop-color="#0C0B10"/><stop offset=".8" stop-color="#EE5A9A" stop-opacity=".22"/><stop offset="1" stop-color="#EE5A9A" stop-opacity="0"/></radialGradient></defs><circle cx="0" cy="0" r="70" fill="url(#pdCore)"/></svg></div><div class="pd-g-kat pd-g-sabit"><svg viewBox="-400 -400 800 800" aria-hidden="true" focusable="false"><path class="pd-g-yildiz pd-g-d0" d="M-250 -219L-248.2 -211.8L-241 -210L-248.2 -208.2L-250 -201L-251.8 -208.2L-259 -210L-251.8 -211.8Z" fill="#F3D27A"/><path class="pd-g-yildiz pd-g-d2" d="M230 -267L231.4 -261.4L237 -260L231.4 -258.6L230 -253L228.6 -258.6L223 -260L228.6 -261.4Z" fill="#F3D27A"/><path class="pd-g-yildiz pd-g-d3" d="M300 130L302 138L310 140L302 142L300 150L298 142L290 140L298 138Z" fill="#F3D27A"/><path class="pd-g-yildiz pd-g-d4" d="M-170 263L-168.6 268.6L-163 270L-168.6 271.4L-170 277L-171.4 271.4L-177 270L-171.4 268.6Z" fill="#F3D27A"/><path class="pd-g-yildiz pd-g-d1" d="M90 -116L91.2 -111.2L96 -110L91.2 -108.8L90 -104L88.8 -108.8L84 -110L88.8 -111.2Z" fill="#F3D27A"/></svg></div></div><!-- /girdap --></div>
+<span class="pd-dikey" aria-hidden="true">LO QUE ES, ES</span>
+</section>
 
-<!-- logo -->
-<div style="flex: 1 1 300px; min-width: 0; display: flex; justify-content: center; align-items: center">
-<img class="pd-breathe" src="/assets/puding-logo.png" alt="Logotipo de Puding AI" width="592" height="720" style="width: 100%; max-width: 360px; height: auto; display: block">
+<!-- NE YAPAR -->
+<section class="pd-ucu" aria-label="Qué hace Puding">
+<div class="pd-ucu-izgara">
+<div><span class="pd-etiket-s">01</span><strong>Da sentido.</strong></div>
+<div><span class="pd-etiket-s">02</span><strong>Te acompaña.</strong></div>
+<div><span class="pd-etiket-s">03</span><strong>Muestra el <em>rastro</em> del movimiento.</strong></div>
 </div>
 </section>
 
-<!-- ne yapmaz -->
-<section style="border-top: 1px solid var(--cizgi); border-bottom: 1px solid var(--cizgi)">
-<div class="pd-nots" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 24px 48px">
-<span style="font-family: Nunito, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.32em; color: var(--soluk); flex: 0 0 auto">PUDING</span>
-<div class="pd-serit-kap"><button class="pd-serit-oge" type="button" aria-expanded="false" aria-describedby="pd-ipucu-anlam">Da sentido al movimiento</button><span class="pd-ipucu" id="pd-ipucu-anlam" role="tooltip">Puding no te diagnostica ni te pone etiquetas; mira hacia dónde fluyen las cosas. Dar sentido no congela el movimiento: se queda dentro de él.</span></div>
-<div class="pd-serit-kap"><button class="pd-serit-oge" type="button" aria-expanded="false" aria-describedby="pd-ipucu-eslik">Te acompaña</button><span class="pd-ipucu" id="pd-ipucu-eslik" role="tooltip">No trata la incertidumbre como un vacío que llenar, ni da consejos. La decisión queda en tu propio devenir; Puding está a tu lado.</span></div>
-<div class="pd-serit-kap"><button class="pd-serit-oge" type="button" aria-expanded="false" aria-describedby="pd-ipucu-iz">Sigue la huella de tu movimiento</button><span class="pd-ipucu" id="pd-ipucu-iz" role="tooltip">Cada conversación deja una huella sedimentaria; Puding la hace visible en un mapa. Al cerrarse una conversación, su forma más destilada se asienta en dos palabras en tensión.</span></div>
+<!-- ÖZÜT -->
+<section>
+<div class="pd-ikili">
+<div>
+<span class="pd-etiket">ÖZÜT</span>
+<h2 class="pd-dev">Cada conversación se destila<br><em>en dos palabras.</em></h2>
+<p class="pd-govde" style="max-width:46ch">Un özüt es una frase de dos palabras en tensión entre sí: la frase en la que se refina toda la conversación y que fermenta hasta la siguiente.</p>
 </div>
-<div style="max-width: 1200px; margin: -44px auto 0; padding: 0 24px 28px"><a class="pd-serit-bag" href="/es/que-es/" style="font-size: 14px; font-weight: 500; color: var(--metin-3); min-height: 44px; display: inline-flex; align-items: center">Qué es Puding AI →</a></div>
-</section>
-
-<!-- II. OKUT — kuram kapısı -->
-<section id="kuram" style="max-width: 1200px; margin: 0 auto; padding: 128px 24px 112px; display: flex; flex-direction: column; gap: 32px">
-<span style="font-family: Nunito, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.32em; color: var(--soluk)">TEORÍA</span>
-<blockquote style="margin: 0; font-size: 80px; font-weight: 400; font-style: italic; line-height: 1.05; max-width: 16ch">Lo que es, es.</blockquote>
-<p style="margin: 0; font-size: 24px; line-height: 1.5; max-width: 44ch; color: var(--metin-3)">Puding se basa en dos teorías: la Plasticidad Vortical y la Plasticidad del Poder.</p>
-<a href="/nedir/" style="font-family: Nunito, sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.04em">Lee lo que significa (en turco) →</a>
-</section>
-
-<!-- çağrı bandı -->
-<section style="background: var(--bant-zemin); color: var(--bant-metin)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
-<p style="margin: 0; font-size: 56px; font-weight: 500; line-height: 1.05">Prueba a <em style="font-weight: 400">quedarte</em> en la incertidumbre.</p>
-<a href="#pd-girdi" data-bar style="text-decoration: none; background: var(--bant-dugme-zemin); color: var(--bant-dugme-metin); font-family: Nunito, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.08em; padding: 18px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Empieza a hablar</a>
+<div class="pd-ornek">
+<div class="pd-ozut-satir">
+<svg aria-hidden="true" width="18" height="18" viewBox="-10 -10 20 20"><path d="M0-9 1.8-1.8 9 0 1.8 1.8 0 9-1.8 1.8-9 0-1.8-1.8Z" fill="#F3D27A"/></svg>
+<span class="pd-ozut pd-ozut-1">emekli karşılık</span>
+</div>
+<div class="pd-ozut-satir" style="padding-left:15%">
+<svg aria-hidden="true" width="14" height="14" viewBox="-10 -10 20 20"><path d="M0-9 1.8-1.8 9 0 1.8 1.8 0 9-1.8 1.8-9 0-1.8-1.8Z" fill="#F3D27A" opacity=".7"/></svg>
+<span class="pd-ozut pd-ozut-2">çekirdek onamı</span>
+</div>
+<span class="pd-etiket-s" style="letter-spacing:.08em">Ejemplos de özüt</span>
+</div>
 </div>
 </section>
 
-<!-- alt bilgi -->
-<footer style="border-top: 1px solid var(--cizgi)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; font-family: Nunito, sans-serif; font-size: 14px; color: var(--soluk)">
-<div style="display: flex; flex-direction: column; gap: 6px">
-<span style="font-weight: 700; font-size: 16px; color: var(--metin)">Puding AI</span>
-<span>la incertidumbre es <em style="font-family: Nunito, sans-serif; font-size: 16px">poder</em></span>
+<!-- TORTU -->
+<section class="pd-koyu">
+<div class="pd-ikili pd-ters">
+<div class="pd-ortala">
+<svg role="img" aria-label="Una espiral que asciende ensanchándose; cada vuelta empieza más arriba que la anterior" viewBox="0 0 400 420" style="width:100%;max-width:420px;height:auto">
+<ellipse cx="200" cy="350" rx="70" ry="18" fill="none" stroke="#5E5868" stroke-width="1.2"/>
+<ellipse cx="200" cy="250" rx="115" ry="28" fill="none" stroke="#7D7786" stroke-width="1.2"/>
+<ellipse cx="200" cy="130" rx="165" ry="40" fill="none" stroke="#A9A3B0" stroke-width="1.2"/>
+<path d="M270 350 C 330 320, 330 270, 315 250 C 380 210, 380 150, 365 130" fill="none" stroke="#EE5A9A" stroke-width="1.4" stroke-dasharray="3 6"/>
+<circle cx="270" cy="350" r="5" fill="#EE5A9A"/><circle cx="315" cy="250" r="5" fill="#EE5A9A"/><circle cx="365" cy="130" r="5" fill="#EE5A9A"/>
+</svg>
 </div>
-<nav aria-label="Menú del pie" style="display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center">
-<a href="/es/que-es/">Qué es</a>
-<a href="/sozluk/" hreflang="tr">Glosario</a>
-<a href="/es/?gizlilik">Privacidad</a>
-<a rel="noopener" href="/odam?onam" hreflang="tr">Consentimiento</a>
-<a rel="noopener" href="/odam?aydinlatma" hreflang="tr">Aviso de privacidad (KVKK, en turco)</a>
-<a class="pd-ig" href="https://www.instagram.com/pudingai_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
-<span style="flex-basis: 100%; max-width: 52ch; font-size: 13px; line-height: 1.5">Este sitio cuenta las visitas con GoatCounter: sin cookies y sin guardar direcciones IP; solo datos agregados como página, sitio de origen, navegador y país, almacenados en la UE (Finlandia, Alemania).</span>
-</nav>
+<div>
+<span class="pd-etiket">SEDIMENTO</span>
+<h2 class="pd-dev">Puding se ahonda<br><em>a medida que te conoce.</em></h2>
+<p class="pd-govde" style="max-width:44ch">El sedimento que deja cada conversación pasa a la siguiente. Volver al mismo lugar no es el mismo punto: la espiral empieza un poco más arriba en cada vuelta.</p>
+</div>
+</div>
+</section>
+
+<!-- KAPANIŞ -->
+<section class="pd-son">
+<h2>Sigue el<br><span class="pd-ikinci">rastro que dejas<span class="pd-nokta">.</span></span></h2>
+<a class="pd-kapi" rel="noopener" href="/odam?dil=en">Empieza a hablar<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<p class="pd-dil-not">La aplicación está en inglés por ahora.</p>
+</section>
+
+<!-- ALT BİLGİ -->
+<footer class="pd-dip">
+<div class="pd-dip-ic">
+<span class="pd-dip-uyari">18+ · La IA puede cometer errores.</span>
+<a href="/odam?dil=en&amp;aydinlatma">Privacidad</a>
+<a href="mailto:kvkk@pudingai.com" hreflang="tr" lang="tr">Aviso de privacidad (KVKK, en turco)</a>
+<span class="pd-dip-sag">
+<a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a>
+<a class="pd-ig" href="https://www.instagram.com/pudingai_/" target="_blank" rel="noopener" aria-label="Instagram: @pudingai_"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a>
 <span>© 2026 Puding AI</span>
-<a class="pd-indir" href="#pd-girdi" data-yakinda aria-label="Instala Puding en tu teléfono">INSTALAR</a>
+</span>
+<span class="pd-sayac"><span>Este sitio cuenta las visitas con GoatCounter: sin cookies y sin guardar direcciones IP; solo datos agregados como página, sitio de origen, navegador y país, almacenados en la UE (Finlandia, Alemania).</span></span>
 </div>
 </footer>
 
-</div>
-<!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
-<script src="/assets/serit.js?v=1" defer></script>
 <script src="/assets/dil.js?v=1" defer></script>
-<script src="/assets/sohbet.js?v=25" defer></script>
+<script src="/assets/kapi.js?v=1" defer></script>
+<!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
 <script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="/assets/tema.js?v=1" defer></script>
 </body>
 </html>
