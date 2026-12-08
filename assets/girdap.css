@@ -10,6 +10,8 @@
 :root{
   --zemin:#0C0B10;--zemin-2:#121019;--metin:#F2EFEA;--metin-2:#D9D4DE;--soluk:#A9A3B0;--soluk-2:#8A8493;
   --cizgi:#2A2732;--pembe:#EE5A9A;--altin:#F3D27A;--en:1280px;--yan:40px;
+  /* sözlük: arama kutusu, hedef maddenin zemini, bağlantı altı */
+  --yuzey:#17141F;--hedef-zemin:#191523;--alti:#6B6477;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
