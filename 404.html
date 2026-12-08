@@ -4,32 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bulunamadı — Puding AI</title>
-<meta name="description" content="Puding AI, belirsizlikte eşlik eden bir yapay zekâ. Vortikal Plastisite ve İktidar Plastisitesi kuramları üzerine kurulu.">
-<link rel="canonical" href="https://pudingai.com/404.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Puding AI">
-<meta property="og:title" content="Bulunamadı — Puding AI">
-<meta property="og:description" content="Puding AI, belirsizlikte eşlik eden bir yapay zekâ. Vortikal Plastisite ve İktidar Plastisitesi kuramları üzerine kurulu.">
-<meta property="og:url" content="https://pudingai.com/404.html">
-<meta property="og:image" content="https://pudingai.com/assets/puding-logo.png">
-<meta property="og:locale" content="tr_TR">
-<meta name="theme-color" content="#F6F4F7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151217" media="(prefers-color-scheme: dark)">
-<script>/* tema: çizimden önce */(function(){var t=null,h=document.documentElement,m=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");try{t=localStorage.getItem("puding_tema");if(t==="gunduz"||t==="gece"){t=t==="gece"?"koyu":"acik";localStorage.setItem("puding_tema",t)}}catch(e){}var k=t==="koyu"||(t!=="acik"&&!!(m&&m.matches));h.setAttribute("data-theme",k?"koyu":"acik");if(t==="koyu"||t==="acik")document.querySelectorAll('meta[name="theme-color"]').forEach(function(x){x.content=k?"#151217":"#F6F4F7"})})();</script>
-<style>html{background:#F6F4F7}html[data-theme=koyu]{background:#151217}</style>
+<meta name="robots" content="noindex">
+<!-- girdap tasarımı (Alkım, 2026-12-08): tek renk düzeni, koyu. Üç dil sayfanın içinde; biri gösterilir. -->
+<meta name="theme-color" content="#0C0B10">
+<style>html{background:#0C0B10}</style>
 <link rel="icon" href="/favicon.ico?v=3" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/gorsel/puding-favicon-32.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<link rel="preload" href="/assets/fonts/nunito-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=25">
+<link rel="preload" href="/assets/fonts/jost-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/girdap.css?v=1">
+<script>/* dil (Alkım, 2026-12-08): Caddy her 404'ü bu tek dosyaya getirir, adres çubuğu istenen yolda kalır.
+   Önce yolun dil öneki (/en/…, /es/…), sonra bu tarayıcıda kayıtlı seçim, sonra tarayıcının dili. Konum ve IP kullanılmaz. */
+(function(){var y=location.pathname,d=null;
+if(/^\/en(\/|$)/.test(y))d="en";else if(/^\/es(\/|$)/.test(y))d="es";
+if(!d){try{var k=localStorage.getItem("pd_dil");if(k==="tr"||k==="en"||k==="es")d=k}catch(e){}}
+if(!d){var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();d=l==="tr"?"tr":l==="es"?"es":"en"}
+document.documentElement.lang=d;document.documentElement.setAttribute("data-dil",d)})();</script>
+<style>
+.pd-yok{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:40px 24px;text-align:center}
+.pd-yok h1{margin:0;font-size:clamp(40px,7vw,80px);font-weight:300;font-style:italic;line-height:1.05;letter-spacing:-.02em}
+.pd-yok a{font-size:15px;letter-spacing:.07em;color:var(--soluk);text-decoration:none;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center}
+.pd-yok a:hover,.pd-yok a:focus-visible{color:var(--metin)}
+/* Yalnız seçilen dil görünür; betik çalışmazsa Türkçe kalır. */
+.pd-yok [lang]{display:none}
+html:not([data-dil]) h1[lang=tr],html[data-dil=tr] h1[lang=tr],html[data-dil=en] h1[lang=en],html[data-dil=es] h1[lang=es]{display:block}
+html:not([data-dil]) a[lang=tr],html[data-dil=tr] a[lang=tr],html[data-dil=en] a[lang=en],html[data-dil=es] a[lang=es]{display:inline-flex}
+</style>
 </head>
 <body>
-<div style="min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 24px; text-align: center; font-family: Nunito, sans-serif; color: var(--metin)">
-<img src="/assets/puding-logo-128.png" alt="" width="105" height="128">
-<h1 style="margin: 0; font-size: 56px; font-weight: 400; font-style: italic">Bu sayfa yok.</h1>
-<a href="/" style="font-family: Nunito, sans-serif; font-size: 15px; font-weight: 600">Ana sayfaya dön →</a>
+<div class="pd-yok">
+<img src="/assets/puding-logo-128.png" alt="Puding AI" width="54" height="66">
+<h1 lang="tr">Bu sayfa yok.</h1>
+<h1 lang="en">This page doesn&rsquo;t exist.</h1>
+<h1 lang="es">Esta página no existe.</h1>
+<a lang="tr" href="/">Ana sayfaya dön →</a>
+<a lang="en" href="/en/">Back to the homepage →</a>
+<a lang="es" href="/es/">Volver al inicio →</a>
 </div>
-
 <!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
 <script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

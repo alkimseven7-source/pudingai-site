@@ -4,7 +4,7 @@
    Dil sayfanın lang'ından okunur (Alkım, 2026-12-08: /es/ eklendi; uygulama şimdilik İngilizce, aydınlatma da). */
 (function () {
   var dil = (document.documentElement.lang || "tr").slice(0, 2);
-  var geri = { tr: "Odana dön", en: "Back to your room", es: "Vuelve a tu sala" };
+  var geri = { tr: "Odana dön", en: "Back to your room", es: "Vuelve a tu cuarto" };
   var aydinlatma = dil === "tr" ? "/odam?aydinlatma" : "/odam?dil=en&aydinlatma";
   try {
     var u = new URL(location.href);

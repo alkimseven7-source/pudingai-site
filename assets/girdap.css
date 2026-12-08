@@ -81,6 +81,8 @@ em,i{font-style:italic}
 .pd-kahraman-girdap{flex:1 1 560px;min-width:0;display:flex;justify-content:center}
 .pd-baslik{font-weight:300;font-size:clamp(64px,9vw,140px);line-height:.9;letter-spacing:-.03em}
 .pd-baslik .pd-ikinci{display:inline-block;padding-left:.9em;font-style:italic}
+/* İtalik yüklemin son sözcüğünde kalsın (Alkım, 2026-12-08): EN "is", ES "es" düz yazılır. */
+.pd-duz{font-style:normal}
 /* Başlık punto dile göre (Alkım, 2026-12-08): ölçü Türkçenin kısa sözcüklerine göre kuruldu;
    EN ve ES'de satır sütunu doldursun ve taşmasın diye punto düşer. */
 html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
