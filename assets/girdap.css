@@ -67,11 +67,8 @@ em,i{font-style:italic}
 .pd-g-cekirdek{will-change:opacity;animation:pd-nefes 7s ease-in-out infinite}
 .pd-g-yildiz{animation:pd-parilti 5s ease-in-out infinite}
 .pd-g-d1{animation-delay:.8s}.pd-g-d2{animation-delay:1.6s}.pd-g-d3{animation-delay:2.6s}.pd-g-d4{animation-delay:3.4s}
-.pd-girdap-nedir{max-width:480px}
-.pd-gn0{animation:pd-don 60s linear infinite}
-.pd-gn1{animation:pd-don 140s linear infinite}
 @media (prefers-reduced-motion:reduce){
-  .pd-g0,.pd-g1,.pd-g2,.pd-gn0,.pd-gn1,.pd-g-cekirdek,.pd-g-yildiz{animation:none}
+  .pd-g0,.pd-g1,.pd-g2,.pd-g-cekirdek,.pd-g-yildiz{animation:none}
   .pd-g-cekirdek{opacity:.75}
 }
 
@@ -132,12 +129,6 @@ html[lang="es"] .pd-baslik{font-size:clamp(44px,5.7vw,82px)}
 .pd-sayac>span{display:block;max-width:62ch}
 
 /* ---- Nedir ---- */
-.pd-nedir-bas{max-width:var(--en);margin:0 auto;padding:72px var(--yan) 140px;display:flex;flex-wrap:wrap;align-items:center;gap:48px}
-.pd-nedir-bas>div:first-child{flex:3 1 560px;min-width:0;display:flex;flex-direction:column;gap:36px}
-.pd-nedir-bas .pd-ortala{flex:2 1 340px}
-.pd-nedir-bas h1{font-weight:300;font-size:clamp(56px,8vw,124px);line-height:.92;letter-spacing:-.03em}
-.pd-nedir-bas h1 .pd-ikinci{display:inline-block;padding-left:1.4em;font-style:italic}
-.pd-nedir-bas p{max-width:34ch;font-size:22px;line-height:1.55;color:var(--metin-2)}
 .pd-bolum{border-top:1px solid var(--cizgi)}
 .pd-yan-yana{max-width:var(--en);margin:0 auto;padding:140px var(--yan);display:flex;flex-wrap:wrap;gap:40px 72px}
 .pd-yan-yana>.pd-sol{flex:1 1 220px;min-width:0}
@@ -218,9 +209,6 @@ html[lang="es"] .pd-baslik{font-size:clamp(44px,5.7vw,82px)}
   .pd-son .pd-ikinci{padding-left:.8em}
   .pd-kartlar>article{padding:36px 0!important;border-right:0;border-top:1px solid var(--cizgi)}
   .pd-kartlar>article:first-child{border-top:0}
-  .pd-nedir-bas{padding:16px var(--yan) 72px;gap:32px}
-  .pd-nedir-bas h1 .pd-ikinci{padding-left:.8em}
-  .pd-nedir-bas p{font-size:19px}
   .pd-uclu,.pd-sayi-yazi>p:first-child{font-size:19px}
   .pd-adimlar .pd-ad{font-size:26px}
   .pd-devam{padding:72px var(--yan)}
