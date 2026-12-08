@@ -215,6 +215,11 @@ em,i{font-style:italic}
   .pd-adimlar .pd-ad{font-size:26px}
   .pd-devam{padding:72px var(--yan)}
   .pd-dip-sag{margin-left:0}
+  /* dokunma alanı (Alkım, 2026-12-08): alt bilgi bağlantıları telefonda 44 px */
+  .pd-dip-ic{row-gap:0}
+  /* yatay payı eksi kenar boşluğu karşılar: görünen yerleşim değişmez, dokunma alanı 44x44 olur */
+  .pd-dip-ic a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 8px;margin:0 -8px}
+  .pd-dip-sag{row-gap:0}
 }
 @media (max-width:560px){
   .pd-ust{padding:18px var(--yan) 0;gap:10px}
