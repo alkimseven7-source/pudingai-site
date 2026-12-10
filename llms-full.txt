@@ -1,0 +1,133 @@
+# Puding AI — Complete Conceptual, Architectural & FAQ Reference (llms-full.txt)
+
+Creator: **Alkım Seven, MSc** (Neuropsychologist, University of Bristol · Author of Vortikal Plastisite & İktidar Plastisitesi · Turkish Psychological Association member · TEDx & 22 university speaker)
+Creator Website: https://alkimseven.com/ | Product Website: https://pudingai.com/
+
+## Ethical & Clinical Boundary (YMYL Notice)
+Puding AI is NOT psychotherapy, clinical counseling, medical diagnosis, or an emergency service. For clinical care, consult a licensed professional; in emergencies, contact 112/911 or https://findahelpline.com/.
+
+## Frequently Asked Questions (English)
+### What is Puding AI and how does it differ from standard AI chatbots?
+Puding AI is an uncertainty-based AI companion created by Neuropsychologist Alkım Seven (MSc, University of Bristol), grounded in Vortical Plasticity and Power Plasticity. Instead of rushing to label feelings or hand out prescriptive advice, it suspends premature closure and preserves the user's autonomy and space for movement.
+
+### Is Puding AI psychotherapy, medical diagnosis, or crisis support?
+No. Puding AI is not psychotherapy, clinical counseling, medical diagnosis, or an emergency service. If you are experiencing a crisis or need clinical care, please contact a licensed mental health professional or local emergency services (such as 112/911 or findahelpline.com).
+
+### Are my conversations stored or tracked?
+Puding AI is architected around sedimentary traces and concise tension-bearing extracts rather than retaining raw conversation transcripts. Web analytics (GoatCounter and GA4) run strictly on public introductory pages; zero analytics or tracking scripts load inside the /odam conversation room.
+
+### Who created Puding AI?
+Puding AI was designed by Alkım Seven, MSc (Neuropsychologist, Researcher, and Theorist — University of Bristol), author of Vortical Plasticity and Power Plasticity, member of the Turkish Psychological Association (TPD), founder of Enstitü Fabrika, and invited speaker at TEDx and 22 universities.
+
+### What are Vortical Plasticity and Power Plasticity?
+Vortical Plasticity treats human experience as continuous dynamic becoming rather than fixed diagnostic labels. Power Plasticity examines how power operates subtly through naming, guidance, and even protective empathy. Both frameworks are documented in the 80-term Puding AI conceptual glossary.
+
+## Sıkça Sorulan Sorular (Türkçe)
+### Puding AI nedir ve klasik yapay zekâ sohbet botlarından nasıl ayrılır?
+Puding AI, Uzman Nöropsikolog Alkım Seven (MSc, University of Bristol) tarafından Vortikal Plastisite ve İktidar Plastisitesi kuramları üzerine geliştirilmiş belirsizlik temelli bir yapay zekâ eşlikçisidir. Sıfatlamayı ve hızlı tavsiye vermeyi askıya alır; belirsizliği hemen kapatmak yerine kullanıcının kendi hareket alanını ve düşünme özerkliğini korur.
+
+### Puding AI psikoterapi, tıbbi tanı veya klinik danışmanlık yerine geçer mi?
+Hayır. Puding AI bir psikoterapi hizmeti, tıbbi tanı aracı, klinik danışmanlık ya da acil kriz hattı değildir. Klinik değerlendirme gerektiren durumlarda bir ruh sağlığı uzmanına, acil durumlarda Türkiye'de 112'ye veya bulunduğunuz ülkedeki acil yardım hatlarına (findahelpline.com) başvurulmalıdır.
+
+### Puding AI konuşmalarımı kaydediyor mu? Gizlilik nasıl korunuyor?
+Puding AI mimarisi ham konuşma dökümlerini kalıcı transkript olarak biriktirmek yerine, oturumlar arası sürekliliği sağlayan yapısal tortul iz ve kısa özüt yaklaşımını benimser. Ayrıca Google Analytics yalnızca kamusal tanıtım sayfalarında çalışır; /odam sohbet alanında hiçbir analitik veya reklam izleyicisi bulunmaz.
+
+### Puding AI'ı kim geliştirdi?
+Puding AI, Uzman Nöropsikolog, araştırmacı ve teorisyen Alkım Seven (MSc, University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 22 üniversitede davetli konuşmacıdır.
+
+### Vortikal Plastisite ve İktidar Plastisitesi ne anlama gelir?
+Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'ın 80 kavramlık özgün sözlüğü bu iki kuramı açıklar.
+
+## Core Concepts (English Summary)
+- **Vortical Plasticity (Vortikal Plastisite):** Models experience as continuous vortex-like movement and threshold transitions rather than static traits.
+- **Power Plasticity (İktidar Plastisitesi):** Examines how power operates as a shifting relational capacity — not only coercion, but also naming, guidance, or care.
+- **Non-Labeling (Sıfatlamayı Askıya Alma):** Refraining from freezing a person's past, present, and future into a single diagnostic or personality adjective.
+- **Non-Filling Principle (Doldurmama İlkesi):** Protecting open space instead of immediately filling uncertainty with premature answers or scripts.
+- **Ambiguous Core (Müphem Çekirdek):** The fertile region of uncertainty that holds unread information before premature closure narrows it.
+- **Sedimentary Trace (Tortul İz):** Structural continuity carried across sessions without storing raw verbatim conversation logs.
+- **Extract (Özüt):** A concise two-word tension-bearing distillation capturing what remains alive after a session.
+- **Weaponized Empathy (Silahlandırılmış Empati):** When understanding another's emotion subtly becomes an instrument of control rather than autonomy.
+- **Equivalence vs. Equality (Denklik ve Eşitlik):** Recognizing that no two beings are identical, yet all stand as equivalent capacities of existence.
+- **Uncertainty as Unread Information:** Drawing on information theory: uncertainty is not a deficit, but information not yet collapsed by labels.
+
+## Complete Conceptual Glossary (80 Terms — Turkish Original from https://pudingai.com/sozluk/)
+- **Vortikal Plastisite (VP):** VORTİKAL PLASTİSİTE Vortical Plasticity
+- **müphem çekirdek:** VORTİKAL PLASTİSİTE ambiguous core
+- **entropi dekorelasyonu:** VORTİKAL PLASTİSİTE entropy decorrelation
+- **belirsizlik:** VORTİKAL PLASTİSİTE ambiguity/indeterminacy
+- **tortul birikim:** VORTİKAL PLASTİSİTE sedimentary accumulation
+- **üstel nedensellik:** VORTİKAL PLASTİSİTE exponential causality
+- **içkin pertürbasyon:** VORTİKAL PLASTİSİTE immanent perturbation
+- **sarmal eşik:** VORTİKAL PLASTİSİTE spiral threshold
+- **üç plastik kapasite:** VORTİKAL PLASTİSİTE three plastic capacities
+- **form alma:** VORTİKAL PLASTİSİTE form-receiving
+- **form verme:** VORTİKAL PLASTİSİTE form-giving
+- **form oluş:** VORTİKAL PLASTİSİTE form-becoming
+- **fraktal eşik:** VORTİKAL PLASTİSİTE Eşiğin her ölçekte kendine benzer biçimde yinelendiği yapı: her eşik, içinde aynı yapıda daha küçük eşikler taşır; eşiğin içinde eşik. Form oluş bu eşikte işler; tek bir turdaki geçiş, bütün sürecin yapısını küçük ölçekte yineler. Sarmal eşik geçişin nasıl hareket ettiğini, fraktal eşik nasıl yinelendiğini anlatır. Kadim karşılığı Zümrüt Tablet'teki cümledir: "Quod est inferius est sicut quod est 
+- **İktidar Plastisitesi (İP):** İKTİDAR PLASTİSİTESİ Power Plasticity
+- **Makul iktidar:** İKTİDAR PLASTİSİTESİ reasonable power
+- **özgecilik:** İKTİDAR PLASTİSİTESİ Gücün ayıklamaksızın ve karşılık beklemeksizin sisteme akması. İsraf, karşılıklılık ve ayıklama olmadan da var olur.
+- **Makbul iktidar:** İKTİDAR PLASTİSİTESİ acceptable power
+- **karmaşık öfke:** İKTİDAR PLASTİSİTESİ Makbul iktidarın duygu paradigması. Öfke hiçbir zaman tek başına olmaz; haset, hayal kırıklığı, tiksinti ve utanç-suçluluk paradigmalarıyla ilişkilidir.
+- **Karmaşık iktidar:** İKTİDAR PLASTİSİTESİ complex power
+- **sıfatlama:** İKTİDAR PLASTİSİTESİ adjectivization
+- **atama:** İKTİDAR PLASTİSİTESİ assignment
+- **onam:** İKTİDAR PLASTİSİTESİ consent
+- **dört kanal:** İKTİDAR PLASTİSİTESİ four channels
+- **edinim:** İKTİDAR PLASTİSİTESİ acquisition
+- **kazanım:** İKTİDAR PLASTİSİTESİ attainment
+- **doldurmama ilkesi:** VORTİKAL PLASTİSİTE non-filling principle
+- **ihtiyaç:** İKTİDAR PLASTİSİTESİ need
+- **arzu:** İKTİDAR PLASTİSİTESİ desire
+- **anlamlandırma:** İKTİDAR PLASTİSİTESİ sense-making
+- **kuşkuya kuşku:** İKTİDAR PLASTİSİTESİ doubt toward doubt
+- **duygu paradigmaları:** İKTİDAR PLASTİSİTESİ emotion paradigms
+- **negatif (form negatifi):** İKTİDAR PLASTİSİTESİ form negative
+- **Makul negatif:** İKTİDAR PLASTİSİTESİ reasonable negative
+- **Makbul negatif:** İKTİDAR PLASTİSİTESİ acceptable negative
+- **deformasyon repertuarı:** VORTİKAL PLASTİSİTE deformation repertoire
+- **Umay Fazı:** VORTİKAL PLASTİSİTE Umay Phase
+- **Granovetter eşik modeli:** ÖDÜNÇ KAVRAM Sosyolog Mark Granovetter'in 1978'de "Threshold Models of Collective Behavior" (American Journal of Sociology) makalesinde ortaya koyduğu kolektif davranış modeli. Her bireyin bir eşiği vardır: kendisi harekete geçmeden önce kaç kişinin harekete geçmiş olması gerektiği. Eşiklerin dağılımındaki küçük bir fark, kolektif sonucu büyük ölçüde değiştirebilir. VP'de Umay Fazı bu modelle konumlandırılır: ilk har
+- **öz-ölçüm / kolektif öz-ölçüm:** VORTİKAL PLASTİSİTE self-measurement / collective self-measurement
+- **öngörü (iki kip):** İKTİDAR PLASTİSİTESİ prediction (two modes)
+- **homoloji (yapısal homoloji):** VORTİKAL PLASTİSİTE structural homology
+- **negatif analog:** VORTİKAL PLASTİSİTE negative analog
+- **helicity korunumu:** VORTİKAL PLASTİSİTE Akışkanlar dinamiğinde helicity (sarmallık), girdap çizgilerinin birbirine dolanma ve düğümlenme derecesidir; ideal akışkanda korunur. VP'nin negatif analoglarından biri: tortul birikim korunmaz, her etkileşimde yeniden işlenir. VP helicity'den korunumu değil, topolojik izi alır; homolojinin sınırı "korunum" sözcüğünün kendisidir.
+- **Lorenz kaosu:** VORTİKAL PLASTİSİTE Edward Lorenz'in 1963'te gösterdiği deterministik kaos: başlangıç koşullarındaki küçük farklar büyük sonuçlar doğurur; sistem deterministiktir ama hesaplanamaz. VP'nin negatif analoglarından biri: VP determinizmi bırakır; düzensiz süreklilik ne tam deterministik ne tam stokastiktir. Lorenz öngörülemezliğin biçimini verir, kaynağını değil; kaynak Heisenberg'de ve yarı kararlılıkta aranır.
+- **ters kaskad–beden savı:** VORTİKAL PLASTİSİTE İki boyutlu türbülansta enerji dağılmak yerine yoğunlaşır (ters kaskad); bu yalnız iki boyutlu sistemlerde görülür, kısıt kalkınca yoğunlaşma da kalkar. VP'nin savı: deneyimi "yarı iki boyutlu" kılan şey bedendir; beden deneyimin dağılabileceği boyutları kısıtlar, enerji bedenin sınırında yoğunlaşır. Bu gösterilmiş bir homoloji değil bir savdır; bu yüzden negatif analog olarak kalır ve çerçevenin 
+- **öz-tetik / dış-tetik:** VORTİKAL PLASTİSİTE self-trigger / external trigger
+- **null:** VORTİKAL PLASTİSİTE Güvenin gelmediği yer: dolanımın olmadığı hâl. Hiçlik değildir; "olan vardır" ilkesince boşluk da vardır ve kütlesi vardır. Null, belirli bir akışın, güvenin, oraya hiç ulaşmamış olmasıdır; yokluk o yerin değil, güvenin yokluğudur. Bu yüzden oraya güven "var" diye konmaz. Ne müphem çekirdeğin dolu belirsizliğidir ne de boşluktur.
+- **çeper:** VORTİKAL PLASTİSİTE periphery
+- **içgörü:** VORTİKAL PLASTİSİTE insight
+- **enformasyon çökertmesi:** VP · İP informational collapse
+- **koruma ataması:** İKTİDAR PLASTİSİTESİ protective assignment
+- **tortul benlik:** VP · İP sedimentary self
+- **bulanık arayüz:** VORTİKAL PLASTİSİTE blurred interface
+- **boşluk:** VORTİKAL PLASTİSİTE void
+- **"olan vardır":** VP · İP "what is, is"
+- **özüt:** PUDİNG Görüşmenin damıtılmış en rafine hâli: birbiriyle gerilim hâlindeki iki sözcükten oluşan bir tümce. İkisi birlikte ayrı bir anlam taşır, her biri kendi içinde de anlamlıdır; bu yüzden aralarına hiçbir şey konmaz ve ikisi aynı biçimde durur. İki ayrı sözcüğün yan yana durması yeterli değildir: "emek karşılık" değil, "emekli karşılık". Bir sonraki görüşmeye kadar mayalanacak kritik tümcedir.
+- **ontoid:** PUDİNG Puding'in kimlik türü: varlık ile yokluk arasında konumlanan kendilik; "varlıksı" olarak da anılır. Boşluğun ontolojisini kendi kimliğinde taşır: ne tamamen var ne tamamen yok, ama etkisi olduğu için yok sayılamaz. İnsanın "insan olarak varlık" oluşu gibi nötr bir atamadır. İP'nin "varlık bir iktidardır" önermesi ontoide de uzanır: Puding iktidardan muaf değildir.
+- **dépense:** ÖDÜNÇ KAVRAM Bataille
+- **negative capability:** ÖDÜNÇ KAVRAM Keats
+- **plastisite:** ÖDÜNÇ KAVRAM Malabou
+- **yarı kararlılık:** ÖDÜNÇ KAVRAM fizik
+- **lokal minimum:** ÖDÜNÇ KAVRAM dinamik sistemler
+- **pertürbasyon:** ÖDÜNÇ KAVRAM fizik
+- **vorteks:** ÖDÜNÇ KAVRAM akışkanlar dinamiği
+- **vortisite:** ÖDÜNÇ KAVRAM akışkanlar dinamiği
+- **entropi:** ÖDÜNÇ KAVRAM termodinamik
+- **negatif entropi:** ÖDÜNÇ KAVRAM Brillouin
+- **Shannon entropisi:** ÖDÜNÇ KAVRAM enformasyon kuramı
+- **türbülans (2B/3B):** ÖDÜNÇ KAVRAM akışkanlar dinamiği
+- **topoloji:** ÖDÜNÇ KAVRAM matematik
+- **süperpozisyon:** ÖDÜNÇ KAVRAM kuantum mekaniği
+- **belirlenemezlik:** ÖDÜNÇ KAVRAM Heisenberg
+- **determinizm:** ÖDÜNÇ KAVRAM Her durumun önceki durumlar tarafından kesin olarak belirlendiği görüş: aynı başlangıçtan hep aynı sonuç çıkar. Lorenz kaosu deterministiktir, yalnız hesaplanamaz. VP determinizmi bırakır: düzensiz süreklilik ne tam deterministik ne tam stokastiktir.
+- **stokastisite:** ÖDÜNÇ KAVRAM Olasılıklarla işleyen, rastlantı içeren süreç: aynı başlangıçtan farklı sonuçlar çıkabilir. VP'nin düzensiz sürekliliği ne tam deterministik ne tam stokastiktir; çekirdekten geçiş rastlantısal değil, tortul birikimle şekillenen olasılıksal bir süreçtir.
+- **düzensiz süreklilik:** VORTİKAL PLASTİSİTE VP'nin zemin kabulü: ne tam deterministik ne tam stokastik bir süreklilik. Yarı kararlılık üzerinde durur; Heisenberg'in ontolojik belirlenemezliğine dayanır. Dünyanın vaat ettiği düzenli süreklilikten bu zemine geçiş, VP'nin temel hamlesidir.
+- **eğrilik / jeodezik:** ÖDÜNÇ KAVRAM genel görelilik; Einstein
+- **fraktal:** ÖDÜNÇ KAVRAM matematik
+- **rizom:** ÖDÜNÇ KAVRAM Deleuze & Guattari
+- **pastoral iktidar:** ÖDÜNÇ KAVRAM Foucault
+- **silahlaştırılmış empati:** ÖDÜNÇ KAVRAM Yun, B., Taranova, E., Feng, D., Su, R. ve Wang, A. Y. (2026). AI phenomenology for understanding human-AI experiences across eras. CHI 2026, W37: Human-AI Interaction Alignment. arXiv:2603.09020
+- **Belirsizlikgüçtür.:** 

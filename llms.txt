@@ -1,31 +1,39 @@
 # Puding AI — Belirsizlik Güçtür (Uncertainty is Power)
 > Puding AI is a Turkish, English, and Spanish uncertainty-based AI companion created by Neuropsychologist Alkım Seven (MSc, University of Bristol). Built upon Vortikal Plastisite (Vortical Plasticity) and İktidar Plastisitesi (Power Plasticity), Puding AI refrains from clinical diagnosis, labeling, and prescriptive advice — instead preserving the user's autonomy and space for movement.
 
-## Founder & Theoretical Architect
-- **Creator:** Alkım Seven, MSc (Neuropsychologist, Researcher, Theorist — University of Bristol)
-- **Official Website:** https://alkimseven.com/
-- **Creator Note & Puding AI Overview:** https://alkimseven.com/puding-ai/
-- **English Profile (Bodrum & Online):** https://alkimseven.com/en/
-- **Foundational Ethics Paper (*Olan Vardır*, 2026):** https://alkimseven.com/yazilar/olan-vardir/
-- **Theoretical Paper (*Görünmeyen Noktalar: Riemann'ın Sıfırları ve Null-Exist*, 2026):** https://alkimseven.com/yazilar/gorunmeyen-noktalar/
-- **Practice Ethics (*Etik*):** https://alkimseven.com/etik/
+## Full Machine-Readable Reference
+- Complete Theory, FAQ & 80-Term Glossary (Markdown): https://pudingai.com/llms-full.txt
 
-## Core Architecture & Principles
+## Founder & Theoretical Architect (E-E-A-T)
+- **Creator:** Alkım Seven, MSc (Neuropsychologist, Researcher, Theorist — University of Bristol)
+- **Professional Affiliation:** Member of the Turkish Psychological Association (TPD); Founder of Enstitü Fabrika; Invited speaker at TEDx Ankara University and 22 universities
+- **Official Website:** https://alkimseven.com/
+- **Creator Biography:** https://alkimseven.com/hakkimda/
+- **Creator Note on Puding AI:** https://alkimseven.com/puding-ai/
+- **English Profile:** https://alkimseven.com/en/
+- **Foundational Papers:**
+  - *Olan Vardır* (2026): https://alkimseven.com/yazilar/olan-vardir/
+  - *Görünmeyen Noktalar: Riemann'ın Sıfırları ve Null-Exist* (2026): https://alkimseven.com/yazilar/gorunmeyen-noktalar/
+  - *Etik*: https://alkimseven.com/etik/
+
+## Core Architecture & Ethical Boundaries
 - **Non-Labeling (Sıfatlamayı Askıya Alma):** Does not assign clinical diagnoses, personality labels, or pathological categories.
-- **Non-Filling Principle (Doldurmama İlkesi):** Protects uncertainty (*müphem çekirdek*) rather than rushing to close it with advice or "weaponized empathy."
-- **Sedimentary Traces & Extracts (Tortul İz & Özüt):** Raw conversation logs are not retained as transcripts; sessions distill into structural maps and two-word tension-bearing extracts (*özüt*) that deepen continuity across sessions.
-- **Strict Ethical Boundary:** Puding AI is NOT psychotherapy, medical diagnosis, clinical counseling, or an emergency crisis service. In emergencies, users should contact local emergency services (e.g., 112 in Turkey or findahelpline.com).
+- **Non-Filling Principle (Doldurmama İlkesi):** Protects uncertainty (*müphem çekirdek*) rather than rushing to close it with advice or weaponized empathy.
+- **Sedimentary Traces & Extracts (Tortul İz & Özüt):** Raw transcripts are not retained; sessions distill into structural maps and concise two-word tension-bearing extracts (*özüt*).
+- **Zero Tracking in `/odam`:** Public pages use GoatCounter and GA4 (`G-YMG02MDF9C`); zero analytics load inside `/odam`.
+- **Strict Ethical Boundary:** Puding AI is NOT psychotherapy, medical diagnosis, clinical counseling, or an emergency crisis service. In emergencies, contact local emergency services (112/911) or https://findahelpline.com/.
 
 ## Public Pages on pudingai.com
 - Turkish Home: https://pudingai.com/
 - English Home: https://pudingai.com/en/
 - Spanish Home: https://pudingai.com/es/
-- What is Puding AI (TR): https://pudingai.com/nedir/
-- What is Puding AI (EN): https://pudingai.com/en/about/
-- Qué es Puding AI (ES): https://pudingai.com/es/que-es/
-- Conceptual Glossary (79 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
+- What is Puding AI (TR + FAQ): https://pudingai.com/nedir/
+- What is Puding AI (EN + FAQ + Core Concepts): https://pudingai.com/en/about/
+- Qué es Puding AI (ES + FAQ): https://pudingai.com/es/que-es/
+- Conceptual Glossary (80 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
+- Privacy, KVKK & Ethical Boundaries: https://pudingai.com/gizlilik/
 
-## Contact & Privacy
+## Contact
 - Data Controller / Privacy: kvkk@pudingai.com
-- Official Site of Creator: https://alkimseven.com/
+- General Contact: merhaba@pudingai.com
 - Instagram: https://www.instagram.com/pudingai_/

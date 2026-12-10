@@ -2,4 +2,26 @@ User-agent: *
 Allow: /
 Disallow: /odam
 Disallow: /api/
+
+# Public LLM & AI Search Crawlers (public informational pages only; /odam remains strictly disallowed)
+User-agent: GPTBot
+Allow: /
+Disallow: /odam
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /odam
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /odam
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /odam
+Disallow: /api/
+
 Sitemap: https://pudingai.com/sitemap.xml
