@@ -1,6 +1,6 @@
 # Puding AI — Complete Conceptual, Architectural & FAQ Reference (llms-full.txt)
 
-Creator: **Alkım Seven, MSc** (Neuropsychologist, University of Bristol · Author of Vortikal Plastisite & İktidar Plastisitesi · Turkish Psychological Association member · TEDx & 22 university speaker)
+Creator: **Alkım Seven, MSc** (Neuropsychologist, University of Bristol · Author of Vortikal Plastisite & İktidar Plastisitesi · Turkish Psychological Association member · TEDx & 27 university speaker)
 Creator Website: https://alkimseven.com/ | Product Website: https://pudingai.com/
 
 ## Ethical & Clinical Boundary (YMYL Notice)
@@ -17,7 +17,7 @@ No. Puding AI is not psychotherapy, clinical counseling, medical diagnosis, or a
 Puding AI is architected around sedimentary traces and concise tension-bearing extracts rather than retaining raw conversation transcripts. Web analytics (GoatCounter and GA4) run strictly on public introductory pages; zero analytics or tracking scripts load inside the /odam conversation room.
 
 ### Who created Puding AI?
-Puding AI was designed by Alkım Seven, MSc (Neuropsychologist, Researcher, and Theorist — University of Bristol), author of Vortical Plasticity and Power Plasticity, member of the Turkish Psychological Association (TPD), founder of Enstitü Fabrika, and invited speaker at TEDx and 22 universities.
+Puding AI was designed by Alkım Seven, MSc (Neuropsychologist, Researcher, and Theorist — University of Bristol), author of Vortical Plasticity and Power Plasticity, member of the Turkish Psychological Association (TPD), founder of Enstitü Fabrika, and invited speaker at TEDx and 27 universities.
 
 ### What are Vortical Plasticity and Power Plasticity?
 Vortical Plasticity treats human experience as continuous dynamic becoming rather than fixed diagnostic labels. Power Plasticity examines how power operates subtly through naming, guidance, and even protective empathy. Both frameworks are documented in the 80-term Puding AI conceptual glossary.
@@ -33,7 +33,7 @@ Hayır. Puding AI bir psikoterapi hizmeti, tıbbi tanı aracı, klinik danışma
 Puding AI mimarisi ham konuşma dökümlerini kalıcı transkript olarak biriktirmek yerine, oturumlar arası sürekliliği sağlayan yapısal tortul iz ve kısa özüt yaklaşımını benimser. Ayrıca Google Analytics yalnızca kamusal tanıtım sayfalarında çalışır; /odam sohbet alanında hiçbir analitik veya reklam izleyicisi bulunmaz.
 
 ### Puding AI'ı kim geliştirdi?
-Puding AI, Uzman Nöropsikolog, araştırmacı ve teorisyen Alkım Seven (MSc, University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 22 üniversitede davetli konuşmacıdır.
+Puding AI, Uzman Nöropsikolog, araştırmacı ve teorisyen Alkım Seven (MSc, University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 27 üniversitede davetli konuşmacıdır.
 
 ### Vortikal Plastisite ve İktidar Plastisitesi ne anlama gelir?
 Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'ın 80 kavramlık özgün sözlüğü bu iki kuramı açıklar.
