@@ -1,7 +1,7 @@
 /* Google Analytics yalnız rızayla (Alkım, 2026-12-16).
    Google izin modunda varsayılan "reddedildi". Rıza yokken Google'a hiçbir istek gitmez (gtag.js yüklenmez), çerez yazılmaz;
    daha önce yazılmış _ga çerezleri silinir. "Kabul et"ten sonra yalnız analytics_storage açılır, reklam izinleri kapalı kalır.
-   Şerit METIN dolunca görünür: metni Alkım onaylar. Metin yokken (bugün) ya da sayfanın dilinde metin yoksa Analytics kapalıdır.
+   Sayfanın dilinde onaylı metin yoksa şerit görünmez ve Analytics kapalı kalır.
    Seçim bu tarayıcıda durur (localStorage pd_riza) ve alt bilgideki bağlantıdan her zaman değiştirilir.
    GoatCounter ve giriş hunisi (kapi.js) bu dosyaya bağlı değildir. */
 (function () {
@@ -9,8 +9,42 @@
   var KIMLIK = "G-YMG02MDF9C", ANAHTAR = "pd_riza";
   // Metnin sürümü: metin anlamca değişirse artır, herkese yeniden sorulur.
   var SURUM = 1;
-  // {tr: {baslik, metin, kabul, reddet, tercihler, zorunlu, analitik, kaydet, degistir}, en: {…}, es: {…}}
-  var METIN = null;
+  // Alkım'ın onayladığı metin (2026-12-16); onaysız değiştirilmez.
+  var METIN = {
+    tr: {
+      baslik: "Ziyaret istatistikleri",
+      metin: "Bu sayfaların ziyaretini Google Analytics ile ölçmek istiyoruz. İzin verirsen Google çerez yazar ve ziyaret bilgilerin ABD'deki sunucularına gidebilir. Puding'le konuşmaların buna hiç girmez.",
+      kabul: "Kabul et",
+      reddet: "Reddet",
+      tercihler: "Tercihler",
+      zorunlu: "Kimliksiz ziyaret sayımı (çerezsiz) her zaman açık.",
+      analitik: "Google Analytics",
+      kaydet: "Seçimi kaydet",
+      degistir: "Çerez tercihleri"
+    },
+    en: {
+      baslik: "Visit statistics",
+      metin: "We would like to measure visits to these pages with Google Analytics. If you allow it, Google sets cookies and your visit data may go to its servers in the US. Your conversations with Puding are never part of this.",
+      kabul: "Accept",
+      reddet: "Reject",
+      tercihler: "Preferences",
+      zorunlu: "Anonymous visit counting (no cookies) is always on.",
+      analitik: "Google Analytics",
+      kaydet: "Save choice",
+      degistir: "Cookie preferences"
+    },
+    es: {
+      baslik: "Estadísticas de visitas",
+      metin: "Queremos medir las visitas a estas páginas con Google Analytics. Si lo permites, Google guarda cookies y los datos de tu visita pueden ir a sus servidores en EE. UU. Tus conversaciones con Puding nunca forman parte de esto.",
+      kabul: "Aceptar",
+      reddet: "Rechazar",
+      tercihler: "Preferencias",
+      zorunlu: "El recuento anónimo de visitas (sin cookies) está siempre activo.",
+      analitik: "Google Analytics",
+      kaydet: "Guardar",
+      degistir: "Preferencias de cookies"
+    }
+  };
 
   var dil = (document.documentElement.lang || "tr").slice(0, 2);
   var m = METIN && METIN[dil];
