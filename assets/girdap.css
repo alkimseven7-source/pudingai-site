@@ -185,10 +185,10 @@ html[lang="es"] .pd-baslik{font-size:clamp(44px,5.7vw,82px)}
   /* Kahraman: girdap yazının arkasında, içerik ilk ekranın altına oturur (taslaktaki telefon düzeni) */
   /* Taslaktaki telefon düzeninde çekirdek maskesi yok: girdabın yoğun ortası görünür. */
   .pd-g-cekirdek{display:none}
-  .pd-kahraman{display:block;padding:0;min-height:calc(100svh - 92px);position:relative;overflow:hidden}
+  .pd-kahraman{display:block;padding:0;min-height:calc(100svh - 92px - var(--riza-y,0px));position:relative;overflow:hidden}
   .pd-kahraman-girdap{position:absolute;left:50%;top:40px;width:600px;max-width:none;margin-left:-300px;pointer-events:none;display:block}
   .pd-kahraman-girdap .pd-girdap{width:600px;max-width:none}
-  .pd-kahraman-yazi{display:flex;min-height:calc(100svh - 92px);justify-content:flex-end;gap:18px;padding:0 var(--yan) 8px;
+  .pd-kahraman-yazi{display:flex;min-height:calc(100svh - 92px - var(--riza-y,0px));justify-content:flex-end;gap:18px;padding:0 var(--yan) 8px;
     background:linear-gradient(to bottom,rgba(12,11,16,0) 0,var(--zemin) 64px);background-position:0 calc(100% - 290px);background-repeat:no-repeat;background-size:100% 290px}
   .pd-baslik{font-size:clamp(52px,16vw,64px)}
   html[lang="en"] .pd-baslik{font-size:clamp(44px,14vw,60px)}
@@ -225,9 +225,28 @@ html[lang="es"] .pd-baslik{font-size:clamp(44px,5.7vw,82px)}
   .pd-nav>a{padding:14px 0}
   .pd-dil{gap:0;font-size:12px;letter-spacing:.06em}
   .pd-dil a{min-width:26px}
-  .pd-kahraman,.pd-kahraman-yazi{min-height:calc(100svh - 76px)}
+  .pd-kahraman,.pd-kahraman-yazi{min-height:calc(100svh - 76px - var(--riza-y,0px))}
 }
 @media (max-width:380px){
   .pd-nav{gap:4px 10px;letter-spacing:.12em}
   .pd-baslik{font-size:clamp(46px,15vw,56px)}
+}
+
+/* ---- Rıza şeridi (Alkım, 2026-12-16; assets/analitik.js) ---- akışın içinde, sayfanın başında; üç düğme aynı görünür */
+.pd-riza{background:var(--zemin-2);border-bottom:1px solid var(--cizgi)}
+.pd-riza-ic{max-width:var(--en);margin:0 auto;padding:16px var(--yan);display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;font-size:14px;line-height:1.5;color:var(--metin-2)}
+.pd-riza-metin{flex:1 1 420px;max-width:74ch}
+.pd-riza-dugmeler{display:flex;gap:8px;flex:0 1 420px}
+.pd-riza-dugme{flex:1 1 0;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--soluk-2);border-radius:22px;background:none;color:var(--metin);font:400 14px Jost,system-ui,sans-serif;cursor:pointer}
+.pd-riza-dugme:hover{border-color:var(--metin)}
+.pd-riza-tercih{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.pd-riza-tercih[hidden]{display:none}
+.pd-riza-tercih label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.pd-riza-tercih input{width:20px;height:20px;margin:0;accent-color:var(--pembe)}
+.pd-riza-tercih .pd-riza-dugme{flex:0 0 auto}
+.pd-riza-degistir{background:none;border:0;padding:0;min-height:44px;color:var(--soluk);font:inherit;text-decoration:underline;cursor:pointer}
+.pd-riza-degistir:hover{color:var(--metin)}
+@media (max-width:560px){
+  .pd-riza-ic{padding:12px var(--yan);font-size:13px;line-height:1.4;gap:10px}
+  .pd-riza-metin,.pd-riza-dugmeler{flex:1 0 100%}
 }
