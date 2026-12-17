@@ -31,7 +31,7 @@
 - What is Puding AI (EN + FAQ + Core Concepts): https://pudingai.com/en/about/
 - Qué es Puding AI (ES + FAQ): https://pudingai.com/es/que-es/
 - Conceptual Glossary (80 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
-- Privacy, KVKK & Ethical Boundaries: https://pudingai.com/gizlilik/
+- Privacy, KVKK & Ethical Boundaries: https://pudingai.com/gizlilik-ve-etik/
 
 ## Contact
 - Data Controller / Privacy: kvkk@pudingai.com
