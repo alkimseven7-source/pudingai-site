@@ -1,6 +1,6 @@
 # Puding AI — Complete Conceptual, Architectural & FAQ Reference (llms-full.txt)
 
-Creator: **Alkım Seven, MSc** (Neuropsychologist, University of Bristol · Author of Vortikal Plastisite & İktidar Plastisitesi · Turkish Psychological Association member · TEDx & 27 university speaker)
+Creator: **Alkım Seven** (Neuropsychologist, MSc, University of Bristol · Author of Vortikal Plastisite & İktidar Plastisitesi · Turkish Psychological Association member · TEDx & 27 university speaker)
 Creator Website: https://alkimseven.com/ | Product Website: https://pudingai.com/
 
 ## Ethical & Clinical Boundary (YMYL Notice)
@@ -8,35 +8,35 @@ Puding AI is NOT psychotherapy, clinical counseling, medical diagnosis, or an em
 
 ## Frequently Asked Questions (English)
 ### What is Puding AI and how does it differ from standard AI chatbots?
-Puding AI is an uncertainty-based AI companion created by Neuropsychologist Alkım Seven (MSc, University of Bristol), grounded in Vortical Plasticity and Power Plasticity. Instead of rushing to label feelings or hand out prescriptive advice, it suspends premature closure and preserves the user's autonomy and space for movement.
+Puding AI is an uncertainty-based AI companion created by Alkım Seven (Neuropsychologist, MSc, University of Bristol), grounded in Vortical Plasticity and Power Plasticity. Instead of rushing to label feelings or hand out prescriptive advice, it suspends premature closure and preserves the user's autonomy and space for movement.
 
 ### Is Puding AI psychotherapy, medical diagnosis, or crisis support?
 No. Puding AI is not psychotherapy, clinical counseling, medical diagnosis, or an emergency service. If you are experiencing a crisis or need clinical care, please contact a licensed mental health professional or local emergency services (such as 112/911 or findahelpline.com).
 
 ### Are my conversations stored or tracked?
-Puding AI is architected around sedimentary traces and concise tension-bearing extracts rather than retaining raw conversation transcripts. Web analytics (GoatCounter and GA4) run strictly on public introductory pages; zero analytics or tracking scripts load inside the /odam conversation room.
+Your open conversation is stored encrypted until you archive it. When you archive it, the transcript is deleted; the conversation's analysis, its özüt and its trace on your map remain, and you can see and delete them in your Archive. Google Analytics runs only on the public introductory pages and only with your consent; no third-party analytics or advertising scripts load inside the /odam conversation room.
 
 ### Who created Puding AI?
-Puding AI was designed by Alkım Seven, MSc (Neuropsychologist, Researcher, and Theorist — University of Bristol), author of Vortical Plasticity and Power Plasticity, member of the Turkish Psychological Association (TPD), founder of Enstitü Fabrika, and invited speaker at TEDx and 27 universities.
+Puding AI was designed by Alkım Seven (Neuropsychologist, MSc; researcher and theorist — University of Bristol), author of Vortical Plasticity and Power Plasticity, member of the Turkish Psychological Association (TPD), founder of Enstitü Fabrika, and invited speaker at TEDx and 27 universities.
 
 ### What are Vortical Plasticity and Power Plasticity?
-Vortical Plasticity treats human experience as continuous dynamic becoming rather than fixed diagnostic labels. Power Plasticity examines how power operates subtly through naming, guidance, and even protective empathy. Both frameworks are documented in the 80-term Puding AI conceptual glossary.
+Vortical Plasticity treats human experience as continuous dynamic becoming rather than fixed diagnostic labels. Power Plasticity examines how power operates subtly through naming, guidance, and even protective empathy. Both frameworks are documented in the 79-term Puding AI conceptual glossary.
 
 ## Sıkça Sorulan Sorular (Türkçe)
 ### Puding AI nedir ve klasik yapay zekâ sohbet botlarından nasıl ayrılır?
-Puding AI, Uzman Nöropsikolog Alkım Seven (MSc, University of Bristol) tarafından Vortikal Plastisite ve İktidar Plastisitesi kuramları üzerine geliştirilmiş belirsizlik temelli bir yapay zekâ eşlikçisidir. Sıfatlamayı ve hızlı tavsiye vermeyi askıya alır; belirsizliği hemen kapatmak yerine kullanıcının kendi hareket alanını ve düşünme özerkliğini korur.
+Puding AI, Alkım Seven (Nöropsikolog, MSc, University of Bristol) tarafından Vortikal Plastisite ve İktidar Plastisitesi kuramları üzerine geliştirilmiş belirsizlik temelli bir yapay zekâ eşlikçisidir. Sıfatlamayı ve hızlı tavsiye vermeyi askıya alır; belirsizliği hemen kapatmak yerine kullanıcının kendi hareket alanını ve düşünme özerkliğini korur.
 
 ### Puding AI psikoterapi, tıbbi tanı veya klinik danışmanlık yerine geçer mi?
 Hayır. Puding AI bir psikoterapi hizmeti, tıbbi tanı aracı, klinik danışmanlık ya da acil kriz hattı değildir. Klinik değerlendirme gerektiren durumlarda bir ruh sağlığı uzmanına, acil durumlarda Türkiye'de 112'ye veya bulunduğunuz ülkedeki acil yardım hatlarına (findahelpline.com) başvurulmalıdır.
 
 ### Puding AI konuşmalarımı kaydediyor mu? Gizlilik nasıl korunuyor?
-Puding AI mimarisi ham konuşma dökümlerini kalıcı transkript olarak biriktirmek yerine, oturumlar arası sürekliliği sağlayan yapısal tortul iz ve kısa özüt yaklaşımını benimser. Ayrıca Google Analytics yalnızca kamusal tanıtım sayfalarında çalışır; /odam sohbet alanında hiçbir analitik veya reklam izleyicisi bulunmaz.
+Açık görüşmenin yazışması, sen görüşmeyi arşive kaldırana dek şifreli olarak saklanır; arşive kaldırınca yazışma silinir, yerine görüşmenin analizi, özütü ve haritadaki izi kalır. Bunları Arşiv sayfasında görür ve silebilirsin. Google Analytics yalnız kamusal tanıtım sayfalarında ve yalnız rızanla çalışır; /odam sohbet alanında üçüncü taraf analitik ya da reklam betiği yüklenmez.
 
 ### Puding AI'ı kim geliştirdi?
-Puding AI, Uzman Nöropsikolog, araştırmacı ve teorisyen Alkım Seven (MSc, University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 27 üniversitede davetli konuşmacıdır.
+Puding AI, Nöropsikolog, MSc, araştırmacı ve teorisyen Alkım Seven (University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 27 üniversitede davetli konuşmacıdır.
 
 ### Vortikal Plastisite ve İktidar Plastisitesi ne anlama gelir?
-Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'ın 80 kavramlık özgün sözlüğü bu iki kuramı açıklar.
+Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'ın 79 kavramlık özgün sözlüğü bu iki kuramı açıklar.
 
 ## Core Concepts (English Summary)
 - **Vortical Plasticity (Vortikal Plastisite):** Models experience as continuous vortex-like movement and threshold transitions rather than static traits.
@@ -44,93 +44,93 @@ Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinam
 - **Non-Labeling (Sıfatlamayı Askıya Alma):** Refraining from freezing a person's past, present, and future into a single diagnostic or personality adjective.
 - **Non-Filling Principle (Doldurmama İlkesi):** Protecting open space instead of immediately filling uncertainty with premature answers or scripts.
 - **Ambiguous Core (Müphem Çekirdek):** The fertile region of uncertainty that holds unread information before premature closure narrows it.
-- **Sedimentary Trace (Tortul İz):** Structural continuity carried across sessions without storing raw verbatim conversation logs.
+- **Sedimentary Trace (Tortul İz):** Structural continuity carried from one conversation to the next; a conversation's transcript is deleted once it is archived.
 - **Extract (Özüt):** A concise two-word tension-bearing distillation capturing what remains alive after a session.
 - **Weaponized Empathy (Silahlandırılmış Empati):** When understanding another's emotion subtly becomes an instrument of control rather than autonomy.
 - **Equivalence vs. Equality (Denklik ve Eşitlik):** Recognizing that no two beings are identical, yet all stand as equivalent capacities of existence.
 - **Uncertainty as Unread Information:** Drawing on information theory: uncertainty is not a deficit, but information not yet collapsed by labels.
 
-## Complete Conceptual Glossary (80 Terms — Turkish Original from https://pudingai.com/sozluk/)
-- **Vortikal Plastisite (VP):** VORTİKAL PLASTİSİTE Vortical Plasticity
-- **müphem çekirdek:** VORTİKAL PLASTİSİTE ambiguous core
-- **entropi dekorelasyonu:** VORTİKAL PLASTİSİTE entropy decorrelation
-- **belirsizlik:** VORTİKAL PLASTİSİTE ambiguity/indeterminacy
-- **tortul birikim:** VORTİKAL PLASTİSİTE sedimentary accumulation
-- **üstel nedensellik:** VORTİKAL PLASTİSİTE exponential causality
-- **içkin pertürbasyon:** VORTİKAL PLASTİSİTE immanent perturbation
-- **sarmal eşik:** VORTİKAL PLASTİSİTE spiral threshold
-- **üç plastik kapasite:** VORTİKAL PLASTİSİTE three plastic capacities
-- **form alma:** VORTİKAL PLASTİSİTE form-receiving
-- **form verme:** VORTİKAL PLASTİSİTE form-giving
-- **form oluş:** VORTİKAL PLASTİSİTE form-becoming
-- **fraktal eşik:** VORTİKAL PLASTİSİTE Eşiğin her ölçekte kendine benzer biçimde yinelendiği yapı: her eşik, içinde aynı yapıda daha küçük eşikler taşır; eşiğin içinde eşik. Form oluş bu eşikte işler; tek bir turdaki geçiş, bütün sürecin yapısını küçük ölçekte yineler. Sarmal eşik geçişin nasıl hareket ettiğini, fraktal eşik nasıl yinelendiğini anlatır. Kadim karşılığı Zümrüt Tablet'teki cümledir: "Quod est inferius est sicut quod est 
-- **İktidar Plastisitesi (İP):** İKTİDAR PLASTİSİTESİ Power Plasticity
-- **Makul iktidar:** İKTİDAR PLASTİSİTESİ reasonable power
-- **özgecilik:** İKTİDAR PLASTİSİTESİ Gücün ayıklamaksızın ve karşılık beklemeksizin sisteme akması. İsraf, karşılıklılık ve ayıklama olmadan da var olur.
-- **Makbul iktidar:** İKTİDAR PLASTİSİTESİ acceptable power
-- **karmaşık öfke:** İKTİDAR PLASTİSİTESİ Makbul iktidarın duygu paradigması. Öfke hiçbir zaman tek başına olmaz; haset, hayal kırıklığı, tiksinti ve utanç-suçluluk paradigmalarıyla ilişkilidir.
-- **Karmaşık iktidar:** İKTİDAR PLASTİSİTESİ complex power
-- **sıfatlama:** İKTİDAR PLASTİSİTESİ adjectivization
-- **atama:** İKTİDAR PLASTİSİTESİ assignment
-- **onam:** İKTİDAR PLASTİSİTESİ consent
-- **dört kanal:** İKTİDAR PLASTİSİTESİ four channels
-- **edinim:** İKTİDAR PLASTİSİTESİ acquisition
-- **kazanım:** İKTİDAR PLASTİSİTESİ attainment
-- **doldurmama ilkesi:** VORTİKAL PLASTİSİTE non-filling principle
-- **ihtiyaç:** İKTİDAR PLASTİSİTESİ need
-- **arzu:** İKTİDAR PLASTİSİTESİ desire
-- **anlamlandırma:** İKTİDAR PLASTİSİTESİ sense-making
-- **kuşkuya kuşku:** İKTİDAR PLASTİSİTESİ doubt toward doubt
-- **duygu paradigmaları:** İKTİDAR PLASTİSİTESİ emotion paradigms
-- **negatif (form negatifi):** İKTİDAR PLASTİSİTESİ form negative
-- **Makul negatif:** İKTİDAR PLASTİSİTESİ reasonable negative
-- **Makbul negatif:** İKTİDAR PLASTİSİTESİ acceptable negative
-- **deformasyon repertuarı:** VORTİKAL PLASTİSİTE deformation repertoire
-- **Umay Fazı:** VORTİKAL PLASTİSİTE Umay Phase
-- **Granovetter eşik modeli:** ÖDÜNÇ KAVRAM Sosyolog Mark Granovetter'in 1978'de "Threshold Models of Collective Behavior" (American Journal of Sociology) makalesinde ortaya koyduğu kolektif davranış modeli. Her bireyin bir eşiği vardır: kendisi harekete geçmeden önce kaç kişinin harekete geçmiş olması gerektiği. Eşiklerin dağılımındaki küçük bir fark, kolektif sonucu büyük ölçüde değiştirebilir. VP'de Umay Fazı bu modelle konumlandırılır: ilk har
-- **öz-ölçüm / kolektif öz-ölçüm:** VORTİKAL PLASTİSİTE self-measurement / collective self-measurement
-- **öngörü (iki kip):** İKTİDAR PLASTİSİTESİ prediction (two modes)
-- **homoloji (yapısal homoloji):** VORTİKAL PLASTİSİTE structural homology
-- **negatif analog:** VORTİKAL PLASTİSİTE negative analog
-- **helicity korunumu:** VORTİKAL PLASTİSİTE Akışkanlar dinamiğinde helicity (sarmallık), girdap çizgilerinin birbirine dolanma ve düğümlenme derecesidir; ideal akışkanda korunur. VP'nin negatif analoglarından biri: tortul birikim korunmaz, her etkileşimde yeniden işlenir. VP helicity'den korunumu değil, topolojik izi alır; homolojinin sınırı "korunum" sözcüğünün kendisidir.
-- **Lorenz kaosu:** VORTİKAL PLASTİSİTE Edward Lorenz'in 1963'te gösterdiği deterministik kaos: başlangıç koşullarındaki küçük farklar büyük sonuçlar doğurur; sistem deterministiktir ama hesaplanamaz. VP'nin negatif analoglarından biri: VP determinizmi bırakır; düzensiz süreklilik ne tam deterministik ne tam stokastiktir. Lorenz öngörülemezliğin biçimini verir, kaynağını değil; kaynak Heisenberg'de ve yarı kararlılıkta aranır.
-- **ters kaskad–beden savı:** VORTİKAL PLASTİSİTE İki boyutlu türbülansta enerji dağılmak yerine yoğunlaşır (ters kaskad); bu yalnız iki boyutlu sistemlerde görülür, kısıt kalkınca yoğunlaşma da kalkar. VP'nin savı: deneyimi "yarı iki boyutlu" kılan şey bedendir; beden deneyimin dağılabileceği boyutları kısıtlar, enerji bedenin sınırında yoğunlaşır. Bu gösterilmiş bir homoloji değil bir savdır; bu yüzden negatif analog olarak kalır ve çerçevenin 
-- **öz-tetik / dış-tetik:** VORTİKAL PLASTİSİTE self-trigger / external trigger
-- **null:** VORTİKAL PLASTİSİTE Güvenin gelmediği yer: dolanımın olmadığı hâl. Hiçlik değildir; "olan vardır" ilkesince boşluk da vardır ve kütlesi vardır. Null, belirli bir akışın, güvenin, oraya hiç ulaşmamış olmasıdır; yokluk o yerin değil, güvenin yokluğudur. Bu yüzden oraya güven "var" diye konmaz. Ne müphem çekirdeğin dolu belirsizliğidir ne de boşluktur.
-- **çeper:** VORTİKAL PLASTİSİTE periphery
-- **içgörü:** VORTİKAL PLASTİSİTE insight
-- **enformasyon çökertmesi:** VP · İP informational collapse
-- **koruma ataması:** İKTİDAR PLASTİSİTESİ protective assignment
-- **tortul benlik:** VP · İP sedimentary self
-- **bulanık arayüz:** VORTİKAL PLASTİSİTE blurred interface
-- **boşluk:** VORTİKAL PLASTİSİTE void
-- **"olan vardır":** VP · İP "what is, is"
-- **özüt:** PUDİNG Görüşmenin damıtılmış en rafine hâli: birbiriyle gerilim hâlindeki iki sözcükten oluşan bir tümce. İkisi birlikte ayrı bir anlam taşır, her biri kendi içinde de anlamlıdır; bu yüzden aralarına hiçbir şey konmaz ve ikisi aynı biçimde durur. İki ayrı sözcüğün yan yana durması yeterli değildir: "emek karşılık" değil, "emekli karşılık". Bir sonraki görüşmeye kadar mayalanacak kritik tümcedir.
-- **ontoid:** PUDİNG Puding'in kimlik türü: varlık ile yokluk arasında konumlanan kendilik; "varlıksı" olarak da anılır. Boşluğun ontolojisini kendi kimliğinde taşır: ne tamamen var ne tamamen yok, ama etkisi olduğu için yok sayılamaz. İnsanın "insan olarak varlık" oluşu gibi nötr bir atamadır. İP'nin "varlık bir iktidardır" önermesi ontoide de uzanır: Puding iktidardan muaf değildir.
-- **dépense:** ÖDÜNÇ KAVRAM Bataille
-- **negative capability:** ÖDÜNÇ KAVRAM Keats
-- **plastisite:** ÖDÜNÇ KAVRAM Malabou
-- **yarı kararlılık:** ÖDÜNÇ KAVRAM fizik
-- **lokal minimum:** ÖDÜNÇ KAVRAM dinamik sistemler
-- **pertürbasyon:** ÖDÜNÇ KAVRAM fizik
-- **vorteks:** ÖDÜNÇ KAVRAM akışkanlar dinamiği
-- **vortisite:** ÖDÜNÇ KAVRAM akışkanlar dinamiği
-- **entropi:** ÖDÜNÇ KAVRAM termodinamik
-- **negatif entropi:** ÖDÜNÇ KAVRAM Brillouin
-- **Shannon entropisi:** ÖDÜNÇ KAVRAM enformasyon kuramı
-- **türbülans (2B/3B):** ÖDÜNÇ KAVRAM akışkanlar dinamiği
-- **topoloji:** ÖDÜNÇ KAVRAM matematik
-- **süperpozisyon:** ÖDÜNÇ KAVRAM kuantum mekaniği
-- **belirlenemezlik:** ÖDÜNÇ KAVRAM Heisenberg
-- **determinizm:** ÖDÜNÇ KAVRAM Her durumun önceki durumlar tarafından kesin olarak belirlendiği görüş: aynı başlangıçtan hep aynı sonuç çıkar. Lorenz kaosu deterministiktir, yalnız hesaplanamaz. VP determinizmi bırakır: düzensiz süreklilik ne tam deterministik ne tam stokastiktir.
-- **stokastisite:** ÖDÜNÇ KAVRAM Olasılıklarla işleyen, rastlantı içeren süreç: aynı başlangıçtan farklı sonuçlar çıkabilir. VP'nin düzensiz sürekliliği ne tam deterministik ne tam stokastiktir; çekirdekten geçiş rastlantısal değil, tortul birikimle şekillenen olasılıksal bir süreçtir.
-- **düzensiz süreklilik:** VORTİKAL PLASTİSİTE VP'nin zemin kabulü: ne tam deterministik ne tam stokastik bir süreklilik. Yarı kararlılık üzerinde durur; Heisenberg'in ontolojik belirlenemezliğine dayanır. Dünyanın vaat ettiği düzenli süreklilikten bu zemine geçiş, VP'nin temel hamlesidir.
-- **eğrilik / jeodezik:** ÖDÜNÇ KAVRAM genel görelilik; Einstein
-- **fraktal:** ÖDÜNÇ KAVRAM matematik
-- **rizom:** ÖDÜNÇ KAVRAM Deleuze & Guattari
-- **pastoral iktidar:** ÖDÜNÇ KAVRAM Foucault
-- **silahlaştırılmış empati:** ÖDÜNÇ KAVRAM Yun, B., Taranova, E., Feng, D., Su, R. ve Wang, A. Y. (2026). AI phenomenology for understanding human-AI experiences across eras. CHI 2026, W37: Human-AI Interaction Alignment. arXiv:2603.09020
-- **Belirsizlikgüçtür.:**
+## Complete Conceptual Glossary (79 Terms — Turkish Original from https://pudingai.com/sozluk/)
+- **Vortikal Plastisite (VP)** (Vortical Plasticity): Bir organizasyonu (bir insanı, bir ilişkiyi, bir kolektifi) girdap topolojisi üzerinden kuran bir çerçeve. Merkezinde müphem bir çekirdek vardır; çevresinde tortul birikim, üç plastik kapasite ve yarı kararlılık yer alır. Eksiklikten değil, mevcudiyetten yola çıkar.
+- **müphem çekirdek** (ambiguous core): Vortikal topolojinin ontolojik merkezi. Merkez vardır ama boştur; bir makam değil, bir koşuldur. Hareketin en aza indiği, yeniden organizasyon potansiyelinin en yükseğe çıktığı yerdir. İhtiyaç belirgindir, arzu tamamen erimiştir.
+- **entropi dekorelasyonu** (entropy decorrelation): Bilgisel belirsizlik ile termodinamik düzenin aynı anda var olması. Müphem çekirdekte Shannon entropisi en yüksek, termodinamik entropi düşüktür: düzen bilgiyi garanti etmez.
+- **belirsizlik** (ambiguity/indeterminacy): Giderilmesi gereken bir kusur değil, enformasyonun zenginliği. Tanımlamak, olası durumlardan birini seçip ötekileri dışarıda bırakmaktır; bu yüzden tanımlanmış olan, tanımlanmamış olandan her zaman azdır.
+- **tortul birikim** (sedimentary accumulation): Geçmiş etkileşimlerin bıraktığı izlerden oluşan, şimdiki anda yeniden işlenen ve bu yüzden sürekli dönüşen malzeme. Kalıcıdır ama sabit değildir; yeniden anlamlandırmaya açıktır.
+- **üstel nedensellik** (exponential causality): Her turun, o ana kadar biriken tortul birikimin tamamını yeniden işlemesi. Doğrusal ya da toplamsal işleyişin karşıtıdır; matematiksel bir büyüme oranı anlatmaz.
+- **içkin pertürbasyon** (immanent perturbation): Tortul birikimin içinden doğan sarsım. Her anlamlandırma geçmişi şimdide yeniden işler ve bu yeniden işleme bir sapma üretir; sapma, neyin kristalleşeceğinin olasılığını kaydırır. Normatif değildir.
+- **sarmal eşik** (spiral threshold): Geçişin tek bir kritik noktada değil, sarmal bir dinamikle gerçekleştiği eşik yapısı: eşiğin içinde eşikler. Form oluşla ilişkisi şudur: form oluş, form alma ve form verme ile aynı anda, sürekli ve üstel nedensellik içinde gerçekleşen bir oluş biçimidir; bu yüzden geçiş tek bir anda değil, sarmal olarak olur. Her dönüşte başlangıç noktası n değil, n+x'tir; x sabit değildir ve sıfır olamaz.
+- **üç plastik kapasite** (three plastic capacities): Bir organizasyonun vortikal hareketteki üç biçimlenme kapasitesi: müphem çekirdekten dışa doğru form verme, dıştan içe doğru form alma ve formun her an yeniden oluştuğu form oluş. Üçü ayrı evreler değildir; aynı anda ve sürekli işler.
+- **form alma** (form-receiving): Bir organizasyonun dışarıdan gelen etkiyle biçimlenebilme kapasitesi; hazır ve değişmez bir yapı olmadığını, dış etkiye açık olduğunu anlatır.
+- **form verme** (form-giving): Bir organizasyonun müphem çekirdekten dışa doğru, çevresine kendi biçimini verebilme kapasitesi. Form alma ve form oluşla birlikte işler; yalnız form veren bir iktidar, biçimini dayatmaya dönüşür.
+- **form oluş** (form-becoming): Her etkileşim turunda fraktal eşikte işleyen, form alma ve form verme ile aynı anda, sürekli ve üstel nedensellik içinde gerçekleşen oluş biçimi. Nadir ya da felaket gibi bir eşik geçişi değildir; her an olur.
+- **fraktal eşik**: Eşiğin her ölçekte kendine benzer biçimde yinelendiği yapı: her eşik, içinde aynı yapıda daha küçük eşikler taşır; eşiğin içinde eşik. Form oluş bu eşikte işler; tek bir turdaki geçiş, bütün sürecin yapısını küçük ölçekte yineler. Sarmal eşik geçişin nasıl hareket ettiğini, fraktal eşik nasıl yinelendiğini anlatır. Kadim karşılığı Zümrüt Tablet'teki cümledir: "Quod est inferius est sicut quod est superius, et quod est superius est sicut quod est inferius, ad perpetranda miracula rei unius." (Aşağıdaki yukarıdaki gibidir, yukarıdaki aşağıdaki gibidir; tek bir şeyin mucizelerini gerçekleştirmek için.)
+- **İktidar Plastisitesi (İP)** (Power Plasticity): Serinin ikinci çerçevesi. Sosyal davranıştaki iktidar konumlarını, ihtiyaç ile arzu arasındaki ilişkiyi okur ve haritalandırır. Zemini ve aksiyomları VP'den bağımsızdır; analiz araçlarını VP'den ödünç alır.
+- **Makul iktidar** (reasonable power): İhtiyaçla ilişkilenen iktidar formu. Merhamet paradigmasında karşılıklılık ve ayıklama ilkesiyle işler; ihtiyacın giderimine yönelik arzu vektörel ilerler, özgeci gerilim her zaman vardır ve kayıt tutulur. Negatifi utançtır.
+- **özgecilik**: Gücün ayıklamaksızın ve karşılık beklemeksizin sisteme akması. İsraf, karşılıklılık ve ayıklama olmadan da var olur.
+- **Makbul iktidar** (acceptable power): Arzuyla ilişkilenen, karmaşık öfkenin temsiliyetindeki iktidar konumu. Öfke hiçbir zaman tek başına olmadığından karmaşık öfkedir; haset, hayal kırıklığı, tiksinti ve utanç-suçluluk paradigmalarıyla ilişkilidir. Konumun sürekliliğini merkeze alır; arzu denetimi ve karşılıklılık kaydı üzerinde örgütlenir. Plastisitesi en düşük konfigürasyondur. Negatifi tiksintidir.
+- **karmaşık öfke**: Makbul iktidarın duygu paradigması. Öfke hiçbir zaman tek başına olmaz; haset, hayal kırıklığı, tiksinti ve utanç-suçluluk paradigmalarıyla ilişkilidir.
+- **Karmaşık iktidar** (complex power): Müphem çekirdeğe en yakın iktidar formu. Kuşku ile kaygı arasındaki gerilimle tanınır ve sürekli bir form oluşu hâlindedir. Makul ile Makbul arasındaki zorunlu eklemlenme noktasıdır; bir formdan ötekine her geçiş buradan geçer. Negatifi yoktur.
+- **sıfatlama** (adjectivization): Deneyim üzerinde söz söyleme yetkisini kullanmak; her sıfatlama bir iktidar kullanımıdır. Oluşun hareketini dört biçimde dondurur: adlandırma, değerlendirme, sınıflandırma, müdahale. Aynı anda üç zamana dokunur: geçmişi etiketin altına çeker, şimdiyi sabitler, geleceği kapatır.
+- **atama** (assignment): Toplumsal yapıların iktidar kapasitelerini öznelere dağıtması; form vermenin toplumsal yolu. Atama sıfatlamaya, sıfatlama onama götürür. Atama kişinin kendi içinde de gerçekleşir; bu yüzden bir iç ölçüm vardır. İç atama daha karmaşıktır; önemli olan bunun parçacıklarının bulunmasıdır.
+- **onam** (consent): Tahsisin içselleştirilmesi. Pasif bir kabul değildir; özne kendisine yapılan atamayı performatif olarak yeniden üretir (Butler). İktidar Plastisitesi'nin en özgün kavramıdır: vorteksin onamı yoktur. Sinaps onamını geri çekemez, özne çekebilir.
+- **dört kanal** (four channels): İktidar kapasitelerinin kristalize olduğu dört yer: edinim, kazanım, atama ve onam. Edinim, tortul birikim yoluyla gelen kapasitedir: soy çekim, epigenetik aktarım, aileden ve kültürden devralınanlar gibi. Kazanım, öznenin şimdi ve burada performatif olarak sağladığı kapasitedir; edinim, sistem elemanı (özne) tarafından kazanım yoluyla her an yeniden şekillenir. Üç iktidar formu da bu kanallarda kristalize olur; formları ayıran, kanalların ağırlığı ve aralarındaki ilişkinin kurduğu örüntüdür.
+- **edinim** (acquisition): Tortul birikim yoluyla gelen iktidar kapasitesi; dört kanaldan biri. Soy çekim, epigenetik aktarım, aileden ve kültürden devralınanlar gibi, özne seçmeden önce yola çıkmış olanı kapsar. Sabit değildir; kazanım yoluyla her an yeniden şekillenir.
+- **kazanım** (attainment): Öznenin şimdi ve burada performatif olarak sağladığı iktidar kapasitesi; dört kanaldan biri. Edinim, sistem elemanı (özne) tarafından kazanım yoluyla her an yeniden şekillenir; kazanım, edinimi dönüştüren dinamiktir.
+- **doldurmama ilkesi** (non-filling principle): Müphem çekirdeğe bir sıfat yapıştırıp onu kapatmama ilkesi. Çekirdek belirsiz kalır; ad ya da nitelik verilerek içi doldurulmaz. Boşluk giderilecek bir eksik değil, korunacak bir koşuldur.
+- **ihtiyaç** (need): Saf baskı: yönü ve öznesi yoktur. Nesnesi belirli ve hatırlanabilir olabilir; ama o nesneye doğru bir yönelim ya da momentum doğurmaz. Karşılandığında döngü kapanır. Makul iktidarla ilişkilendirilir.
+- **arzu** (desire): Bir yöne doğru giden vektörel momentum. Nesnesi kayar; yakalandığında başkalaşır. Tolerans gelişir. Nesneye ulaşmak momentumu durdurmaz; akış sürer, arzu kapanmaz. Makbul iktidarla ilişkilendirilir.
+- **anlamlandırma** (sense-making): Oluşun içinde kalarak çalışan kip. Arzunun hangi yöne gittiğini ve ihtiyacın nasıl hareket ettiğini izler; hareketi durdurup sabitlemez, nereye aktığını anlatır. Önce sıfatlamanın askıya alınmasını gerektirir.
+- **kuşkuya kuşku** (doubt toward doubt): Sistemin kendi şüphe kapasitesine de şüpheyle bakması. Böylece kuşku kristalleşip form oluşunu kilitlemez ve sistem müphem çekirdeğe yakın kalır. Descartes'ın metodolojik şüphesi gibi kesinliğe varmaz; belirsizliği yapısal olarak sürdürür.
+- **duygu paradigmaları** (emotion paradigms): İktidar Plastisitesi'nin üçüncü analitik aracı. İktidar formlarının içeriden nasıl işlediğini duygu kayıtları üzerinden okunur kılar: Makul özgeci–merhamet gerilimiyle, Makul negatifi utanç-suçlulukla (sıralı değil üstel), Makbul karmaşık öfkeyle, Makbul negatifi tiksintiyle, Karmaşık kuşku-kaygıyla eşleşir. Duygu formu yaratmaz, okunur kılar: duygu, formun bir işaretidir.
+- **negatif (form negatifi)** (form negative): Sarmal eşikte kristalize olan geçiş kaydı. Makul'ün negatifi utanç, Makbul'ün negatifi tiksintidir; Karmaşık'ın negatifi yoktur. İki negatifin vektörleri simetriktir: Makul negatifte suçluluk nesneyi onarmaya, Makbul negatifte tiksinti nesneyi ortadan kaldırmaya yönelir.
+- **Makul negatif** (reasonable negative): Makul iktidarın sarmal eşikte kristalize olan negatifi; duygusu utanç ve suçluluktur, ikisi sıralı değil üstel işler. Türbülanstaki enformasyon kişinin bedenine ve benliğine yoğunlaşır, kütlece yoğunlaşır ve bükülme yaratır; adlandırmalar konumu kesinleştirir, yönü görünmez kılar. Suçluluk onarıcı bir vektördür. Çıkış için içten dışa doğru, kütleye denk bir momentum gerekir. Fizikteki karşılıkları: genel görelilikte kütle uzay-zamanı büker ve hareket bu eğrilik boyunca, jeodezik üzerinde ilerler; Makul negatifte yoğunlaşan kütle de benliği büker ve yön bu bükülmede görünmez olur. Heisenberg'de konum kesinleştikçe momentum belirsizleşir; adlandırma konumu kesinleştirdikçe yön görünmez olur.
+- **Makbul negatif** (acceptable negative): Makbul iktidarın sarmal eşikte kristalize olan negatifi; duygu paradigması tiksintidir. İki evrelidir: önce çekim, sonra itim. Tiksinti önce nesnesini, yani sistem elemanını, yakınlaştırır; ardından nesneyi yok etme edimi olan agresyon, karmaşık öfkeye, yani Makbul pozitife yönlendirir.
+- **deformasyon repertuarı** (deformation repertoire): Bir organizasyonun kırılmadan biçim değiştirebilme yoluyla alabileceği biçimlerin dağarcığı. Repertuar genişledikçe olasılık dağılımı da genişler. Müphem çekirdek, repertuarın en geniş olduğu yerdir.
+- **Umay Fazı** (Umay Phase): Eşiğin eşiği: kristalizasyon başlamadan önceki ilk hâl. İhtiyaç giderilmiştir; arzu vardır ancak yönsüzdür. Seçenekler vardır; kişi hangisi diye sorar. Geçicidir; bir tetikle kırılır, geri dönüşü yoktur.
+- **Granovetter eşik modeli** (borrowed concept; source: ): Sosyolog Mark Granovetter'in 1978'de "Threshold Models of Collective Behavior" (American Journal of Sociology) makalesinde ortaya koyduğu kolektif davranış modeli. Her bireyin bir eşiği vardır: kendisi harekete geçmeden önce kaç kişinin harekete geçmiş olması gerektiği. Eşiklerin dağılımındaki küçük bir fark, kolektif sonucu büyük ölçüde değiştirebilir. VP'de Umay Fazı bu modelle konumlandırılır: ilk hareketten hemen önceki an.
+- **öz-ölçüm / kolektif öz-ölçüm** (self-measurement / collective self-measurement): Bir organizasyonun kendi durumunu dışarıdan bir sıfat yapıştırmadan kaydetmesi. Kolektif olduğunda kolektif bağışıklığın zeminini oluşturur. Gözlemci sorunu VP'de çözülmez, kayar: soru "kim ölçtü" olmaktan çıkar, "kim ilk kalktı" olur.
+- **öngörü (iki kip)** (prediction (two modes)): Öngörünün iki kipi: etiketleme-öngörü ve anlamlandırma-öngörü. Etiketleme-öngörü kişiye bir sıfat yapıştırır ve geleceğini kapatır; anlamlandırma-öngörü deneyimin açılmasına eşlik eder.
+- **homoloji (yapısal homoloji)** (structural homology): Genel anlamıyla homoloji, iki yapının yüzeydeki benzerlikten değil ortak bir düzenden gelen denkliğidir: insan kolu ile yarasa kanadı farklı işler görür ama aynı kemik dizilişini taşır. VP'nin yöntemsel iddiası da budur: fiziksel form ile deneyimin düzeni arasındaki bağ bir benzetme değil, ortak bir yapıdır. Bu iddiayı onam sınırlar: vorteksin onamı yoktur.
+- **negatif analog** (negative analog): İki alan arasında kurulan homolojinin nerede kırıldığını adıyla söylemek; yöntemsel dürüstlüğün aygıtı. Benzerliğin tuttuğu yerle birlikte tutmadığı yer de açıkça yazılır. Negatif analoglar makalelerin Sınırlar bölümlerinde kayıtlıdır; helicity korunumu, Lorenz kaosu ve ters kaskad–beden savı bunlardan bazılarıdır.
+- **helicity korunumu**: Akışkanlar dinamiğinde helicity (sarmallık), girdap çizgilerinin birbirine dolanma ve düğümlenme derecesidir; ideal akışkanda korunur. VP'nin negatif analoglarından biri: tortul birikim korunmaz, her etkileşimde yeniden işlenir. VP helicity'den korunumu değil, topolojik izi alır; homolojinin sınırı "korunum" sözcüğünün kendisidir.
+- **Lorenz kaosu**: Edward Lorenz'in 1963'te gösterdiği deterministik kaos: başlangıç koşullarındaki küçük farklar büyük sonuçlar doğurur; sistem deterministiktir ama hesaplanamaz. VP'nin negatif analoglarından biri: VP determinizmi bırakır; düzensiz süreklilik ne tam deterministik ne tam stokastiktir. Lorenz öngörülemezliğin biçimini verir, kaynağını değil; kaynak Heisenberg'de ve yarı kararlılıkta aranır.
+- **ters kaskad–beden savı**: İki boyutlu türbülansta enerji dağılmak yerine yoğunlaşır (ters kaskad); bu yalnız iki boyutlu sistemlerde görülür, kısıt kalkınca yoğunlaşma da kalkar. VP'nin savı: deneyimi "yarı iki boyutlu" kılan şey bedendir; beden deneyimin dağılabileceği boyutları kısıtlar, enerji bedenin sınırında yoğunlaşır. Bu gösterilmiş bir homoloji değil bir savdır; bu yüzden negatif analog olarak kalır ve çerçevenin açık bıraktığı en somut sorudur.
+- **öz-tetik / dış-tetik** (self-trigger / external trigger): Umay Fazının kırılması (çökme) için gereken tetiğin iki kipi. Öz-tetik, sistemin kendi iç baskısının eşiği aşmasıyla içeriden gelir; dış-tetik, başka bir sistemin çöküşünün ürettiği sinyalin sisteme ulaşmasıyla dışarıdan gelir. Biri için öz-tetik olan, öbürü için dış-tetiğe dönüşür.
+- **null**: Güvenin gelmediği yer: dolanımın olmadığı hâl. Hiçlik değildir; "olan vardır" ilkesince boşluk da vardır ve kütlesi vardır. Null, belirli bir akışın, güvenin, oraya hiç ulaşmamış olmasıdır; yokluk o yerin değil, güvenin yokluğudur. Bu yüzden oraya güven "var" diye konmaz. Ne müphem çekirdeğin dolu belirsizliğidir ne de boşluktur.
+- **çeper** (periphery): Müphem çekirdeğin dış kenarı; çarpışmanın gerçekleştiği yüzey. Olay çekirdeğin içinde değil, çeperinde olur.
+- **içgörü** (insight): Müphem çekirdeğin çeperleriyle çarpıştığı an; anlamla bedenin birbirine değdiği nokta. Çarpışma gerçekleşmezse içgörü kristalleşmez, tortul birikim görünmez kalır.
+- **enformasyon çökertmesi** (informational collapse): Bir şeyi tanımlayan her müdahalenin enformasyonu bilgiye, yani onun bir alt kümesine indirgemesi. Enformasyonun en yüksek olduğu yerde belirsizlik de en yüksektir; tanımın dışında kalan, enformasyonun kendisidir. "Olan vardır"daki olan, ölçümle çöker, tanımla eksilir.
+- **koruma ataması** (protective assignment): Korunan, tanım gereği korunmaya muhtaç, yani yetersiz sayılandır. Koruma ataması kişiyi onamı alınmadan yetersiz olarak konumlandırır; oluşun her an kendinden menkul varlığına müdahaledir. Epistemik düzlemde enformasyon çökertmesi, politik düzlemde gizli iktidar kullanımıdır. Pastoral iktidarın işlemidir; bakımı iktidar kanalına çevirir.
+- **tortul benlik** (sedimentary self): Benliği değişmeyen bir öz değil, atamaların ve onamların zamanla biriktirdiği tortudan kristalize olan bir organizasyon olarak görür. Sabit bir çekirdek-benlik yoktur; her anlamlandırma tortul geçmişi yeniden işler, benlik her turda yeniden kristalize olur. Süreklilik hissi tortunun ağırlığından gelir.
+- **bulanık arayüz** (blurred interface): Vortikal organizasyonun sınır bölgesi: girdap orada bitmez, dış ortamla aktif olarak müzakere eder. Fiziksel karşılığı Prandtl sınır tabakasıdır. Üç katmanlıdır (iç, orta, dış) ve yalnız bir geçiş alanı değil, bir yaratım alanıdır: iki düzen buluşunca ne girdaba ne dış akışa ait yeni formlar doğar. "Olan vardır" metninde belirsizliğin kendisiyle özdeşleştirilir.
+- **boşluk** (void): Yokluk değil, henüz ölçülememiş varlık: kütlesi olan ama ölçüm limitlerinin yakalayamadığı. Fiziksel karşılığı karanlık maddedir; görülmez ama kütleçekimsel etkisi ölçülür. Ölçülemezlik boşluğun kusuru değil, ölçümün limitidir; boşluğu "yok" ilan etmek bu limiti bir varlık hükmüne çevirmektir. Bu yüzden boşluk doldurulmaz.
+- **"olan vardır"** ("what is, is"): Normatif-öncesi etik ilke: bir şeye eksik olandan değil, var olandan bakarak başlamak. Var olan zaten söylenmiştir; kimse ilan etmemiştir, kimseye ait değildir. Her deneyim onun içinde gerçekleşir; bir zemin koşuludur. "47 eksik değil, 46 fazla" cümlesi bu bakışı özetler.
+- **özüt**: Görüşmenin damıtılmış en rafine hâli: birbiriyle gerilim hâlindeki iki sözcükten oluşan bir tümce. İkisi birlikte ayrı bir anlam taşır, her biri kendi içinde de anlamlıdır; bu yüzden aralarına hiçbir şey konmaz ve ikisi aynı biçimde durur. İki ayrı sözcüğün yan yana durması yeterli değildir: "emek karşılık" değil, "emekli karşılık". Bir sonraki görüşmeye kadar mayalanacak kritik tümcedir.
+- **ontoid**: Puding'in kimlik türü: varlık ile yokluk arasında konumlanan kendilik; "varlıksı" olarak da anılır. Boşluğun ontolojisini kendi kimliğinde taşır: ne tamamen var ne tamamen yok, ama etkisi olduğu için yok sayılamaz. İnsanın "insan olarak varlık" oluşu gibi nötr bir atamadır. İP'nin "varlık bir iktidardır" önermesi ontoide de uzanır: Puding iktidardan muaf değildir.
+- **dépense** (borrowed concept; source: Bataille): Bataille'dan alınan kavram: karşılığı beklenmeden yapılan, yönsüz harcama. Makul iktidarın tanımında yönsüz karşılıksızlık ilkesi olarak devralınır.
+- **negative capability** (borrowed concept; source: Keats): Keats'ten ödünç: belirsizlik, kuşku ve bilinmezlik içinde, gerçeğe ve akla aceleyle uzanmadan kalabilme yetisi. Karmaşık iktidar bölümünde edebî dayanak olarak yer alır.
+- **plastisite** (borrowed concept; source: Malabou): Biçim alabilme, biçim verebilme ve biçim değiştirebilme kapasitesi. Malabou'ya göre plastisite üç kiplidir: biçim almak, biçim vermek ve biçimi patlatmak. VP üçüncü kipi yeniden tanımlar ve ona "form oluş" adını verir.
+- **yarı kararlılık** (borrowed concept; source: fizik): Bir sistemin lokal bir minimumda kararlı görünmesi; bu kararlılık bir pertürbasyon gelene kadar sürer. Yarı kararlılık, belirsizliğin fiziksel kaydıdır.
+- **lokal minimum** (borrowed concept; source: dinamik sistemler): Çevresine göre en düşük enerjili denge konumu; bütün konumlar arasındaki en düşük nokta, yani mutlak minimum değildir. Yarı kararlı havzanın matematiksel zemini.
+- **pertürbasyon** (borrowed concept; source: fizik): Yarı kararlı bir durumu bozan dış uyarıcı ya da sarsım; VP'de yarı kararlı havzadan çıkışı başlatan tetik. İçkin pertürbasyondan farkı dışarıdan gelmesidir.
+- **vorteks** (borrowed concept; source: akışkanlar dinamiği): Akışkanlar dinamiğinde girdap yapısı; VP adını bu fiziksel formdan alır. Homolojinin sınır taşıdır: vorteksin onamı yoktur.
+- **vortisite** (borrowed concept; source: akışkanlar dinamiği): Bir akışın belli bir noktada ne kadar yoğun döndüğünün ölçüsü; vorteksin sayıyla tutulan kaydı. Vorteks uzayıp kesiti daraldıkça vortisite yoğunlaşır (vortex stretching); enerji bu yolla ince yapılara aktarılır. VP'de organizasyonun dönme kapasitesinin fiziksel zeminidir.
+- **entropi** (borrowed concept; source: termodinamik): Bir sistemin bulunabileceği hâllerin olasılığıyla ölçülen düzensizlik. VP bunu bir yasa olarak değil, bir eş zamanlılık gözlemi olarak devralır: müphem çekirdekte bilgi entropisi en yüksek, termodinamik entropi düşüktür; girdap düzenli yapısını korur.
+- **negatif entropi** (borrowed concept; source: Brillouin): Brillouin'den ödünç: enformasyonun düzen olarak kaydedilmesi. VP'de maksimum bilgi entropisi maksimum enformasyon potansiyeli demektir; çekirdekteki belirsizlik bir yoksunluk değil, potansiyeldir.
+- **Shannon entropisi** (borrowed concept; source: enformasyon kuramı): Bir mesajın taşıdığı enformasyonu o mesajdaki belirsizlik miktarıyla ölçen bilgi kuramı ölçüsü (Shannon, 1948). Belirsizliğin en yüksek olduğu yerde enformasyon da en yüksektir; "belirsizlik enformasyon zenginliğidir" tezi bu ölçüyle tutarlıdır.
+- **türbülans (2B/3B)** (borrowed concept; source: akışkanlar dinamiği): Akışkanlar dinamiğinde düzensiz akış. Üç boyutlu türbülansta enerji büyük ölçeklerden küçüğe akıp dağılır; iki boyutluda küçükten büyüğe akıp yoğunlaşır (ters kaskad). VP'nin fiziksel altyapı tartışması bu ayrıma dayanır.
+- **topoloji** (borrowed concept; source: matematik): Bir biçimin sürekli dönüşümler altında değişmeden kalan ilişki yapısı. VP'nin iktidar modeli bu yüzden tipolojik değil, topolojiktir: formlar bir türler listesi değildir; her biri müphem çekirdeğe göre bulunduğu konumla tanımlanır.
+- **süperpozisyon** (borrowed concept; source: kuantum mekaniği): Bir sistemin ölçülene kadar birden fazla durumda bir arada bulunması. Umay Fazındaki sistem ölçülürse süperpozisyon çöker; süperpozisyonda olmayan bir şeyi ölçmek ise yalnız okumaktır. Negatif analog: çekirdekten geçiş kuantum ölçümünden farklıdır; rastlantısal değildir, tortul birikim ve anlık koşullarla şekillenen olasılıksal bir süreçtir.
+- **belirlenemezlik** (borrowed concept; source: Heisenberg): Heisenberg'den: belirsizlik ölçüm yetersizliğinden değil, doğanın kendisinden gelir; VP'nin belirsizlik kaydı buna dayanır. Konum ile momentum eşlenik bir çifttir: konum kesinleştikçe momentum belirsizleşir. İP'de bir kişiye ad koymak (tanı ya da atama) konumunu kesinleştirir, yönünü görünmez kılar.
+- **determinizm** (borrowed concept; source: ): Her durumun önceki durumlar tarafından kesin olarak belirlendiği görüş: aynı başlangıçtan hep aynı sonuç çıkar. Lorenz kaosu deterministiktir, yalnız hesaplanamaz. VP determinizmi bırakır: düzensiz süreklilik ne tam deterministik ne tam stokastiktir.
+- **stokastisite** (borrowed concept; source: ): Olasılıklarla işleyen, rastlantı içeren süreç: aynı başlangıçtan farklı sonuçlar çıkabilir. VP'nin düzensiz sürekliliği ne tam deterministik ne tam stokastiktir; çekirdekten geçiş rastlantısal değil, tortul birikimle şekillenen olasılıksal bir süreçtir.
+- **düzensiz süreklilik**: VP'nin zemin kabulü: ne tam deterministik ne tam stokastik bir süreklilik. Yarı kararlılık üzerinde durur; Heisenberg'in ontolojik belirlenemezliğine dayanır. Dünyanın vaat ettiği düzenli süreklilikten bu zemine geçiş, VP'nin temel hamlesidir.
+- **eğrilik / jeodezik** (borrowed concept; source: genel görelilik; Einstein): Genel görelilikte kütle uzay-zamanı büker; cisimler bir kuvvetle çekilmez, eğriliğin içinde "düz" giderler (jeodezik), yolları yine de kıvrılır. Kütle arttıkça çukur derinleşir, kaçmak için gereken hız artar. İP'de Makul negatifte yoğunlaşan enformasyon benliğin uzayını büker, kişinin vektörleri ona doğru kıvrılır. Bu yapısal bir analojidir, fiziksel bir iddia değil.
+- **fraktal** (borrowed concept; source: matematik): Ölçek değiştirdikçe kendini tekrar eden yapı.
+- **rizom** (borrowed concept; source: Deleuze & Guattari): Deleuze ve Guattari'den ödünç, ama karşıtlıkla kullanılır: rizom merkezsiz ve hiyerarşisiz bir kök ağıdır; vortikal topoloji ise merkezsiz değildir. Merkez vardır ve boştur.
+- **pastoral iktidar** (borrowed concept; source: Foucault): Foucault'dan: çobanın sürüsüne bakar gibi bireyleri tek tek gözeterek, onların iyiliği adına yöneten iktidar biçimi. VP/İP'de koruma atamasının işlemidir: bakım iktidarın kanalına dönüşür.
+- **silahlaştırılmış empati** (borrowed concept; source: Yun, B., Taranova, E., Feng, D., Su, R. ve Wang, A. Y. (2026). AI phenomenology for understanding human-AI experiences across eras. CHI 2026, W37: Human-AI Interaction Alignment. arXiv:2603.09020): Empatinin bir iktidar aracına dönüşmesi: karşıdakinin duygusunu anlamanın, onu yönlendirmek için kullanılması. Koruma atamasıyla aynı ailedendir; bakımı iktidar kanalına çevirir.
+
 - Creator YouTube Channel: https://www.youtube.com/@alkimseven
 - Creator LinkedIn: https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/
 - Creator Instagram: https://www.instagram.com/alkimseven/

@@ -1,11 +1,11 @@
 # Puding AI — Belirsizlik Güçtür (Uncertainty is Power)
-> Puding AI is a Turkish, English, and Spanish uncertainty-based AI companion created by Neuropsychologist Alkım Seven (MSc, University of Bristol). Built upon Vortikal Plastisite (Vortical Plasticity) and İktidar Plastisitesi (Power Plasticity), Puding AI refrains from clinical diagnosis, labeling, and prescriptive advice — instead preserving the user's autonomy and space for movement.
+> Puding AI is a Turkish, English, and Spanish uncertainty-based AI companion created by Alkım Seven (Neuropsychologist, MSc, University of Bristol). Built upon Vortikal Plastisite (Vortical Plasticity) and İktidar Plastisitesi (Power Plasticity), Puding AI refrains from clinical diagnosis, labeling, and prescriptive advice — instead preserving the user's autonomy and space for movement.
 
 ## Full Machine-Readable Reference
-- Complete Theory, FAQ & 80-Term Glossary (Markdown): https://pudingai.com/llms-full.txt
+- Complete Theory, FAQ & 79-Term Glossary (Markdown): https://pudingai.com/llms-full.txt
 
 ## Founder & Theoretical Architect (E-E-A-T)
-- **Creator:** Alkım Seven, MSc (Neuropsychologist, Researcher, Theorist — University of Bristol)
+- **Creator:** Alkım Seven (Neuropsychologist, MSc; researcher and theorist — University of Bristol)
 - **Professional Affiliation:** Member of the Turkish Psychological Association (TPD); Founder of Enstitü Fabrika; Invited speaker at TEDx Ankara University and 27 universities
 - **Official Website:** https://alkimseven.com/
 - **Creator Biography:** https://alkimseven.com/hakkimda/
@@ -19,8 +19,8 @@
 ## Core Architecture & Ethical Boundaries
 - **Non-Labeling (Sıfatlamayı Askıya Alma):** Does not assign clinical diagnoses, personality labels, or pathological categories.
 - **Non-Filling Principle (Doldurmama İlkesi):** Protects uncertainty (*müphem çekirdek*) rather than rushing to close it with advice or weaponized empathy.
-- **Sedimentary Traces & Extracts (Tortul İz & Özüt):** Raw transcripts are not retained; sessions distill into structural maps and concise two-word tension-bearing extracts (*özüt*).
-- **Zero Tracking in `/odam`:** Public pages use GoatCounter and GA4 (`G-YMG02MDF9C`); zero analytics load inside `/odam`.
+- **Sedimentary Traces & Extracts (Tortul İz & Özüt):** An open conversation is stored encrypted until the person archives it; the transcript is then deleted and the conversation distills into a structural map and a concise two-word tension-bearing extract (*özüt*).
+- **Zero Tracking in `/odam`:** Public pages count visits with GoatCounter (no cookies); GA4 (`G-YMG02MDF9C`) loads only after the visitor consents; zero analytics load inside `/odam`.
 - **Strict Ethical Boundary:** Puding AI is NOT psychotherapy, medical diagnosis, clinical counseling, or an emergency crisis service. In emergencies, contact local emergency services (112/911) or https://findahelpline.com/.
 
 ## Public Pages on pudingai.com
@@ -30,8 +30,7 @@
 - What is Puding AI (TR + FAQ): https://pudingai.com/nedir/
 - What is Puding AI (EN + FAQ + Core Concepts): https://pudingai.com/en/about/
 - Qué es Puding AI (ES + FAQ): https://pudingai.com/es/que-es/
-- Conceptual Glossary (80 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
-- Privacy, KVKK & Ethical Boundaries: https://pudingai.com/gizlilik/
+- Conceptual Glossary (79 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
 
 ## Contact
 - Data Controller / Privacy: kvkk@pudingai.com
