@@ -5,7 +5,7 @@
   var ANAHTAR = "puding_tema", kok = document.documentElement;
   var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
   var bellek = null;  // localStorage kapalıysa seçim bu sayfada kalır
-  var OTO = {tr: "otomatik", en: "auto", es: "auto"}[(kok.lang || "tr").slice(0, 2)] || "otomatik";
+  var OTO = {tr: "otomatik", en: "auto"}[(kok.lang || "tr").slice(0, 2)] || "otomatik";
 
   function secim() {
     var t = bellek;

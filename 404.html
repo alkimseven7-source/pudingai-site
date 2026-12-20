@@ -12,13 +12,13 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/gorsel/puding-favicon-32.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <link rel="preload" href="/assets/fonts/jost-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/girdap.css?v=1">
+<link rel="stylesheet" href="/assets/girdap.css?v=3">
 <script>/* dil (Alkım, 2026-12-08): Caddy her 404'ü bu tek dosyaya getirir, adres çubuğu istenen yolda kalır.
-   Önce yolun dil öneki (/en/…, /es/…), sonra bu tarayıcıda kayıtlı seçim, sonra tarayıcının dili. Konum ve IP kullanılmaz. */
+   Önce yolun dil öneki (/en/…), sonra bu tarayıcıda kayıtlı seçim, sonra tarayıcının dili. Konum ve IP kullanılmaz. */
 (function(){var y=location.pathname,d=null;
-if(/^\/en(\/|$)/.test(y))d="en";else if(/^\/es(\/|$)/.test(y))d="es";
-if(!d){try{var k=localStorage.getItem("pd_dil");if(k==="tr"||k==="en"||k==="es")d=k}catch(e){}}
-if(!d){var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();d=l==="tr"?"tr":l==="es"?"es":"en"}
+if(/^\/en(\/|$)/.test(y))d="en";
+if(!d){try{var k=localStorage.getItem("pd_dil");if(k==="tr"||k==="en")d=k;else if(k==="es")d="en"}catch(e){}}
+if(!d){var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();d=l==="tr"?"tr":"en"}
 document.documentElement.lang=d;document.documentElement.setAttribute("data-dil",d)})();</script>
 <style>
 .pd-yok{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:40px 24px;text-align:center}
@@ -27,8 +27,8 @@ document.documentElement.lang=d;document.documentElement.setAttribute("data-dil"
 .pd-yok a:hover,.pd-yok a:focus-visible{color:var(--metin)}
 /* Yalnız seçilen dil görünür; betik çalışmazsa Türkçe kalır. */
 .pd-yok [lang]{display:none}
-html:not([data-dil]) h1[lang=tr],html[data-dil=tr] h1[lang=tr],html[data-dil=en] h1[lang=en],html[data-dil=es] h1[lang=es]{display:block}
-html:not([data-dil]) a[lang=tr],html[data-dil=tr] a[lang=tr],html[data-dil=en] a[lang=en],html[data-dil=es] a[lang=es]{display:inline-flex}
+html:not([data-dil]) h1[lang=tr],html[data-dil=tr] h1[lang=tr],html[data-dil=en] h1[lang=en]{display:block}
+html:not([data-dil]) a[lang=tr],html[data-dil=tr] a[lang=tr],html[data-dil=en] a[lang=en]{display:inline-flex}
 </style>
 </head>
 <body>
@@ -36,10 +36,8 @@ html:not([data-dil]) a[lang=tr],html[data-dil=tr] a[lang=tr],html[data-dil=en] a
 <img src="/assets/puding-logo-128.png" alt="Puding AI" width="54" height="66">
 <h1 lang="tr">Bu sayfa yok.</h1>
 <h1 lang="en">This page doesn&rsquo;t exist.</h1>
-<h1 lang="es">Esta página no existe.</h1>
 <a lang="tr" href="/">Ana sayfaya dön →</a>
 <a lang="en" href="/en/">Back to the homepage →</a>
-<a lang="es" href="/es/">Volver al inicio →</a>
 </div>
 <!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
 <script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

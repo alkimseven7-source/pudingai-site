@@ -32,17 +32,6 @@
       analitik: "Google Analytics",
       kaydet: "Save choice",
       degistir: "Cookie preferences"
-    },
-    es: {
-      baslik: "Estadísticas de visitas",
-      metin: "Queremos medir las visitas a estas páginas con Google Analytics. Si lo permites, Google guarda cookies y los datos de tu visita pueden ir a sus servidores en EE. UU. Tus conversaciones con Puding nunca forman parte de esto.",
-      kabul: "Aceptar",
-      reddet: "Rechazar",
-      tercihler: "Preferencias",
-      zorunlu: "El recuento anónimo de visitas (sin cookies) está siempre activo.",
-      analitik: "Google Analytics",
-      kaydet: "Guardar",
-      degistir: "Preferencias de cookies"
     }
   };
 

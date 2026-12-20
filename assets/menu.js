@@ -13,8 +13,7 @@ fetch("/api/kayit_durum", { credentials: "omit" })
 (function () {
   var METIN = {
     tr: {ac: "AÇ", acEtiket: "Puding'i aç"},
-    en: {ac: "OPEN", acEtiket: "Open Puding"},
-    es: {ac: "ABRIR", acEtiket: "Abrir Puding"}
+    en: {ac: "OPEN", acEtiket: "Open Puding"}
   };
   var T = METIN[(document.documentElement.lang || "tr").slice(0, 2)] || METIN.tr;
   var ua = navigator.userAgent;

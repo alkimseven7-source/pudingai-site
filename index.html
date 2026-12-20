@@ -10,12 +10,12 @@
 if(q.has("d")){q.delete("d");var t=q.toString();history.replaceState(null,"",location.pathname+(t?"?"+t:"")+location.hash)}
 if(q.get("dil")==="tr"){try{localStorage.setItem("pd_dil","tr")}catch(e){}q.delete("dil");var r=q.toString();history.replaceState(null,"",location.pathname+(r?"?"+r:"")+location.hash);return}
 if(q.has("sor")||/bot|crawl|spider|slurp|facebookexternalhit|preview|lighthouse/i.test(navigator.userAgent))return;
-if(s!=="tr"&&s!=="en"&&s!=="es"){var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();s=l==="tr"?"tr":l==="es"?"es":"en";try{localStorage.setItem("pd_dil",s)}catch(e){}}
+if(s==="es"){s="en";try{localStorage.setItem("pd_dil",s)}catch(e){}}
+if(s!=="tr"&&s!=="en"){var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase();s=l==="tr"?"tr":"en";try{localStorage.setItem("pd_dil",s)}catch(e){}}
 if(s!=="tr")location.replace("/"+s+"/"+location.search+location.hash)})();</script>
 <link rel="canonical" href="https://pudingai.com/">
 <link rel="alternate" hreflang="tr" href="https://pudingai.com/">
 <link rel="alternate" hreflang="en" href="https://pudingai.com/en/">
-<link rel="alternate" hreflang="es" href="https://pudingai.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://pudingai.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Puding AI">
@@ -40,10 +40,10 @@ if(s!=="tr")location.replace("/"+s+"/"+location.search+location.hash)})();</scri
 <link rel="icon" type="image/png" sizes="32x32" href="/gorsel/puding-favicon-32.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <link rel="preload" href="/assets/fonts/jost-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/girdap.css?v=2">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pudingai.com/#website","name":"Puding AI","url":"https://pudingai.com/","inLanguage":["tr","en","es"],"creator":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]}},{"@type":"SoftwareApplication","@id":"https://pudingai.com/#software","name":"Puding AI","alternateName":"Puding — Belirsizlik Güçtür","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["tr","en","es"],"url":"https://pudingai.com/","creator":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]},"author":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]},"isBasedOn":"https://alkimseven.com/yazilar/olan-vardir/","sameAs":["https://alkimseven.com/puding-ai/","https://www.instagram.com/pudingai_/"],"description":"Alkım Seven (Nöropsikolog, MSc, University of Bristol) tarafından geliştirilen, tanı ve öğüt vermeden belirsizlikte eşlik eden yapay zekâ."}]}</script>
+<link rel="stylesheet" href="/assets/girdap.css?v=3">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pudingai.com/#website","name":"Puding AI","url":"https://pudingai.com/","inLanguage":["tr","en"],"creator":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]}},{"@type":"SoftwareApplication","@id":"https://pudingai.com/#software","name":"Puding AI","alternateName":"Puding — Belirsizlik Güçtür","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["tr","en"],"url":"https://pudingai.com/","creator":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]},"author":{"@type":"Person","@id":"https://alkimseven.com/#person","name":"Alkım Seven","jobTitle":"Nöropsikolog, MSc · Araştırmacı · Teorisyen","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Bristol"},"memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği (TPD)"},"knowsAbout":["Neuropsychology","Vortical Plasticity","Power Plasticity","AI Ethics","Decision-Making Under Uncertainty"],"url":"https://alkimseven.com/","sameAs":["https://alkimseven.com/hakkimda/","https://alkimseven.com/puding-ai/","https://alkimseven.com/en/","https://www.instagram.com/pudingai_/","https://www.youtube.com/@alkimseven","https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/","https://www.instagram.com/alkimseven/"]},"isBasedOn":"https://alkimseven.com/yazilar/olan-vardir/","sameAs":["https://alkimseven.com/puding-ai/","https://www.instagram.com/pudingai_/"],"description":"Alkım Seven (Nöropsikolog, MSc, University of Bristol) tarafından geliştirilen, tanı ve öğüt vermeden belirsizlikte eşlik eden yapay zekâ."}]}</script>
 <!-- Google Analytics 4 yalnız rızayla (yalnız tanıtım sayfaları; /odam izlenmez): rıza yokken istek ve çerez yok -->
-<script src="/assets/analitik.js?v=1" defer></script>
+<script src="/assets/analitik.js?v=2" defer></script>
 </head>
 <body>
 
@@ -53,7 +53,7 @@ if(s!=="tr")location.replace("/"+s+"/"+location.search+location.hash)})();</scri
 <nav class="pd-nav" aria-label="Ana menü">
 <a href="/nedir/">NEDİR</a>
 <a href="/sozluk/">SÖZLÜK</a>
-<span class="pd-dil" role="group" aria-label="Dil"><a href="/?dil=tr" data-dil="tr" hreflang="tr" lang="tr" aria-current="true">TR</a><a href="/en/" data-dil="en" hreflang="en" lang="en">EN</a><a href="/es/" data-dil="es" hreflang="es" lang="es">ES</a></span>
+<span class="pd-dil" role="group" aria-label="Dil"><a href="/?dil=tr" data-dil="tr" hreflang="tr" lang="tr" aria-current="true">TR</a><a href="/en/" data-dil="en" hreflang="en" lang="en">EN</a></span>
 </nav>
 </header>
 
@@ -145,7 +145,7 @@ if(s!=="tr")location.replace("/"+s+"/"+location.search+location.hash)})();</scri
 </footer>
 
 <script src="/assets/dil.js?v=1" defer></script>
-<script src="/assets/kapi.js?v=2" defer></script>
+<script src="/assets/kapi.js?v=3" defer></script>
 <!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
 <script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

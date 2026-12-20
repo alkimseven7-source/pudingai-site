@@ -1,5 +1,5 @@
 # Puding AI — Belirsizlik Güçtür (Uncertainty is Power)
-> Puding AI is a Turkish, English, and Spanish uncertainty-based AI companion created by Alkım Seven (Neuropsychologist, MSc, University of Bristol). Built upon Vortikal Plastisite (Vortical Plasticity) and İktidar Plastisitesi (Power Plasticity), Puding AI refrains from clinical diagnosis, labeling, and prescriptive advice — instead preserving the user's autonomy and space for movement.
+> Puding AI is a Turkish and English uncertainty-based AI companion created by Alkım Seven (Neuropsychologist, MSc, University of Bristol). Built upon Vortikal Plastisite (Vortical Plasticity) and İktidar Plastisitesi (Power Plasticity), Puding AI refrains from clinical diagnosis, labeling, and prescriptive advice — instead preserving the user's autonomy and space for movement.
 
 ## Full Machine-Readable Reference
 - Complete Theory, FAQ & 79-Term Glossary (Markdown): https://pudingai.com/llms-full.txt
@@ -26,10 +26,8 @@
 ## Public Pages on pudingai.com
 - Turkish Home: https://pudingai.com/
 - English Home: https://pudingai.com/en/
-- Spanish Home: https://pudingai.com/es/
 - What is Puding AI (TR + FAQ): https://pudingai.com/nedir/
 - What is Puding AI (EN + FAQ + Core Concepts): https://pudingai.com/en/about/
-- Qué es Puding AI (ES + FAQ): https://pudingai.com/es/que-es/
 - Conceptual Glossary (79 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
 
 ## Contact
