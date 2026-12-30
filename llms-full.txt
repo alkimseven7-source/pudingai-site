@@ -43,7 +43,7 @@ Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinam
 - **Power Plasticity (İktidar Plastisitesi):** Examines how power operates as a shifting relational capacity — not only coercion, but also naming, guidance, or care.
 - **Non-Labeling (Sıfatlamayı Askıya Alma):** Refraining from freezing a person's past, present, and future into a single diagnostic or personality adjective.
 - **Non-Filling Principle (Doldurmama İlkesi):** Protecting open space instead of immediately filling uncertainty with premature answers or scripts.
-- **Ambiguous Core (Müphem Çekirdek):** The fertile region of uncertainty that holds unread information before premature closure narrows it.
+- **Indeterminate Core (Müphem Çekirdek):** The fertile region of uncertainty that holds unread information before premature closure narrows it.
 - **Sedimentary Trace (Tortul İz):** Structural continuity carried from one conversation to the next; a conversation's transcript is deleted once it is archived.
 - **Extract (Özüt):** A concise two-word tension-bearing distillation capturing what remains alive after a session.
 - **Weaponized Empathy (Silahlandırılmış Empati):** When understanding another's emotion subtly becomes an instrument of control rather than autonomy.
@@ -52,7 +52,7 @@ Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinam
 
 ## Complete Conceptual Glossary (79 Terms — Turkish Original from https://pudingai.com/sozluk/)
 - **Vortikal Plastisite (VP)** (Vortical Plasticity): Bir organizasyonu (bir insanı, bir ilişkiyi, bir kolektifi) girdap topolojisi üzerinden kuran bir çerçeve. Merkezinde müphem bir çekirdek vardır; çevresinde tortul birikim, üç plastik kapasite ve yarı kararlılık yer alır. Eksiklikten değil, mevcudiyetten yola çıkar.
-- **müphem çekirdek** (ambiguous core): Vortikal topolojinin ontolojik merkezi. Merkez vardır ama boştur; bir makam değil, bir koşuldur. Hareketin en aza indiği, yeniden organizasyon potansiyelinin en yükseğe çıktığı yerdir. İhtiyaç belirgindir, arzu tamamen erimiştir.
+- **müphem çekirdek** (indeterminate core): Vortikal topolojinin ontolojik merkezi. Merkez vardır ama boştur; bir makam değil, bir koşuldur. Hareketin en aza indiği, yeniden organizasyon potansiyelinin en yükseğe çıktığı yerdir. İhtiyaç belirgindir, arzu tamamen erimiştir.
 - **entropi dekorelasyonu** (entropy decorrelation): Bilgisel belirsizlik ile termodinamik düzenin aynı anda var olması. Müphem çekirdekte Shannon entropisi en yüksek, termodinamik entropi düşüktür: düzen bilgiyi garanti etmez.
 - **belirsizlik** (ambiguity/indeterminacy): Giderilmesi gereken bir kusur değil, enformasyonun zenginliği. Tanımlamak, olası durumlardan birini seçip ötekileri dışarıda bırakmaktır; bu yüzden tanımlanmış olan, tanımlanmamış olandan her zaman azdır.
 - **tortul birikim** (sedimentary accumulation): Geçmiş etkileşimlerin bıraktığı izlerden oluşan, şimdiki anda yeniden işlenen ve bu yüzden sürekli dönüşen malzeme. Kalıcıdır ama sabit değildir; yeniden anlamlandırmaya açıktır.
