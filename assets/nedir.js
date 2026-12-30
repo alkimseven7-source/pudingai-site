@@ -66,7 +66,7 @@ function imlec(c){const m={x:0,y:0,g:0,h:0};
   else{T.forEach(a=>a.classList.remove('yan1'));t+=d/230;if(t>=1){t=0;i=j;bek=50;j=istek>=0&&istek!=i?istek:(i+1+((Math.random()*3)|0))%4;istek=-1}}
   const u=e(Math.min(1,t)),r=228-172*Math.sin(PI*u)**.8;let A=F[i],B=F[j];while(B<A+.4)B+=2*PI;const a=A+(B-A+(B-A<PI?2*PI:0))*e(Math.max(0,Math.min(1,(t-.16)/.68)));
   const X=320+r*Math.cos(a),Z=320+r*Math.sin(a);g.setAttribute('cx',X);g.setAttribute('cy',Z);g.style.opacity=1;p.unshift(X.toFixed(1)+' '+Z.toFixed(1));p.length=Math.min(p.length,64);Y.forEach((q,k)=>{const b=p.slice(k*16,k*16+17);q.setAttribute('d',b.length>1?'M'+b.join('L'):'')})};
- const bas=canli(s,kare);if(az)kare(1);T.forEach((a,k)=>{const f=()=>{istek=k;if(t==0&&k!=i){j=k;bek=0}bas(6000)};a.addEventListener('pointerenter',f);a.addEventListener('click',f)})}
+ const bas=canli(s,kare);if(az)kare(1);s.addEventListener('pointerdown',()=>bas(4000));T.forEach((a,k)=>{const f=()=>{istek=k;if(t==0&&k!=i){j=k;bek=0}bas(6000)};a.addEventListener('pointerenter',f);a.addEventListener('click',f)})}
 
 // 5 Sifon: imleç yaklaşınca sallanır, çekince sayfa aşağı akar
 {const b=document.getElementById('tut'),s=b.firstElementChild;let a=0,v=0,y=0,w=0,cek=0,ac=false,px=0,t0=0;
