@@ -133,15 +133,6 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
 .pd-manset{font-size:clamp(32px,3.6vw,52px);font-weight:300;line-height:1.15;letter-spacing:-.01em}
 .pd-uclu{display:flex;flex-wrap:wrap;gap:16px 48px;font-size:22px;color:var(--metin-2)}
 .pd-alinti{padding:36px 0 0;border-top:1px solid var(--cizgi);font-size:clamp(28px,3vw,42px);font-style:italic;font-weight:300;line-height:1.25}
-.pd-sayilar{max-width:var(--en);margin:0 auto;padding:120px var(--yan) 140px;display:flex;flex-direction:column;gap:56px}
-.pd-sayi-ciftleri{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 56px}
-.pd-sayi{display:flex;flex-direction:column}
-.pd-sayi b{font-size:clamp(120px,22vw,320px);font-weight:300;line-height:.8;letter-spacing:-.05em}
-.pd-sayi i{font-style:italic;color:var(--pembe)}
-.pd-sayi span{margin-top:20px;font-size:14px;letter-spacing:.36em;color:var(--soluk)}
-.pd-sayi-yazi{display:flex;flex-wrap:wrap;gap:32px 72px}
-.pd-sayi-yazi>p:first-child{flex:2 1 480px;min-width:0;font-size:22px;line-height:1.55;color:var(--metin-2)}
-.pd-sayi-yazi>p:last-child{flex:1 1 300px;min-width:0;font-size:14px;line-height:1.6;font-style:italic;color:var(--soluk)}
 .pd-dizi{max-width:var(--en);margin:0 auto;padding:140px var(--yan);display:flex;flex-direction:column;gap:56px}
 .pd-dizi h2{font-size:clamp(44px,5.6vw,84px);font-weight:300;line-height:.98;letter-spacing:-.02em}
 .pd-kartlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));border-top:1px solid var(--cizgi)}
@@ -149,12 +140,22 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
 .pd-kartlar>article:first-child{padding-left:0}
 .pd-kartlar>article:last-child{padding-right:0;border-right:0}
 .pd-kartlar h3{font-size:34px;font-weight:400}
-.pd-adimlar{list-style:none;padding:0;display:flex;flex-direction:column}
-.pd-adimlar li{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 40px;padding:36px 0;border-top:1px solid var(--cizgi)}
-.pd-adimlar li:last-child{border-bottom:1px solid var(--cizgi)}
-.pd-adimlar .pd-no{width:56px;font-size:13px;letter-spacing:.23em;color:var(--soluk-2)}
-.pd-adimlar .pd-ad{flex:1 1 260px;font-size:32px;font-weight:300}
-.pd-adimlar .pd-ac{flex:2 1 380px;font-size:18px;line-height:1.6;color:var(--metin-2)}
+/* başlık solda, metin sağda (Nedir: Kuramsal temelimiz, Puding ne yapar?; Etik) — Alkım, 2026-12-30 */
+.pd-satirlar{display:flex;flex-direction:column}
+.pd-satirlar>article{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px 48px;padding:40px 0;border-top:1px solid var(--cizgi)}
+.pd-satirlar>article:last-child{border-bottom:1px solid var(--cizgi)}
+.pd-dizi .pd-satirlar h2,.pd-dizi .pd-satirlar h3{flex:1 1 260px;min-width:0;font-size:32px;font-weight:300;line-height:1.2;letter-spacing:0}
+.pd-satirlar>article>div{flex:2 1 440px;min-width:0;max-width:68ch;display:flex;flex-direction:column;gap:18px;font-size:18px;line-height:1.6;color:var(--metin-2)}
+.pd-satirlar strong{font-weight:500;color:var(--metin)}
+.pd-satirlar ul,.pd-satirlar ol{padding-left:1.2em;display:flex;flex-direction:column;gap:12px}
+.pd-satirlar ol{padding-left:1.5em}
+.pd-satirlar li::marker{color:var(--pembe)}
+.pd-ornek-soz{padding-left:20px;border-left:1px solid var(--pembe);color:var(--metin)}
+.pd-terim{font-size:14px;color:var(--soluk);white-space:nowrap}
+.pd-terim a{color:var(--soluk)}
+.pd-etik{padding-top:72px}
+.pd-etik-son{display:flex;flex-direction:column;gap:20px}
+.pd-etik-son .pd-manset{font-size:clamp(22px,2.2vw,28px);line-height:1.35}
 .pd-bant{max-width:var(--en);margin:0 auto;padding:140px var(--yan);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:40px}
 .pd-bant h2{font-size:clamp(52px,7vw,112px);font-weight:300;line-height:.95;letter-spacing:-.03em}
 .pd-bant .pd-ikinci{display:inline-block;padding-left:1em;font-style:italic}
@@ -197,7 +198,7 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
   .pd-dikey{display:none}
   .pd-ucu-izgara>div{padding:36px 0!important;border-right:0;border-top:1px solid var(--cizgi)}
   .pd-ucu-izgara>div:first-child{border-top:0}
-  .pd-ikili,.pd-yan-yana,.pd-dizi,.pd-bant,.pd-sayilar{padding-top:72px;padding-bottom:72px;gap:40px}
+  .pd-ikili,.pd-yan-yana,.pd-dizi,.pd-bant{padding-top:72px;padding-bottom:72px;gap:40px}
   .pd-ikili{gap:40px}
   .pd-ornek{padding:28px;gap:28px!important}
   .pd-ozut-satir+.pd-ozut-satir{padding-left:8%!important}
@@ -205,8 +206,10 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
   .pd-son .pd-ikinci{padding-left:.8em}
   .pd-kartlar>article{padding:36px 0!important;border-right:0;border-top:1px solid var(--cizgi)}
   .pd-kartlar>article:first-child{border-top:0}
-  .pd-uclu,.pd-sayi-yazi>p:first-child{font-size:19px}
-  .pd-adimlar .pd-ad{font-size:26px}
+  .pd-uclu{font-size:19px}
+  .pd-satirlar>article{padding:32px 0}
+  .pd-dizi .pd-satirlar h2,.pd-dizi .pd-satirlar h3{font-size:26px}
+  .pd-etik{padding-top:40px}
   .pd-devam{padding:72px var(--yan)}
   .pd-dip-sag{margin-left:0}
   /* dokunma alanı (Alkım, 2026-12-08): alt bilgi bağlantıları telefonda 44 px */

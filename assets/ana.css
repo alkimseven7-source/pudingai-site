@@ -1,0 +1,67 @@
+/* pudingai.com ana sayfa (Alkım, 2026-12-30): ışık, girdap, tortu; gece modu. Yalnız index.html ve en/index.html.
+   Nedir, Etik ve Sözlük girdap.css ile çalışır. Jost yerel (SIL OFL 1.1, assets/fonts/OFL-jost.txt): Google'a istek gitmez. */
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Jost';font-style:italic;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Jost';font-style:italic;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--z:#fff;--m:#3a2630;--s:#75606a;--d:#3d2430;--dm:#fff;--c:#e6d9df}
+.pembe{--z:#fdeff4;--m:#47182c;--s:#81566a;--d:#8f2347;--dm:#fff;--c:#efd0dc}
+html{background:#fff;color-scheme:light}html.gece{color-scheme:dark;background:#120b10;--z:#120b10;--m:#f5ebef;--s:#bda9b2;--d:#f7eef1;--dm:#2a1822;--c:#35232d}
+html.gece .pembe{--z:#1f1019;--m:#f9e6ee;--s:#cba9b7;--d:#f3a9c4;--dm:#3a1023;--c:#472838}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--z);color:var(--m);font:400 18px/1.55 Jost,Futura,"Century Gothic",system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2{font-weight:300;letter-spacing:-.02em;line-height:1.03;margin:0;text-wrap:balance}h2{font-size:clamp(34px,5.2vw,68px)}p{margin:0}a{color:inherit}
+.ic{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.b{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 32px;border-radius:29px;background:var(--d);color:var(--dm);font-weight:500;font-size:19px;text-decoration:none;transition:transform .25s}.b:hover{transform:translateY(-2px)}
+:focus-visible{outline:2px solid #d8842a;outline-offset:3px}canvas{display:block}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#kahraman{height:170vh;height:170svh;background:#080407;color:#f7eef1;position:relative}
+.yap{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;touch-action:pan-y}.yap{background:radial-gradient(ellipse 62% 58% at 50% 52%,#fff 0 40%,#ffd2b0 56%,#5e2434 78%,#080407 100%)}.yap>canvas{position:absolute;inset:0;width:100%;height:100%}
+header{position:relative;z-index:2;display:flex;align-items:center;gap:26px;padding-top:22px}header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;text-shadow:0 0 14px rgba(23,14,21,.8)}header .l{font-weight:500;font-size:20px;margin-right:auto;gap:10px}
+#gd{width:44px;height:44px;padding:11px;border:0;background:none;color:inherit;cursor:pointer;margin-left:-8px;margin-right:-10px}#gd svg{display:block;width:22px;height:22px;fill:currentColor;filter:drop-shadow(0 0 6px rgba(8,4,7,.8))}#gd .gun,html.gece #gd .ay{display:none}html.gece #gd .gun{display:block}
+.soz{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#331a28;--d:#331a28;--dm:#fff;pointer-events:none}.soz a{pointer-events:auto}
+h1{font-size:clamp(44px,6.6vw,104px);font-weight:400}h1 i{font-weight:300}.alt{font-size:clamp(18px,1.6vw,23px);color:#5b3a49;margin:16px auto 26px;max-width:20em;text-wrap:balance}
+@media(max-width:760px){header{gap:13px}header .l{font-size:18px}.soz .b{padding:0 26px}}
+
+.sah{position:relative;height:clamp(600px,100vh,960px);overflow:hidden;touch-action:pan-y}.sah>canvas{position:absolute;inset:0;width:100%;height:100%}.sah .ic{position:relative}.sah p{color:var(--s);margin-top:20px;max-width:21em;font-size:20px}
+#girdap .ic{padding-top:clamp(70px,26vh,250px)}#girdap h2{max-width:7.2em}
+#nokta{position:absolute;z-index:1;width:16px;height:16px;margin:-8px;border-radius:50%;background:#e08a2c;box-shadow:0 0 0 3px #fff,0 0 26px 8px rgba(224,138,44,.35);pointer-events:none}
+@media(max-width:760px){#girdap .ic{padding-top:56px}}
+
+.gec{height:clamp(100px,13vw,170px);background:linear-gradient(#fff,#fdeff4)}html.gece .gec{background:linear-gradient(#120b10,#1f1019)}#derin .ic{padding-top:clamp(20px,3vw,40px)}.pembe{background:var(--z);color:var(--m)}
+
+#son{padding:clamp(90px,14vw,190px) 0 clamp(70px,9vw,120px)}#son h2{font-size:clamp(44px,8vw,116px);margin-bottom:38px}
+footer{border-top:1px solid var(--c);padding:26px 0 40px;font-size:15px;color:var(--s)}footer .ic{display:flex;flex-wrap:wrap;gap:8px 26px}footer a{min-height:32px}footer .pd-dip-ic{align-items:center}.pd-dip-sag{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px}.pd-ig{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;margin:-9px -12px}
+.pd-sayac{flex:1 0 100%;font-size:13px}.pd-sayac>span{display:block;max-width:62ch}
+@media(max-width:760px){.pd-dip-sag{margin-left:0}footer .ic{row-gap:0}footer a,footer .pd-riza-degistir{min-height:44px;display:inline-flex;align-items:center}.pd-ig{margin:0 -12px}.pd-sayac{margin-top:8px}}
+
+/* ---- canlı sayfadan gelen parçalar ---- */
+.pd-dil a{min-width:30px;justify-content:center}
+/* gece modu seçilince tuval henüz çizilmeden de zemin doğru; WebGL2 yoksa ya da bağlam düşerse tuval ve nokta kalkar, düz zemin kalır */
+.cizimsiz canvas,.cizimsiz #nokta{display:none}
+#kahraman:has(.cizimsiz){height:100vh;height:100svh;min-height:560px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#kahraman{height:100vh;height:100svh;min-height:560px}}
+/* şerit ana sayfanın kendi renklerini kullanır: gündüz açık, gece koyu */
+html{--zemin-2:#fff;--cizgi:#e6d9df;--metin:#3a2630;--metin-2:#3a2630;--soluk:#75606a;--soluk-2:#8a7480;--pembe:#8f2347;--en:1240px;--yan:clamp(18px,4vw,48px)}
+html.gece{--zemin-2:#1a1017;--cizgi:#35232d;--metin:#f5ebef;--metin-2:#e6d6de;--soluk:#bda9b2;--soluk-2:#9d8893;--pembe:#f3a9c4}
+.pd-riza p{margin:0}
+.pd-riza-degistir{font-size:15px;color:inherit!important;text-align:left}
+/* ---- Rıza şeridi (Alkım, 2026-12-16; assets/analitik.js) ---- akışın içinde, sayfanın başında; üç düğme aynı görünür */
+.pd-riza{background:var(--zemin-2);border-bottom:1px solid var(--cizgi)}
+.pd-riza-ic{max-width:var(--en);margin:0 auto;padding:16px var(--yan);display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;font-size:14px;line-height:1.5;color:var(--metin-2)}
+.pd-riza-metin{flex:1 1 420px;max-width:74ch}
+.pd-riza-dugmeler{display:flex;gap:8px;flex:0 1 420px}
+.pd-riza-dugme{flex:1 1 0;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--soluk-2);border-radius:22px;background:none;color:var(--metin);font:400 14px Jost,system-ui,sans-serif;cursor:pointer}
+.pd-riza-dugme:hover{border-color:var(--metin)}
+.pd-riza-tercih{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.pd-riza-tercih[hidden]{display:none}
+.pd-riza-tercih label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.pd-riza-tercih input{width:20px;height:20px;margin:0;accent-color:var(--pembe)}
+.pd-riza-tercih .pd-riza-dugme{flex:0 0 auto}
+.pd-riza-degistir{background:none;border:0;padding:0;min-height:44px;color:var(--soluk);font:inherit;text-decoration:underline;cursor:pointer}
+.pd-riza-degistir:hover{color:var(--metin)}
+@media (max-width:560px){
+  .pd-riza-ic{padding:12px var(--yan);font-size:13px;line-height:1.4;gap:10px}
+  .pd-riza-metin,.pd-riza-dugmeler{flex:1 0 100%}
+}

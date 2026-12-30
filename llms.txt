@@ -28,6 +28,8 @@
 - English Home: https://pudingai.com/en/
 - What is Puding AI (TR + FAQ): https://pudingai.com/nedir/
 - What is Puding AI (EN + FAQ + Core Concepts): https://pudingai.com/en/about/
+- Ethical Framework (TR): https://pudingai.com/etik/
+- Ethical Framework (EN): https://pudingai.com/en/ethics/
 - Conceptual Glossary (79 Terms — Vortikal Plastisite & İktidar Plastisitesi): https://pudingai.com/sozluk/
 
 ## Contact
