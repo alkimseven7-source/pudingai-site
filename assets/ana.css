@@ -18,11 +18,11 @@ h1,h2{font-weight:300;letter-spacing:-.02em;line-height:1.03;margin:0;text-wrap:
 
 #kahraman{height:170vh;height:170svh;background:#080407;color:#f7eef1;position:relative}
 .yap{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;touch-action:pan-y}.yap{background:radial-gradient(ellipse 62% 58% at 50% 52%,#fff 0 40%,#ffd2b0 56%,#5e2434 78%,#080407 100%)}.yap>canvas{position:absolute;inset:0;width:100%;height:100%}
-header{position:relative;z-index:2;display:flex;align-items:center;gap:26px;padding-top:22px}header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;text-shadow:0 0 14px rgba(23,14,21,.8)}header .l{font-weight:500;font-size:20px;margin-right:auto;gap:10px}
-#gd{width:44px;height:44px;padding:11px;border:0;background:none;color:inherit;cursor:pointer;margin-left:-8px;margin-right:-10px}#gd svg{display:block;width:22px;height:22px;fill:currentColor;filter:drop-shadow(0 0 6px rgba(8,4,7,.8))}#gd .gun,html.gece #gd .ay{display:none}html.gece #gd .gun{display:block}
+header{position:relative;z-index:2;display:flex;align-items:center;gap:26px}header.ic{padding-top:28px}header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}header .l{font-weight:500;font-size:20px;margin-right:auto;gap:10px}
+#gd{width:44px;height:44px;padding:11px;border:0;background:none;color:inherit;cursor:pointer;margin-left:-8px;margin-right:-10px}#gd svg{display:block;width:22px;height:22px;fill:currentColor}#gd .gun,html.gece #gd .ay{display:none}html.gece #gd .gun{display:block}
 .soz{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#331a28;--d:#331a28;--dm:#fff;pointer-events:none}.soz a{pointer-events:auto}
 h1{font-size:clamp(44px,6.6vw,104px);font-weight:400}h1 i{font-weight:300}.alt{font-size:clamp(18px,1.6vw,23px);color:#5b3a49;margin:16px auto 26px;max-width:20em;text-wrap:balance}
-@media(max-width:760px){header{gap:13px}header .l{font-size:18px}header a{white-space:nowrap}.soz .b{padding:0 26px}}
+@media(max-width:760px){header{gap:13px}header.ic{padding-top:18px}header .l{font-size:18px}header a{white-space:nowrap}.soz .b{padding:0 26px}}
 @media(max-width:480px){header{gap:14px;font-size:16px}header .l{font-size:0;gap:0}}
 
 .sah{position:relative;height:clamp(600px,100vh,960px);overflow:hidden;touch-action:pan-y}.sah>canvas{position:absolute;inset:0;width:100%;height:100%}.sah .ic{position:relative}.sah p{color:var(--s);margin-top:20px;max-width:21em;font-size:20px}
