@@ -36,7 +36,7 @@ Açık görüşmenin yazışması, sen görüşmeyi arşive kaldırana dek şifr
 Puding AI, Nöropsikolog, MSc, araştırmacı ve teorisyen Alkım Seven (University of Bristol) tarafından tasarlanmıştır. Alkım Seven, Vortikal Plastisite ve İktidar Plastisitesi kuramlarının yazarı, Türk Psikologlar Derneği (TPD) üyesi, Enstitü Fabrika kurucu başkanı ve TEDx ile 27 üniversitede davetli konuşmacıdır.
 
 ### Vortikal Plastisite ve İktidar Plastisitesi ne anlama gelir?
-Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'nin 85 kavramlık özgün sözlüğü bu iki kuramı açıklar.
+Vortikal Plastisite, insan deneyimini sabit etiketler yerine sürekli akan dinamik bir oluş ve eşik geçişleri olarak okur. İktidar Plastisitesi ise gündelik ilişkilerde, dilde, koruma veya yönlendirme biçimlerinde görünmeyen güç konumlarının nasıl şekil değiştirdiğini inceler. Puding AI'nin 85 kavramlık sözlüğü bu iki kuramı açıklar.
 
 ## Core Concepts (English Summary)
 - **Vortical Plasticity (Vortikal Plastisite):** Models experience as continuous vortex-like movement and threshold transitions rather than static traits.
