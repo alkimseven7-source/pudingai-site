@@ -45,7 +45,7 @@
 .sozluk .eng{font-style:italic;color:var(--k);font-size:20px;margin:10px 0 0}
 .sozluk .kis{font-size:clamp(21px,2vw,25px);line-height:1.5;color:var(--m);margin:30px 0 0;font-weight:300}
 .sozluk .gun{margin:26px 0 0;padding-left:22px;border-left:2px solid var(--r,var(--v));font-size:19px;max-width:62ch}
-.sozluk .kis a{text-decoration-color:#6b6477;text-underline-offset:5px;text-decoration-thickness:1px}
+.sozluk .kis a,.sozluk .gun a,.sozluk details p a{text-decoration-color:#6b6477;text-underline-offset:5px;text-decoration-thickness:1px}
 .sozluk .kis a:hover{text-decoration-color:var(--v)}
 .sozluk details{border-top:1px solid var(--c);margin-top:30px}
 .sozluk details+details{margin-top:0}
@@ -56,6 +56,9 @@
 .sozluk [open]>summary::after{content:"–"}
 .sozluk details>div{padding:0 0 22px;max-width:64ch}
 .sozluk details p{margin:0 0 14px}
+.sozluk .te details h2{font-size:16px;font-weight:500;margin:20px 0 6px}
+.sozluk .kay{overflow-wrap:anywhere;font-size:17px}
+.sozluk .odn{font-size:17px;color:var(--k);margin:8px 0 0}
 .sozluk .dg{min-height:46px;padding:0 22px;border-radius:99px;border:1px solid #4a4457;background:none;cursor:pointer}
 .sozluk .dg:hover{border-color:var(--m)}
 .sozluk .tar{font-size:15px;color:var(--k);margin:22px 0 0}
@@ -92,7 +95,6 @@
 }
 
 
-.sozluk .gun a{text-decoration-color:#6b6477;text-underline-offset:4px;text-decoration-thickness:1px}
 .sozluk .gun a:hover{text-decoration-color:var(--v)}
 .sozluk .hr .yz{background:var(--z);padding:0 3px}
 .sozluk li[id]{scroll-margin-top:230px}
