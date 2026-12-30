@@ -4,7 +4,17 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
 
+  // makaleler 7 Ocak 2027'de yayımlanır: not 8 Ocak'ta (Türkiye saati) kendiliğinden kalkar; ilk sonraki yayında HTML'den de silinir
+  if (new Date() >= new Date("2027-01-08T00:00:00+03:00"))
+    document.querySelectorAll("#mak, .mak").forEach(function (p) { p.hidden = true; });
+
   // ---- terim sayfası ----
+  var har = $("har");
+  if (har && typeof HAREKET !== "undefined") {   // sayfa açılınca bir kez oynar ve durur; dokununca yeniden
+    var cizim = har.querySelector("canvas"), oynat = function () { HAREKET.oyna(cizim, cizim.dataset.id); };
+    har.addEventListener("click", oynat);
+    oynat();
+  }
   var kopya = $("kopya");
   if (kopya) {
     kopya.hidden = false;
