@@ -22,7 +22,8 @@ header{position:relative;z-index:2;display:flex;align-items:center;gap:26px;padd
 #gd{width:44px;height:44px;padding:11px;border:0;background:none;color:inherit;cursor:pointer;margin-left:-8px;margin-right:-10px}#gd svg{display:block;width:22px;height:22px;fill:currentColor;filter:drop-shadow(0 0 6px rgba(8,4,7,.8))}#gd .gun,html.gece #gd .ay{display:none}html.gece #gd .gun{display:block}
 .soz{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#331a28;--d:#331a28;--dm:#fff;pointer-events:none}.soz a{pointer-events:auto}
 h1{font-size:clamp(44px,6.6vw,104px);font-weight:400}h1 i{font-weight:300}.alt{font-size:clamp(18px,1.6vw,23px);color:#5b3a49;margin:16px auto 26px;max-width:20em;text-wrap:balance}
-@media(max-width:760px){header{gap:13px}header .l{font-size:18px}.soz .b{padding:0 26px}}
+@media(max-width:760px){header{gap:13px}header .l{font-size:18px}header a{white-space:nowrap}.soz .b{padding:0 26px}}
+@media(max-width:480px){header{gap:14px;font-size:16px}header .l{font-size:0;gap:0}}
 
 .sah{position:relative;height:clamp(600px,100vh,960px);overflow:hidden;touch-action:pan-y}.sah>canvas{position:absolute;inset:0;width:100%;height:100%}.sah .ic{position:relative}.sah p{color:var(--s);margin-top:20px;max-width:21em;font-size:20px}
 #girdap .ic{padding-top:clamp(70px,26vh,250px)}#girdap h2{max-width:7.2em}
