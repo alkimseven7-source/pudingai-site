@@ -13,7 +13,7 @@
   var METIN = {
     tr: {
       baslik: "Ziyaret istatistikleri",
-      metin: "Bu sayfaların ziyaretini Google Analytics ile ölçmek istiyoruz. İzin verirsen Google çerez yazar ve ziyaret bilgilerin ABD'deki sunucularına gidebilir. Puding'le konuşmaların buna hiç girmez.",
+      metin: "Bu sayfaların ziyaretini Google Analytics ile ölçmek istiyoruz. İzin verirsen Google çerez yazar ve ziyaret bilgilerin ABD'deki sunucularına gidebilir. Puding AI'yla konuşmaların buna hiç girmez.",
       kabul: "Kabul et",
       reddet: "Reddet",
       tercihler: "Tercihler",
@@ -24,7 +24,7 @@
     },
     en: {
       baslik: "Visit statistics",
-      metin: "We would like to measure visits to these pages with Google Analytics. If you allow it, Google sets cookies and your visit data may go to its servers in the US. Your conversations with Puding are never part of this.",
+      metin: "We would like to measure visits to these pages with Google Analytics. If you allow it, Google sets cookies and your visit data may go to its servers in the US. Your conversations with Puding AI are never part of this.",
       kabul: "Accept",
       reddet: "Reject",
       tercihler: "Preferences",

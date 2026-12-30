@@ -156,6 +156,14 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
 .pd-etik{padding-top:72px}
 .pd-etik-son{display:flex;flex-direction:column;gap:20px}
 .pd-etik-son .pd-manset{font-size:clamp(22px,2.2vw,28px);line-height:1.35}
+/* ikinci tur (Alkım, 2026-12-30): kuram metni, beş ilke, açılır uzun yazılar */
+.pd-satirlar li>p+p{margin-top:12px}
+.pd-kuram-bas{display:flex;flex-direction:column;gap:24px}
+.pd-kuram-bas p{max-width:68ch;font-size:20px;line-height:1.6;color:var(--metin-2)}
+.pd-etik-govde{max-width:68ch;display:flex;flex-direction:column;gap:24px;font-size:20px;line-height:1.6;color:var(--metin-2)}
+.pd-etik-govde ol{padding-left:1.4em;display:flex;flex-direction:column;gap:18px}
+.pd-etik-govde li::marker{color:var(--pembe)}
+.pd-etik-govde strong{font-weight:500;color:var(--metin)}
 .pd-kaynak{font-size:14px;line-height:1.5;color:var(--soluk)}
 /* ---- Manifesto (Alkım, 2026-12-30): okuma sayfası; dar sütun, geniş satır arası, ilk ve son satır büyük ---- */
 .pd-manifesto{padding-top:72px;padding-bottom:140px;display:flex;flex-direction:column;align-items:center;gap:30px}
@@ -185,6 +193,10 @@ html[lang="en"] .pd-baslik{font-size:clamp(56px,8vw,116px)}
 .pd-devam summary::-webkit-details-marker{display:none}
 .pd-devam summary::after{content:" ↓"}
 .pd-devam details[open] summary::after{content:" ↑"}
+.pd-devam .pd-derin{border-bottom:1px solid var(--cizgi);padding:6px 0;margin-top:28px}
+.pd-devam .pd-derin summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:clamp(22px,2.4vw,28px);letter-spacing:0;color:var(--metin)}
+.pd-derin-ic{display:flex;flex-direction:column;gap:22px;padding:4px 0 28px}
+.pd-devam .pd-derin-ic h3{font-size:clamp(26px,2.8vw,34px);font-weight:300;line-height:1.15}
 
 /* ---- telefon ---- */
 @media (max-width:860px){
