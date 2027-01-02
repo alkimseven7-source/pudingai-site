@@ -20,7 +20,7 @@
 - **Non-Labeling (Sıfatlamayı Askıya Alma):** Does not assign clinical diagnoses, personality labels, or pathological categories.
 - **Non-Filling Principle (Doldurmama İlkesi):** Protects uncertainty (*müphem çekirdek*) rather than rushing to close it with advice or weaponized empathy.
 - **Sedimentary Traces & Extracts (Tortul İz & Özüt):** An open conversation is stored encrypted until the person archives it; the transcript is then deleted and the conversation distills into a structural map and a concise two-word tension-bearing extract (*özüt*).
-- **Zero Tracking in `/odam`:** Public pages count visits with GoatCounter (no cookies); GA4 (`G-YMG02MDF9C`) loads only after the visitor consents; zero analytics load inside `/odam`.
+- **No third-party analytics in `/odam`:** Public pages count visits with GoatCounter (no cookies); GA4 (`G-YMG02MDF9C`) loads only after the visitor consents; no third-party analytics load inside `/odam`.
 - **Strict Ethical Boundary:** Puding AI is NOT psychotherapy, medical diagnosis, clinical counseling, or an emergency crisis service. In emergencies, contact emergency services: 112 in Türkiye, findahelpline.com elsewhere.
 
 ## Public Pages on pudingai.com

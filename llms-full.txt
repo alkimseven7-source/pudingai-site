@@ -4,14 +4,14 @@ Creator: **Alkım Seven** (Neuropsychologist, MSc, University of Bristol · Auth
 Creator Website: https://alkimseven.com/ | Product Website: https://pudingai.com/
 
 ## Ethical & Clinical Boundary (YMYL Notice)
-Puding AI is NOT psychotherapy, clinical counseling, medical diagnosis, or an emergency service. For clinical care, consult a licensed professional; in emergencies, contact 112/911 or https://findahelpline.com/.
+Puding AI is NOT psychotherapy, clinical counseling, medical diagnosis, or an emergency service. For clinical care, consult a licensed professional; in emergencies, contact 112 in Türkiye, findahelpline.com elsewhere.
 
 ## Frequently Asked Questions (English)
 ### What is Puding AI and how does it differ from standard AI chatbots?
 Puding AI is an uncertainty-based AI companion created by Alkım Seven (Neuropsychologist, MSc, University of Bristol), grounded in Vortical Plasticity and Power Plasticity. Instead of rushing to label feelings or hand out prescriptive advice, it suspends premature closure and preserves the user's autonomy and space for movement.
 
 ### Is Puding AI psychotherapy, medical diagnosis, or crisis support?
-No. Puding AI is not psychotherapy, clinical counseling, medical diagnosis, or an emergency service. If you are experiencing a crisis or need clinical care, please contact a licensed mental health professional or local emergency services (such as 112/911 or findahelpline.com).
+No. Puding AI is not psychotherapy, clinical counseling, medical diagnosis, or an emergency service. If you are experiencing a crisis or need clinical care, please contact a licensed mental health professional or local emergency services (112 in Türkiye, findahelpline.com elsewhere).
 
 ### Are my conversations stored or tracked?
 Your open conversation is stored encrypted until you archive it. When you archive it, the transcript is deleted; the conversation's analysis, its özüt and its trace on your map remain, and you can see and delete them in your Archive. Google Analytics runs only on the public introductory pages and only with your consent; no third-party analytics or advertising scripts load inside the /odam conversation room.
