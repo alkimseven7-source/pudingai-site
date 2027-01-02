@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
 <title>AI Safety & Clinical Boundaries | Puding AI</title>
-<meta name="description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.">
+<meta name="description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and no third-party analytics in /odam.">
 <link rel="canonical" href="https://pudingai.com/en/safety/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Puding AI">
 <meta property="og:title" content="AI Safety & Clinical Boundaries | Puding AI">
-<meta property="og:description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.">
+<meta property="og:description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and no third-party analytics in /odam.">
 <meta property="og:url" content="https://pudingai.com/en/safety/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI Safety & Clinical Boundaries","description":"Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.","url":"https://pudingai.com/en/safety/","inLanguage":"en","author":{"@type":"Person","name":"Alkım Seven","jobTitle":"Neuropsychologist, MSc (University of Bristol)","url":"https://alkimseven.com/"},"publisher":{"@type":"Organization","name":"Puding AI","url":"https://pudingai.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI Safety & Clinical Boundaries","description":"Non-directive AI architecture, anti-sycophancy, clinical boundary, and no third-party analytics in /odam.","url":"https://pudingai.com/en/safety/","inLanguage":"en","author":{"@type":"Person","name":"Alkım Seven","jobTitle":"Neuropsychologist, MSc (University of Bristol)","url":"https://alkimseven.com/"},"publisher":{"@type":"Organization","name":"Puding AI","url":"https://pudingai.com/"}}</script>
 <style>
 @font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -80,7 +80,31 @@ footer {
 footer a { color: var(--muted); text-decoration: none; }
 a.inline { color: var(--accent); text-decoration: none; }
 a.inline:hover { text-decoration: underline; }
+:root{--zemin-2:#121019;--cizgi:#2A2732;--metin:#F2EFEA;--metin-2:#D9D4DE;--soluk:#A9A3B0;--soluk-2:#8A8493;--pembe:#EE5A9A;--en:1280px;--yan:24px}
+/* ---- Rıza şeridi (Alkım, 2026-12-16; assets/analitik.js) ---- akışın içinde, sayfanın başında; üç düğme aynı görünür */
+.pd-riza{background:var(--zemin-2);border-bottom:1px solid var(--cizgi)}
+.pd-riza-ic{max-width:var(--en);margin:0 auto;padding:16px var(--yan);display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;font-size:14px;line-height:1.5;color:var(--metin-2)}
+.pd-riza-metin{flex:1 1 420px;max-width:74ch}
+.pd-riza-dugmeler{display:flex;gap:8px;flex:0 1 420px}
+.pd-riza-dugme{flex:1 1 0;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--soluk-2);border-radius:22px;background:none;color:var(--metin);font:400 14px Jost,system-ui,sans-serif;cursor:pointer}
+.pd-riza-dugme:hover{border-color:var(--metin)}
+.pd-riza-tercih{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.pd-riza-tercih[hidden]{display:none}
+.pd-riza-tercih label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.pd-riza-tercih input{width:20px;height:20px;margin:0;accent-color:var(--pembe)}
+.pd-riza-tercih .pd-riza-dugme{flex:0 0 auto}
+.pd-riza-degistir{background:none;border:0;padding:0;min-height:44px;color:var(--soluk);font:inherit;text-decoration:underline;cursor:pointer}
+.pd-riza-degistir:hover{color:var(--metin)}
+@media (max-width:560px){
+  .pd-riza-ic{padding:12px var(--yan);font-size:13px;line-height:1.4;gap:10px}
+  .pd-riza-metin,.pd-riza-dugmeler{flex:1 0 100%}
+}
+footer.pd-dip-ic{align-items:center}
+.pd-sayac{flex:1 0 100%;font-size:12px;line-height:1.5;color:var(--soluk-2)}
+.pd-sayac>span{display:block;max-width:62ch}
 </style>
+<!-- Google Analytics 4 yalnız rızayla (yalnız tanıtım sayfaları; /odam izlenmez): rıza yokken istek ve çerez yok -->
+<script src="/assets/analitik.js?v=3" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -102,9 +126,9 @@ a.inline:hover { text-decoration: underline; }
 </div>
 <h2>Privacy-by-Architecture &amp; Data Minimization</h2>
 <ul class="list">
-  <li><strong>Sedimentary Traces:</strong> Active conversations stay encrypted until you archive them. Archiving deletes the raw transcript. What remains is an analysis of the conversation, its place on your map, a two-word extract (<em>özüt</em>), short memory traces and a period summary. If a risk of harm appears, a safety note without content is also kept.</li>
-  <li><strong>Where Messages Go:</strong> Messages are sent to Anthropic (USA) to generate replies, run safety checks and write the analysis. Anthropic does not use them to train its models. Phone numbers, e-mail addresses, ID and card numbers are masked before sending. Voice input is transcribed by Google (EU) and the audio is not stored.</li>
-  <li><strong>Zero Analytics Inside <code>/odam</code>:</strong> No Google Analytics, ad pixels, or third-party session cookies execute inside private conversations.</li>
+  <li><strong>Sedimentary Traces:</strong> Active conversations stay encrypted until you archive them. Archiving deletes the raw transcript. What remains is an analysis, which may include short quotes of yours, its place on your map, a two-word extract (<em>özüt</em>), short memory traces, a few short phrases that grew out of the conversation and a period summary. If a risk of harm appears, safety notes are also kept, as described in the consent text.</li>
+  <li><strong>Where Messages Go:</strong> Messages and uploaded images are sent to Anthropic (USA) to generate replies, run safety checks and write the analysis. Anthropic does not use them to train its models; how long it keeps them is set by its own terms. Phone numbers, e-mail addresses, ID and card numbers in written messages are masked before sending. Names and images are not. Voice input is transcribed by Google (EU); we do not store the audio.</li>
+  <li><strong>No Third-Party Analytics Inside <code>/odam</code>:</strong> Google Analytics, GoatCounter and ad pixels do not run there.</li>
   <li><strong>GDPR Consent Mode v2:</strong> Public pages default to denied consent; GA4 loads only after explicit visitor opt-in. Cookie-free GoatCounter tracks aggregate public visits only.</li>
   <li><strong>18+ Access Gate:</strong> Built for adults, with explicit disclaimers that AI can make mistakes.</li>
 </ul>
@@ -117,10 +141,13 @@ a.inline:hover { text-decoration: underline; }
 </ul>
 <p style="margin-top:20px;"><strong>Related:</strong> <a class="inline" href="/en/triage-manifesto/">Triage Manifesto (EN)</a> · <a class="inline" href="/en/ethics/">Ethical Framework</a></p>
 
-<footer>
+<footer class="pd-dip-ic">
   <span>© 2027 Puding AI · Alkım Seven (MSc, University of Bristol)</span>
-  <span><a href="/en/">pudingai.com</a> · <a href="https://alkimseven.com/puding-ai/">alkimseven.com/puding-ai</a> · <a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a></span>
+  <span class="pd-dip-sag"><a href="/en/">pudingai.com</a> · <a href="https://alkimseven.com/puding-ai/">alkimseven.com/puding-ai</a> · <a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a></span>
+  <span class="pd-sayac"><span>Public introductory pages count visits with GoatCounter, without cookies; Google Analytics 4 runs only with your consent. Conversations inside /odam are not tracked by analytics.</span></span>
 </footer>
 </div>
+<!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
+<script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

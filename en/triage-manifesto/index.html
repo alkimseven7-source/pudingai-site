@@ -80,7 +80,31 @@ footer {
 footer a { color: var(--muted); text-decoration: none; }
 a.inline { color: var(--accent); text-decoration: none; }
 a.inline:hover { text-decoration: underline; }
+:root{--zemin-2:#121019;--cizgi:#2A2732;--metin:#F2EFEA;--metin-2:#D9D4DE;--soluk:#A9A3B0;--soluk-2:#8A8493;--pembe:#EE5A9A;--en:1280px;--yan:24px}
+/* ---- Rıza şeridi (Alkım, 2026-12-16; assets/analitik.js) ---- akışın içinde, sayfanın başında; üç düğme aynı görünür */
+.pd-riza{background:var(--zemin-2);border-bottom:1px solid var(--cizgi)}
+.pd-riza-ic{max-width:var(--en);margin:0 auto;padding:16px var(--yan);display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;font-size:14px;line-height:1.5;color:var(--metin-2)}
+.pd-riza-metin{flex:1 1 420px;max-width:74ch}
+.pd-riza-dugmeler{display:flex;gap:8px;flex:0 1 420px}
+.pd-riza-dugme{flex:1 1 0;min-width:0;min-height:44px;padding:0 14px;border:1px solid var(--soluk-2);border-radius:22px;background:none;color:var(--metin);font:400 14px Jost,system-ui,sans-serif;cursor:pointer}
+.pd-riza-dugme:hover{border-color:var(--metin)}
+.pd-riza-tercih{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.pd-riza-tercih[hidden]{display:none}
+.pd-riza-tercih label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.pd-riza-tercih input{width:20px;height:20px;margin:0;accent-color:var(--pembe)}
+.pd-riza-tercih .pd-riza-dugme{flex:0 0 auto}
+.pd-riza-degistir{background:none;border:0;padding:0;min-height:44px;color:var(--soluk);font:inherit;text-decoration:underline;cursor:pointer}
+.pd-riza-degistir:hover{color:var(--metin)}
+@media (max-width:560px){
+  .pd-riza-ic{padding:12px var(--yan);font-size:13px;line-height:1.4;gap:10px}
+  .pd-riza-metin,.pd-riza-dugmeler{flex:1 0 100%}
+}
+footer.pd-dip-ic{align-items:center}
+.pd-sayac{flex:1 0 100%;font-size:12px;line-height:1.5;color:var(--soluk-2)}
+.pd-sayac>span{display:block;max-width:62ch}
 </style>
+<!-- Google Analytics 4 yalnız rızayla (yalnız tanıtım sayfaları; /odam izlenmez): rıza yokken istek ve çerez yok -->
+<script src="/assets/analitik.js?v=3" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -106,15 +130,18 @@ a.inline:hover { text-decoration: underline; }
 <h2>Relevance to AI Alignment &amp; Public Health</h2>
 <ul class="list">
   <li><strong>Grounded in real practice:</strong> Built by a neuropsychologist with invited talks across <strong>27 universities</strong>, municipalities, and institutions in Türkiye.</li>
-  <li><strong>Operationalized in Puding AI:</strong> Directly informs Puding AI’s non-labeling, non-filling, and zero-tracking-in-<code>/odam</code> engineering decisions.</li>
+  <li><strong>Operationalized in Puding AI:</strong> Directly informs Puding AI’s non-labeling, non-filling, and no-third-party-analytics-in-<code>/odam</code> engineering decisions.</li>
   <li><strong>Full Verbatim Source (TR):</strong> <a class="inline" href="https://alkimseven.com/yazilar/ruh-sagligi-uzerine-triaj-manifestosu/">https://alkimseven.com/yazilar/ruh-sagligi-uzerine-triaj-manifestosu/</a></li>
 </ul>
 <p style="margin-top:20px;"><strong>Related:</strong> <a class="inline" href="/en/safety/">AI Safety &amp; Architecture</a></p>
 
-<footer>
+<footer class="pd-dip-ic">
   <span>© 2027 Puding AI · Alkım Seven (MSc, University of Bristol)</span>
-  <span><a href="/en/">pudingai.com</a> · <a href="https://alkimseven.com/puding-ai/">alkimseven.com/puding-ai</a> · <a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a></span>
+  <span class="pd-dip-sag"><a href="/en/">pudingai.com</a> · <a href="https://alkimseven.com/puding-ai/">alkimseven.com/puding-ai</a> · <a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a></span>
+  <span class="pd-sayac"><span>Public introductory pages count visits with GoatCounter, without cookies; Google Analytics 4 runs only with your consent. Conversations inside /odam are not tracked by analytics.</span></span>
 </footer>
 </div>
+<!-- Ziyaretçi sayacı: GoatCounter (çerez yok, IP saklanmaz; yalnız toplu sayı). Alkım, 2026-11-05 -->
+<script data-goatcounter="https://pudingai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
