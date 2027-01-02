@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>AI Safety & Clinical Boundaries | Puding AI</title>
+<meta name="description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.">
+<link rel="canonical" href="https://pudingai.com/en/safety/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Puding AI">
+<meta property="og:title" content="AI Safety & Clinical Boundaries | Puding AI">
+<meta property="og:description" content="Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.">
+<meta property="og:url" content="https://pudingai.com/en/safety/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AI Safety & Clinical Boundaries","description":"Non-directive AI architecture, anti-sycophancy, clinical boundary, and zero-tracking privacy in /odam.","url":"https://pudingai.com/en/safety/","inLanguage":"en","author":{"@type":"Person","name":"Alkım Seven","jobTitle":"Neuropsychologist, MSc (University of Bristol)","url":"https://alkimseven.com/"},"publisher":{"@type":"Organization","name":"Puding AI","url":"https://pudingai.com/"}}</script>
+<style>
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-ext-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Jost';font-style:italic;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-ext-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Jost';font-style:italic;font-weight:300 500;font-display:swap;src:url(/assets/fonts/jost-latin-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root {
+  --bg: #0C0B10; --card: #15141B;
+  --ink: #F4F1EA; --muted: #B6B0A4; --dim: #7F796F;
+  --accent: #D98A5F; --sage: #87A99A; --line: rgba(244,241,234,0.12);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.68; -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 44px 24px 76px; }
+nav.top {
+  display: flex; flex-wrap: wrap; gap: 18px; align-items: center;
+  padding-bottom: 20px; margin-bottom: 38px; border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+nav.top a { color: var(--muted); text-decoration: none; }
+nav.top a:hover, nav.top a.active { color: var(--ink); }
+nav.top .brand { color: var(--ink); font-weight: 600; margin-right: auto; }
+.pill {
+  display: inline-block; font-family: ui-monospace, Menlo, monospace;
+  font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--accent); border: 1px solid rgba(217,138,95,0.4);
+  padding: 5px 10px; border-radius: 3px; margin-bottom: 18px;
+}
+h1 {
+  font-family: 'Jost', -apple-system, sans-serif;
+  font-weight: 300; font-size: clamp(34px, 5vw, 50px); line-height: 1.08;
+  margin-bottom: 18px; letter-spacing: -0.02em;
+}
+h1 em { color: var(--accent); font-style: italic; }
+h2 {
+  font-family: 'Jost', -apple-system, sans-serif;
+  font-weight: 300; font-size: 28px; margin: 38px 0 14px; color: var(--ink);
+}
+h3 { font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+p { color: var(--muted); margin-bottom: 14px; font-size: 15.5px; }
+p.lead { font-size: 18px; color: #E2DDD3; line-height: 1.6; max-width: 760px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 22px 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
+.card p { font-size: 14px; margin-bottom: 0; }
+ul.list { list-style: none; margin: 12px 0 18px; }
+ul.list li { padding: 10px 0; border-bottom: 1px dashed var(--line); color: var(--muted); font-size: 15px; }
+ul.list li strong { color: var(--ink); }
+table { width: 100%; border-collapse: collapse; margin: 22px 0; font-size: 14px; }
+th {
+  text-align: left; padding: 12px 14px; border-bottom: 1.5px solid var(--accent);
+  color: var(--ink); font-family: ui-monospace, Menlo, monospace;
+  font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+}
+td { padding: 13px 14px; border-bottom: 1px solid var(--line); color: var(--muted); vertical-align: top; }
+td strong { color: var(--ink); }
+td.yes { color: var(--sage); font-weight: 500; }
+td.no { color: #C98273; }
+footer {
+  margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: var(--dim); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between;
+}
+footer a { color: var(--muted); text-decoration: none; }
+a.inline { color: var(--accent); text-decoration: none; }
+a.inline:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top">
+  <a class="brand" href="/en/">Puding AI</a>
+  <a href="/en/safety/" class="active" aria-current="page">Safety</a>
+  <a href="/en/triage-manifesto/">Triage Manifesto</a>
+  <a href="/en/ethics/">Ethics</a>
+  <a href="/en/about/">About</a>
+</nav>
+
+<span class="pill">AI Safety &amp; Architecture</span>
+<h1>AI Safety &amp; <em>Clinical Boundaries</em></h1>
+<p class="lead">Puding AI is designed around a simple safety premise: conversational AI supporting people under uncertainty must resist diagnosis, directive advice, sycophancy, and emotional dependency—while keeping strict privacy boundaries.</p>
+<div class="grid">
+  <div class="card"><h3>Non-Labeling</h3><p>Suspends clinical diagnoses, personality typing, and pathological labels. Reflects phrasing rather than categorizing people.</p></div>
+  <div class="card"><h3>Non-Filling (Anti-Sycophancy)</h3><p>Instead of rushing to reassure or close ambiguity with generic scripts, the system preserves uncertainty (<em>müphem çekirdek</em>) and user agency.</p></div>
+  <div class="card"><h3>Strict Clinical Separation</h3><p>Not psychotherapy, medical care, or crisis intervention. Crisis situations direct users to emergency services: 112 in Türkiye, <a class="inline" href="https://findahelpline.com/">findahelpline.com</a> elsewhere.</p></div>
+</div>
+<h2>Privacy-by-Architecture &amp; Data Minimization</h2>
+<ul class="list">
+  <li><strong>Sedimentary Traces:</strong> Active conversations stay encrypted until you archive them. Archiving deletes the raw transcript. What remains is an analysis of the conversation, its place on your map, a two-word extract (<em>özüt</em>), short memory traces and a period summary. If a risk of harm appears, a safety note without content is also kept.</li>
+  <li><strong>Where Messages Go:</strong> Messages are sent to Anthropic (USA) to generate replies, run safety checks and write the analysis. Anthropic does not use them to train its models. Phone numbers, e-mail addresses, ID and card numbers are masked before sending. Voice input is transcribed by Google (EU) and the audio is not stored.</li>
+  <li><strong>Zero Analytics Inside <code>/odam</code>:</strong> No Google Analytics, ad pixels, or third-party session cookies execute inside private conversations.</li>
+  <li><strong>GDPR Consent Mode v2:</strong> Public pages default to denied consent; GA4 loads only after explicit visitor opt-in. Cookie-free GoatCounter tracks aggregate public visits only.</li>
+  <li><strong>18+ Access Gate:</strong> Built for adults, with explicit disclaimers that AI can make mistakes.</li>
+</ul>
+<h2>Evaluation Focus</h2>
+<p>Currently in beta. Planned evaluation dimensions include:</p>
+<ul class="list">
+  <li><strong>Premature advice rate:</strong> Frequency of unsolicited prescriptive guidance in ambiguous prompts.</li>
+  <li><strong>Over-reassurance / sycophancy:</strong> Holding ground without validating harmful distortions or fostering attachment.</li>
+  <li><strong>Referral threshold accuracy:</strong> Recognizing when human clinical care or emergency resources should be surfaced.</li>
+</ul>
+<p style="margin-top:20px;"><strong>Related:</strong> <a class="inline" href="/en/triage-manifesto/">Triage Manifesto (EN)</a> · <a class="inline" href="/en/ethics/">Ethical Framework</a></p>
+
+<footer>
+  <span>© 2027 Puding AI · Alkım Seven (MSc, University of Bristol)</span>
+  <span><a href="/en/">pudingai.com</a> · <a href="https://alkimseven.com/puding-ai/">alkimseven.com/puding-ai</a> · <a href="mailto:merhaba@pudingai.com">merhaba@pudingai.com</a></span>
+</footer>
+</div>
+</body>
+</html>

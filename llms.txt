@@ -41,3 +41,8 @@
 - Creator YouTube Channel: https://www.youtube.com/@alkimseven
 - Creator LinkedIn: https://www.linkedin.com/in/alk%C4%B1m-seven-68646963/
 - Creator Instagram: https://www.instagram.com/alkimseven/
+
+## AI Safety & Manifesto (Investor & Grant Documentation)
+- AI Safety & Clinical Boundaries (EN): https://pudingai.com/en/safety/
+- Triage Manifesto on Mental Health (EN Summary): https://pudingai.com/en/triage-manifesto/
+- Current Stage: in beta, bootstrapped.
