@@ -45,5 +45,4 @@
 ## AI Safety & Manifesto (Investor & Grant Documentation)
 - AI Safety & Clinical Boundaries (EN): https://pudingai.com/en/safety/
 - Triage Manifesto on Mental Health (EN Summary): https://pudingai.com/en/triage-manifesto/
-- Category Comparison — Puding AI vs Alternatives (EN): https://pudingai.com/en/compare/
 - Current Stage: in beta, bootstrapped.
